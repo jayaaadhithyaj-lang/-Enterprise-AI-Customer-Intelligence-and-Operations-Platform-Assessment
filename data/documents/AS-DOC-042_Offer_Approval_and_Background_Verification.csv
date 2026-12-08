@@ -1,0 +1,41 @@
+record_id,category,process_area,record_date,owner_team,status,risk_level,evidence_reference,notes
+AS042-0001,Recruitment,Offer Approval and Background Verification,2026-01-08,Security,Open,Low,EV-042-0001,Evidence attached and checked
+AS042-0002,Recruitment,Offer Approval and Background Verification,2026-01-15,Support,Under Review,High,EV-042-0002,Awaiting manager review
+AS042-0003,Recruitment,Offer Approval and Background Verification,2026-01-22,Support,Under Review,High,EV-042-0003,Awaiting manager review
+AS042-0004,Recruitment,Offer Approval and Background Verification,2026-01-29,Finance,Under Review,Low,EV-042-0004,Action assigned with due date
+AS042-0005,Recruitment,Offer Approval and Background Verification,2026-02-05,Operations,In Progress,Medium,EV-042-0005,Exception documented for review
+AS042-0006,Recruitment,Offer Approval and Background Verification,2026-02-12,Operations,Complete,High,EV-042-0006,Exception documented for review
+AS042-0007,Recruitment,Offer Approval and Background Verification,2026-02-19,Operations,Open,Medium,EV-042-0007,Action assigned with due date
+AS042-0008,Recruitment,Offer Approval and Background Verification,2026-02-26,Sales,Open,High,EV-042-0008,Evidence attached and checked
+AS042-0009,Recruitment,Offer Approval and Background Verification,2026-03-05,Support,Complete,Low,EV-042-0009,Action assigned with due date
+AS042-0010,Recruitment,Offer Approval and Background Verification,2026-03-12,Security,In Progress,Low,EV-042-0010,Evidence attached and checked
+AS042-0011,Recruitment,Offer Approval and Background Verification,2026-03-19,Operations,In Progress,Low,EV-042-0011,Awaiting manager review
+AS042-0012,Recruitment,Offer Approval and Background Verification,2026-03-26,Support,Open,Low,EV-042-0012,Exception documented for review
+AS042-0013,Recruitment,Offer Approval and Background Verification,2026-04-02,Security,Complete,High,EV-042-0013,Exception documented for review
+AS042-0014,Recruitment,Offer Approval and Background Verification,2026-04-09,Security,Open,Low,EV-042-0014,Awaiting manager review
+AS042-0015,Recruitment,Offer Approval and Background Verification,2026-04-16,Operations,Complete,Low,EV-042-0015,Action assigned with due date
+AS042-0016,Recruitment,Offer Approval and Background Verification,2026-04-23,Support,Open,High,EV-042-0016,Exception documented for review
+AS042-0017,Recruitment,Offer Approval and Background Verification,2026-04-30,Sales,Under Review,High,EV-042-0017,Exception documented for review
+AS042-0018,Recruitment,Offer Approval and Background Verification,2026-05-07,Customer Success,Under Review,Medium,EV-042-0018,Exception documented for review
+AS042-0019,Recruitment,Offer Approval and Background Verification,2026-05-14,People Operations,In Progress,Low,EV-042-0019,Validated against source record
+AS042-0020,Recruitment,Offer Approval and Background Verification,2026-05-21,People Operations,Under Review,High,EV-042-0020,Evidence attached and checked
+AS042-0021,Recruitment,Offer Approval and Background Verification,2026-05-28,People Operations,In Progress,Medium,EV-042-0021,Validated against source record
+AS042-0022,Recruitment,Offer Approval and Background Verification,2026-06-04,People Operations,Under Review,Low,EV-042-0022,Validated against source record
+AS042-0023,Recruitment,Offer Approval and Background Verification,2026-06-11,Operations,Complete,Medium,EV-042-0023,Exception documented for review
+AS042-0024,Recruitment,Offer Approval and Background Verification,2026-06-18,Support,Open,Medium,EV-042-0024,Evidence attached and checked
+AS042-0025,Recruitment,Offer Approval and Background Verification,2026-06-25,People Operations,Open,High,EV-042-0025,Evidence attached and checked
+AS042-0026,Recruitment,Offer Approval and Background Verification,2026-07-02,Security,Under Review,Medium,EV-042-0026,Action assigned with due date
+AS042-0027,Recruitment,Offer Approval and Background Verification,2026-07-09,Sales,Open,High,EV-042-0027,Awaiting manager review
+AS042-0028,Recruitment,Offer Approval and Background Verification,2026-07-16,Security,Open,Low,EV-042-0028,Evidence attached and checked
+AS042-0029,Recruitment,Offer Approval and Background Verification,2026-07-23,Operations,Open,Low,EV-042-0029,Validated against source record
+AS042-0030,Recruitment,Offer Approval and Background Verification,2026-07-30,Operations,Complete,High,EV-042-0030,Awaiting manager review
+AS042-0031,Recruitment,Offer Approval and Background Verification,2026-08-06,Customer Success,In Progress,Low,EV-042-0031,Awaiting manager review
+AS042-0032,Recruitment,Offer Approval and Background Verification,2026-08-13,People Operations,Under Review,High,EV-042-0032,Awaiting manager review
+AS042-0033,Recruitment,Offer Approval and Background Verification,2026-08-20,Finance,In Progress,High,EV-042-0033,Exception documented for review
+AS042-0034,Recruitment,Offer Approval and Background Verification,2026-08-27,Sales,Complete,Medium,EV-042-0034,Action assigned with due date
+AS042-0035,Recruitment,Offer Approval and Background Verification,2026-09-03,Security,Complete,Medium,EV-042-0035,Exception documented for review
+AS042-0036,Recruitment,Offer Approval and Background Verification,2026-09-10,Support,Complete,High,EV-042-0036,Evidence attached and checked
+AS042-0037,Recruitment,Offer Approval and Background Verification,2026-09-17,Operations,In Progress,Medium,EV-042-0037,Evidence attached and checked
+AS042-0038,Recruitment,Offer Approval and Background Verification,2026-09-24,Operations,Under Review,High,EV-042-0038,Exception documented for review
+AS042-0039,Recruitment,Offer Approval and Background Verification,2026-10-01,People Operations,Under Review,Low,EV-042-0039,Awaiting manager review
+AS042-0040,Recruitment,Offer Approval and Background Verification,2026-10-08,Operations,Open,Low,EV-042-0040,Evidence attached and checked

@@ -1,0 +1,41 @@
+record_id,category,process_area,record_date,owner_team,status,risk_level,evidence_reference,notes
+AS043-0001,Recruitment,New Hire Preboarding and First-30-Day Plan,2026-01-08,People Operations,In Progress,High,EV-043-0001,Awaiting manager review
+AS043-0002,Recruitment,New Hire Preboarding and First-30-Day Plan,2026-01-15,Finance,Under Review,Medium,EV-043-0002,Validated against source record
+AS043-0003,Recruitment,New Hire Preboarding and First-30-Day Plan,2026-01-22,Customer Success,Under Review,Low,EV-043-0003,Awaiting manager review
+AS043-0004,Recruitment,New Hire Preboarding and First-30-Day Plan,2026-01-29,Customer Success,In Progress,Low,EV-043-0004,Awaiting manager review
+AS043-0005,Recruitment,New Hire Preboarding and First-30-Day Plan,2026-02-05,Security,Under Review,Low,EV-043-0005,Awaiting manager review
+AS043-0006,Recruitment,New Hire Preboarding and First-30-Day Plan,2026-02-12,Sales,Complete,High,EV-043-0006,Awaiting manager review
+AS043-0007,Recruitment,New Hire Preboarding and First-30-Day Plan,2026-02-19,People Operations,In Progress,Medium,EV-043-0007,Exception documented for review
+AS043-0008,Recruitment,New Hire Preboarding and First-30-Day Plan,2026-02-26,Customer Success,Complete,Medium,EV-043-0008,Evidence attached and checked
+AS043-0009,Recruitment,New Hire Preboarding and First-30-Day Plan,2026-03-05,Finance,Open,High,EV-043-0009,Evidence attached and checked
+AS043-0010,Recruitment,New Hire Preboarding and First-30-Day Plan,2026-03-12,People Operations,Under Review,High,EV-043-0010,Action assigned with due date
+AS043-0011,Recruitment,New Hire Preboarding and First-30-Day Plan,2026-03-19,Sales,Open,High,EV-043-0011,Exception documented for review
+AS043-0012,Recruitment,New Hire Preboarding and First-30-Day Plan,2026-03-26,Support,Complete,High,EV-043-0012,Exception documented for review
+AS043-0013,Recruitment,New Hire Preboarding and First-30-Day Plan,2026-04-02,Operations,Under Review,High,EV-043-0013,Awaiting manager review
+AS043-0014,Recruitment,New Hire Preboarding and First-30-Day Plan,2026-04-09,Finance,In Progress,Low,EV-043-0014,Evidence attached and checked
+AS043-0015,Recruitment,New Hire Preboarding and First-30-Day Plan,2026-04-16,Finance,Under Review,Medium,EV-043-0015,Exception documented for review
+AS043-0016,Recruitment,New Hire Preboarding and First-30-Day Plan,2026-04-23,Finance,Complete,Low,EV-043-0016,Validated against source record
+AS043-0017,Recruitment,New Hire Preboarding and First-30-Day Plan,2026-04-30,Security,Under Review,High,EV-043-0017,Exception documented for review
+AS043-0018,Recruitment,New Hire Preboarding and First-30-Day Plan,2026-05-07,People Operations,Open,High,EV-043-0018,Awaiting manager review
+AS043-0019,Recruitment,New Hire Preboarding and First-30-Day Plan,2026-05-14,Support,In Progress,Low,EV-043-0019,Evidence attached and checked
+AS043-0020,Recruitment,New Hire Preboarding and First-30-Day Plan,2026-05-21,Support,In Progress,High,EV-043-0020,Exception documented for review
+AS043-0021,Recruitment,New Hire Preboarding and First-30-Day Plan,2026-05-28,Support,Open,Medium,EV-043-0021,Validated against source record
+AS043-0022,Recruitment,New Hire Preboarding and First-30-Day Plan,2026-06-04,Support,Complete,Medium,EV-043-0022,Awaiting manager review
+AS043-0023,Recruitment,New Hire Preboarding and First-30-Day Plan,2026-06-11,Sales,In Progress,Medium,EV-043-0023,Evidence attached and checked
+AS043-0024,Recruitment,New Hire Preboarding and First-30-Day Plan,2026-06-18,Security,In Progress,High,EV-043-0024,Exception documented for review
+AS043-0025,Recruitment,New Hire Preboarding and First-30-Day Plan,2026-06-25,Operations,Complete,Medium,EV-043-0025,Evidence attached and checked
+AS043-0026,Recruitment,New Hire Preboarding and First-30-Day Plan,2026-07-02,People Operations,Under Review,Medium,EV-043-0026,Validated against source record
+AS043-0027,Recruitment,New Hire Preboarding and First-30-Day Plan,2026-07-09,People Operations,In Progress,Medium,EV-043-0027,Awaiting manager review
+AS043-0028,Recruitment,New Hire Preboarding and First-30-Day Plan,2026-07-16,Operations,Open,Medium,EV-043-0028,Awaiting manager review
+AS043-0029,Recruitment,New Hire Preboarding and First-30-Day Plan,2026-07-23,Sales,Under Review,Medium,EV-043-0029,Validated against source record
+AS043-0030,Recruitment,New Hire Preboarding and First-30-Day Plan,2026-07-30,Support,Complete,Medium,EV-043-0030,Exception documented for review
+AS043-0031,Recruitment,New Hire Preboarding and First-30-Day Plan,2026-08-06,Security,Open,High,EV-043-0031,Validated against source record
+AS043-0032,Recruitment,New Hire Preboarding and First-30-Day Plan,2026-08-13,Finance,Complete,Medium,EV-043-0032,Exception documented for review
+AS043-0033,Recruitment,New Hire Preboarding and First-30-Day Plan,2026-08-20,Support,Open,Low,EV-043-0033,Validated against source record
+AS043-0034,Recruitment,New Hire Preboarding and First-30-Day Plan,2026-08-27,Operations,Open,Low,EV-043-0034,Evidence attached and checked
+AS043-0035,Recruitment,New Hire Preboarding and First-30-Day Plan,2026-09-03,Customer Success,In Progress,Low,EV-043-0035,Evidence attached and checked
+AS043-0036,Recruitment,New Hire Preboarding and First-30-Day Plan,2026-09-10,Finance,Under Review,Low,EV-043-0036,Exception documented for review
+AS043-0037,Recruitment,New Hire Preboarding and First-30-Day Plan,2026-09-17,Customer Success,Open,Medium,EV-043-0037,Exception documented for review
+AS043-0038,Recruitment,New Hire Preboarding and First-30-Day Plan,2026-09-24,Support,In Progress,High,EV-043-0038,Validated against source record
+AS043-0039,Recruitment,New Hire Preboarding and First-30-Day Plan,2026-10-01,Customer Success,Complete,Low,EV-043-0039,Exception documented for review
+AS043-0040,Recruitment,New Hire Preboarding and First-30-Day Plan,2026-10-08,Sales,In Progress,Medium,EV-043-0040,Exception documented for review

@@ -1,0 +1,41 @@
+record_id,category,process_area,record_date,owner_team,status,risk_level,evidence_reference,notes
+AS041-0001,Recruitment,Candidate Data Privacy and Retention,2026-01-08,Security,In Progress,Low,EV-041-0001,Awaiting manager review
+AS041-0002,Recruitment,Candidate Data Privacy and Retention,2026-01-15,People Operations,Open,Medium,EV-041-0002,Exception documented for review
+AS041-0003,Recruitment,Candidate Data Privacy and Retention,2026-01-22,Operations,Under Review,High,EV-041-0003,Action assigned with due date
+AS041-0004,Recruitment,Candidate Data Privacy and Retention,2026-01-29,Sales,Under Review,Low,EV-041-0004,Awaiting manager review
+AS041-0005,Recruitment,Candidate Data Privacy and Retention,2026-02-05,Customer Success,Open,Low,EV-041-0005,Exception documented for review
+AS041-0006,Recruitment,Candidate Data Privacy and Retention,2026-02-12,Security,In Progress,Low,EV-041-0006,Awaiting manager review
+AS041-0007,Recruitment,Candidate Data Privacy and Retention,2026-02-19,Customer Success,Complete,High,EV-041-0007,Evidence attached and checked
+AS041-0008,Recruitment,Candidate Data Privacy and Retention,2026-02-26,Sales,Complete,Medium,EV-041-0008,Action assigned with due date
+AS041-0009,Recruitment,Candidate Data Privacy and Retention,2026-03-05,Operations,In Progress,Medium,EV-041-0009,Evidence attached and checked
+AS041-0010,Recruitment,Candidate Data Privacy and Retention,2026-03-12,Security,Complete,Low,EV-041-0010,Validated against source record
+AS041-0011,Recruitment,Candidate Data Privacy and Retention,2026-03-19,People Operations,In Progress,Medium,EV-041-0011,Validated against source record
+AS041-0012,Recruitment,Candidate Data Privacy and Retention,2026-03-26,Security,In Progress,Medium,EV-041-0012,Exception documented for review
+AS041-0013,Recruitment,Candidate Data Privacy and Retention,2026-04-02,People Operations,Open,Medium,EV-041-0013,Awaiting manager review
+AS041-0014,Recruitment,Candidate Data Privacy and Retention,2026-04-09,Sales,Open,Medium,EV-041-0014,Exception documented for review
+AS041-0015,Recruitment,Candidate Data Privacy and Retention,2026-04-16,Finance,In Progress,Medium,EV-041-0015,Exception documented for review
+AS041-0016,Recruitment,Candidate Data Privacy and Retention,2026-04-23,Operations,Complete,Low,EV-041-0016,Validated against source record
+AS041-0017,Recruitment,Candidate Data Privacy and Retention,2026-04-30,Operations,Open,Medium,EV-041-0017,Evidence attached and checked
+AS041-0018,Recruitment,Candidate Data Privacy and Retention,2026-05-07,People Operations,Complete,Low,EV-041-0018,Action assigned with due date
+AS041-0019,Recruitment,Candidate Data Privacy and Retention,2026-05-14,Finance,Complete,High,EV-041-0019,Evidence attached and checked
+AS041-0020,Recruitment,Candidate Data Privacy and Retention,2026-05-21,Customer Success,In Progress,Low,EV-041-0020,Action assigned with due date
+AS041-0021,Recruitment,Candidate Data Privacy and Retention,2026-05-28,Sales,Complete,Low,EV-041-0021,Awaiting manager review
+AS041-0022,Recruitment,Candidate Data Privacy and Retention,2026-06-04,People Operations,Complete,Low,EV-041-0022,Exception documented for review
+AS041-0023,Recruitment,Candidate Data Privacy and Retention,2026-06-11,Sales,Complete,Low,EV-041-0023,Evidence attached and checked
+AS041-0024,Recruitment,Candidate Data Privacy and Retention,2026-06-18,People Operations,Under Review,High,EV-041-0024,Evidence attached and checked
+AS041-0025,Recruitment,Candidate Data Privacy and Retention,2026-06-25,Operations,Complete,Medium,EV-041-0025,Evidence attached and checked
+AS041-0026,Recruitment,Candidate Data Privacy and Retention,2026-07-02,Operations,In Progress,Medium,EV-041-0026,Awaiting manager review
+AS041-0027,Recruitment,Candidate Data Privacy and Retention,2026-07-09,Customer Success,Open,High,EV-041-0027,Exception documented for review
+AS041-0028,Recruitment,Candidate Data Privacy and Retention,2026-07-16,Security,Open,High,EV-041-0028,Evidence attached and checked
+AS041-0029,Recruitment,Candidate Data Privacy and Retention,2026-07-23,Security,In Progress,Medium,EV-041-0029,Evidence attached and checked
+AS041-0030,Recruitment,Candidate Data Privacy and Retention,2026-07-30,People Operations,Open,Low,EV-041-0030,Exception documented for review
+AS041-0031,Recruitment,Candidate Data Privacy and Retention,2026-08-06,Finance,In Progress,High,EV-041-0031,Awaiting manager review
+AS041-0032,Recruitment,Candidate Data Privacy and Retention,2026-08-13,Sales,In Progress,High,EV-041-0032,Action assigned with due date
+AS041-0033,Recruitment,Candidate Data Privacy and Retention,2026-08-20,People Operations,Complete,High,EV-041-0033,Action assigned with due date
+AS041-0034,Recruitment,Candidate Data Privacy and Retention,2026-08-27,Support,Complete,Medium,EV-041-0034,Action assigned with due date
+AS041-0035,Recruitment,Candidate Data Privacy and Retention,2026-09-03,Sales,Open,Low,EV-041-0035,Awaiting manager review
+AS041-0036,Recruitment,Candidate Data Privacy and Retention,2026-09-10,Support,Open,Medium,EV-041-0036,Exception documented for review
+AS041-0037,Recruitment,Candidate Data Privacy and Retention,2026-09-17,People Operations,Under Review,Low,EV-041-0037,Awaiting manager review
+AS041-0038,Recruitment,Candidate Data Privacy and Retention,2026-09-24,Sales,Open,Low,EV-041-0038,Awaiting manager review
+AS041-0039,Recruitment,Candidate Data Privacy and Retention,2026-10-01,Security,In Progress,High,EV-041-0039,Exception documented for review
+AS041-0040,Recruitment,Candidate Data Privacy and Retention,2026-10-08,Support,Open,Medium,EV-041-0040,Validated against source record

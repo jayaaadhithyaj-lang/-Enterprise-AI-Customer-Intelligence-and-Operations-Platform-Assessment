@@ -1,0 +1,53 @@
+Asterion Digital Services
+Application Change and Release Management
+Document ID: AS-DOC-051 | Category: Business Operations | Effective: 02 December 2026
+==============================================================================
+
+PURPOSE AND OPERATING PRINCIPLE
+This document defines the operating requirements used by Asterion Digital Services to deliver consistent, traceable and secure work. Teams must apply the controls proportionately, record decisions in the approved system of record, and escalate exceptions rather than creating informal workarounds.
+
+SCOPE AND APPLICABILITY
+The requirements apply to employees, managers, approved contractors and third parties performing work on behalf of Asterion Digital Services. A stricter contractual, regulatory or customer requirement takes precedence. The process owner must document any approved local variation and its expiry date.
+
+ROLES AND ACCOUNTABILITY
+The process owner maintains this document and reviews it at least annually. Team managers ensure staff are trained and that work is assigned to authorised roles. Individual contributors follow the procedure, keep evidence current and raise control failures promptly. Risk, Security, Privacy, Finance or People Operations provide specialist review where their remit is affected.
+
+STANDARD WORKFLOW
+Work begins with a recorded request or business trigger. The responsible team validates identity, business purpose, completeness and authority before taking action. Required checks are completed in sequence; the outcome, approver and timestamp are recorded. The requester receives a clear status update and any outstanding action is assigned to a named owner.
+
+RECORDS AND DATA QUALITY
+Records must use the approved identifiers, controlled values and current source data. Staff should not create duplicate customer, employee, supplier or ticket records to bypass validation. Corrections must preserve an audit trail showing the original value, corrected value, reason, actor and date. Sensitive information is shared only with people who need it for their role.
+
+CONTROLS AND EXCEPTION HANDLING
+A control failure, suspected misuse, material data error or missed commitment must be logged in the relevant workflow and routed to the accountable manager. High-impact or time-critical issues are escalated immediately. Exceptions require a documented rationale, risk assessment, named approver, compensating control and review date; verbal approval alone is insufficient.
+
+MONITORING AND EVIDENCE
+Managers review open items, overdue actions, exception trends and sampled records on a regular cadence. Evidence should be sufficient for an independent reviewer to reconstruct what happened and why. Repeated failures require root-cause analysis, a corrective action owner and a target completion date.
+
+TRAINING AND COMMUNICATION
+New joiners receive role-appropriate instruction before performing controlled activities independently. Material changes are communicated to affected teams with an effective date and a short explanation of what has changed. Managers confirm understanding for high-risk changes and retain attendance or acknowledgement evidence.
+
+REVIEW AND DOCUMENT CONTROL
+Document owner: Asterion Digital Services Operations Governance. Effective date: 02 December 2026. Review cycle: annual, or earlier after a material incident, regulatory change, product change or audit finding. Superseded copies must be marked obsolete and removed from active team guidance.
+
+OPERATIONAL REQUIREMENTS
+For application change and release management, the accountable team must define the request trigger, required inputs, validation checks, approval point, completion evidence and customer or internal communication. The work item is not complete until the record is updated and the requester can see the outcome.
+
+SERVICE LEVELS AND DECISION POINTS
+Standard requests should be acknowledged within one business day. The owner sets a realistic completion target based on risk and complexity and updates the requester before a target is missed. Critical security, privacy, safety or service-continuity events are escalated immediately through the designated on-call or incident route.
+
+PRACTICAL SCENARIOS
+If information is incomplete, pause the affected step, identify the missing evidence and assign a due date. If two systems disagree, use the designated system of record and open a data-quality correction rather than silently choosing a value. If an approval is outside the role's authority, route it to the next authorised approver.
+
+CHECKLIST FOR TEAMS
+Before closing a work item, confirm that the correct record is linked; mandatory fields are complete; required approvals are attached; customer or employee impact has been assessed; actions have owners and dates; and the final status and communication are recorded.
+
+MANAGEMENT REVIEW
+The manager should review a sample of completed records each month, including exceptions and reopened items. Useful indicators include completion time, overdue rate, rework, exception volume, quality defects and feedback. A metric must have a named owner, a defined calculation and a stable reporting period.
+
+RELATED DEPENDENCIES
+This process depends on accurate source records, trained role holders, functioning systems and timely input from partner teams. The team must document hand-offs and avoid relying on personal inboxes or undocumented spreadsheets as the only record of a decision. Operational decisions must balance service continuity, cost, risk and customer impact. Financial or supplier commitments require an authorised approver and supporting documentation. System changes must be tested, reviewed, approved, communicated and capable of rollback before production deployment.
+
+APPROVAL AND CONTROL EVIDENCE
+Purchase requests must be approved before a purchase order is issued. The requester cannot approve their own purchase. Production changes require peer review, test evidence, an authorised change approval and a rollback plan. Emergency changes are reviewed retrospectively on the next business day.
+

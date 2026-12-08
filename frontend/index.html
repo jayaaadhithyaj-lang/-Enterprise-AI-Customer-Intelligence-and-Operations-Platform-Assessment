@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Enterprise AI Assistant</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+        <div class="app">
+            <aside class="sidebar">
+                <h2>Enterprise AI</h2>
+                <p>Customer Intelligence & Operations</p>
+
+                <nav class="navigation">
+                    <button type="button" class="nav-button active"
+                        data-page="agentPage">
+                        Business Agent
+                    </button>
+
+                    <button type="button" class="nav-button"
+                        data-page="knowledgePage">
+                        Knowledge Assistant
+                    </button>
+                </nav>
+
+                <div class="sidebar-note">
+                    Ask questions about company data, search internal knowledge
+                    and request business operations.
+                </div>
+            </aside>
+
+            <main class="main">
+
+                <header>
+                    <div>
+                        <h1 id="pageTitle">Business Agent</h1>
+                        <p id="pageDescription">Your enterprise business
+                            assistant</p>
+                    </div>
+
+                    <span id="connectionStatus">Not connected</span>
+                </header>
+
+                <section class="settings">
+                    <div>
+                        <label for="apiUrl">Backend URL</label>
+                        <input
+                            id="apiUrl"
+                            type="text"
+                            value="http://127.0.0.1:8000">
+                    </div>
+
+                    <div>
+                        <label for="apiKey">API Key</label>
+                        <input
+                            id="apiKey"
+                            type="password"
+                            placeholder="Enter API key if required">
+                    </div>
+                </section>
+
+                <!-- BUSINESS AGENT -->
+
+                <section id="agentPage" class="page active">
+
+                    <section class="chat-area">
+                        <div id="agentMessages" class="messages">
+                            <div class="message assistant">
+                                <strong>Enterprise AI</strong>
+                                <p>
+                                    Hello! I can help with sales data, support
+                                    tickets, company documents and business
+                                    operations.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div id="agentActivity" class="activity">
+                            Ready for your question.
+                        </div>
+
+                        <form id="agentForm" class="chat-form">
+                            <textarea
+                                id="agentInput"
+                                placeholder="Ask your business question..."
+                                rows="2"
+                                required></textarea>
+
+                            <button id="agentSend" type="submit">Send</button>
+                        </form>
+                    </section>
+
+                    <section class="approval-section">
+                        <h2>Pending Approvals</h2>
+                        <p>Review actions that require human approval.</p>
+
+                        <div id="approvals">
+                            <p class="empty-message">No pending approvals.</p>
+                        </div>
+                    </section>
+
+                </section>
+
+                <!-- KNOWLEDGE ASSISTANT -->
+
+                <section id="knowledgePage" class="page">
+
+                    <section class="chat-area">
+                        <div id="knowledgeMessages" class="messages">
+                            <div class="message assistant">
+                                <strong>Knowledge Assistant</strong>
+                                <p>
+                                    Ask questions about your company's internal
+                                    documents. Answers are streamed from the
+                                    knowledge assistant.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div id="knowledgeActivity" class="activity">
+                            Ready for your question.
+                        </div>
+
+                        <form id="knowledgeForm" class="chat-form">
+                            <textarea
+                                id="knowledgeInput"
+                                placeholder="Ask about company documents..."
+                                rows="2"
+                                required></textarea>
+
+                            <button id="knowledgeSend"
+                                type="submit">Send</button>
+                        </form>
+                    </section>
+
+                </section>
+
+            </main>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>

@@ -1,0 +1,41 @@
+record_id,category,process_area,record_date,owner_team,status,risk_level,evidence_reference,notes
+AS036-0001,Employees & HR,Learning and Certification Framework,2026-01-08,Customer Success,Complete,Low,EV-036-0001,Awaiting manager review
+AS036-0002,Employees & HR,Learning and Certification Framework,2026-01-15,People Operations,In Progress,High,EV-036-0002,Awaiting manager review
+AS036-0003,Employees & HR,Learning and Certification Framework,2026-01-22,Operations,Complete,Medium,EV-036-0003,Exception documented for review
+AS036-0004,Employees & HR,Learning and Certification Framework,2026-01-29,Operations,Complete,High,EV-036-0004,Awaiting manager review
+AS036-0005,Employees & HR,Learning and Certification Framework,2026-02-05,Customer Success,Open,High,EV-036-0005,Validated against source record
+AS036-0006,Employees & HR,Learning and Certification Framework,2026-02-12,Security,Complete,Medium,EV-036-0006,Action assigned with due date
+AS036-0007,Employees & HR,Learning and Certification Framework,2026-02-19,Support,Under Review,Low,EV-036-0007,Evidence attached and checked
+AS036-0008,Employees & HR,Learning and Certification Framework,2026-02-26,Security,Complete,Medium,EV-036-0008,Validated against source record
+AS036-0009,Employees & HR,Learning and Certification Framework,2026-03-05,Support,In Progress,Medium,EV-036-0009,Evidence attached and checked
+AS036-0010,Employees & HR,Learning and Certification Framework,2026-03-12,Customer Success,Complete,Low,EV-036-0010,Action assigned with due date
+AS036-0011,Employees & HR,Learning and Certification Framework,2026-03-19,Finance,Under Review,Medium,EV-036-0011,Awaiting manager review
+AS036-0012,Employees & HR,Learning and Certification Framework,2026-03-26,Support,Complete,Low,EV-036-0012,Validated against source record
+AS036-0013,Employees & HR,Learning and Certification Framework,2026-04-02,Operations,Complete,Medium,EV-036-0013,Evidence attached and checked
+AS036-0014,Employees & HR,Learning and Certification Framework,2026-04-09,Sales,Under Review,High,EV-036-0014,Evidence attached and checked
+AS036-0015,Employees & HR,Learning and Certification Framework,2026-04-16,Sales,Complete,Medium,EV-036-0015,Awaiting manager review
+AS036-0016,Employees & HR,Learning and Certification Framework,2026-04-23,Sales,Under Review,Low,EV-036-0016,Evidence attached and checked
+AS036-0017,Employees & HR,Learning and Certification Framework,2026-04-30,Customer Success,Under Review,Medium,EV-036-0017,Awaiting manager review
+AS036-0018,Employees & HR,Learning and Certification Framework,2026-05-07,Security,Under Review,High,EV-036-0018,Validated against source record
+AS036-0019,Employees & HR,Learning and Certification Framework,2026-05-14,Operations,Open,High,EV-036-0019,Action assigned with due date
+AS036-0020,Employees & HR,Learning and Certification Framework,2026-05-21,Customer Success,Open,High,EV-036-0020,Evidence attached and checked
+AS036-0021,Employees & HR,Learning and Certification Framework,2026-05-28,People Operations,In Progress,Low,EV-036-0021,Evidence attached and checked
+AS036-0022,Employees & HR,Learning and Certification Framework,2026-06-04,Sales,Open,Low,EV-036-0022,Evidence attached and checked
+AS036-0023,Employees & HR,Learning and Certification Framework,2026-06-11,Security,Under Review,Low,EV-036-0023,Exception documented for review
+AS036-0024,Employees & HR,Learning and Certification Framework,2026-06-18,Finance,In Progress,Medium,EV-036-0024,Action assigned with due date
+AS036-0025,Employees & HR,Learning and Certification Framework,2026-06-25,Operations,Under Review,High,EV-036-0025,Evidence attached and checked
+AS036-0026,Employees & HR,Learning and Certification Framework,2026-07-02,Security,Under Review,High,EV-036-0026,Validated against source record
+AS036-0027,Employees & HR,Learning and Certification Framework,2026-07-09,Operations,Complete,Medium,EV-036-0027,Awaiting manager review
+AS036-0028,Employees & HR,Learning and Certification Framework,2026-07-16,Customer Success,Open,Medium,EV-036-0028,Validated against source record
+AS036-0029,Employees & HR,Learning and Certification Framework,2026-07-23,Support,Under Review,Low,EV-036-0029,Validated against source record
+AS036-0030,Employees & HR,Learning and Certification Framework,2026-07-30,Operations,In Progress,Medium,EV-036-0030,Action assigned with due date
+AS036-0031,Employees & HR,Learning and Certification Framework,2026-08-06,Support,In Progress,Medium,EV-036-0031,Action assigned with due date
+AS036-0032,Employees & HR,Learning and Certification Framework,2026-08-13,Sales,Under Review,High,EV-036-0032,Awaiting manager review
+AS036-0033,Employees & HR,Learning and Certification Framework,2026-08-20,Operations,Complete,High,EV-036-0033,Action assigned with due date
+AS036-0034,Employees & HR,Learning and Certification Framework,2026-08-27,Operations,Complete,Low,EV-036-0034,Action assigned with due date
+AS036-0035,Employees & HR,Learning and Certification Framework,2026-09-03,Security,Under Review,Medium,EV-036-0035,Evidence attached and checked
+AS036-0036,Employees & HR,Learning and Certification Framework,2026-09-10,Operations,Under Review,Medium,EV-036-0036,Action assigned with due date
+AS036-0037,Employees & HR,Learning and Certification Framework,2026-09-17,People Operations,Under Review,Low,EV-036-0037,Evidence attached and checked
+AS036-0038,Employees & HR,Learning and Certification Framework,2026-09-24,Operations,In Progress,Low,EV-036-0038,Action assigned with due date
+AS036-0039,Employees & HR,Learning and Certification Framework,2026-10-01,Operations,In Progress,Low,EV-036-0039,Exception documented for review
+AS036-0040,Employees & HR,Learning and Certification Framework,2026-10-08,Support,Open,Low,EV-036-0040,Exception documented for review

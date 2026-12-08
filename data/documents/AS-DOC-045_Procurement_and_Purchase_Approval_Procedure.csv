@@ -1,0 +1,41 @@
+record_id,category,process_area,record_date,owner_team,status,risk_level,evidence_reference,notes
+AS045-0001,Business Operations,Procurement and Purchase Approval Procedure,2026-01-08,Security,Complete,High,EV-045-0001,Evidence attached and checked
+AS045-0002,Business Operations,Procurement and Purchase Approval Procedure,2026-01-15,Security,Under Review,Low,EV-045-0002,Evidence attached and checked
+AS045-0003,Business Operations,Procurement and Purchase Approval Procedure,2026-01-22,Support,Open,High,EV-045-0003,Exception documented for review
+AS045-0004,Business Operations,Procurement and Purchase Approval Procedure,2026-01-29,Sales,Under Review,Low,EV-045-0004,Action assigned with due date
+AS045-0005,Business Operations,Procurement and Purchase Approval Procedure,2026-02-05,Finance,Complete,High,EV-045-0005,Validated against source record
+AS045-0006,Business Operations,Procurement and Purchase Approval Procedure,2026-02-12,Sales,Open,Low,EV-045-0006,Evidence attached and checked
+AS045-0007,Business Operations,Procurement and Purchase Approval Procedure,2026-02-19,Customer Success,Complete,Low,EV-045-0007,Validated against source record
+AS045-0008,Business Operations,Procurement and Purchase Approval Procedure,2026-02-26,Customer Success,Open,High,EV-045-0008,Action assigned with due date
+AS045-0009,Business Operations,Procurement and Purchase Approval Procedure,2026-03-05,Finance,Complete,Low,EV-045-0009,Exception documented for review
+AS045-0010,Business Operations,Procurement and Purchase Approval Procedure,2026-03-12,Sales,Under Review,Medium,EV-045-0010,Validated against source record
+AS045-0011,Business Operations,Procurement and Purchase Approval Procedure,2026-03-19,People Operations,Open,Low,EV-045-0011,Exception documented for review
+AS045-0012,Business Operations,Procurement and Purchase Approval Procedure,2026-03-26,Sales,Complete,Medium,EV-045-0012,Awaiting manager review
+AS045-0013,Business Operations,Procurement and Purchase Approval Procedure,2026-04-02,Security,Under Review,High,EV-045-0013,Action assigned with due date
+AS045-0014,Business Operations,Procurement and Purchase Approval Procedure,2026-04-09,People Operations,In Progress,High,EV-045-0014,Exception documented for review
+AS045-0015,Business Operations,Procurement and Purchase Approval Procedure,2026-04-16,Finance,Complete,Low,EV-045-0015,Validated against source record
+AS045-0016,Business Operations,Procurement and Purchase Approval Procedure,2026-04-23,Customer Success,In Progress,Low,EV-045-0016,Evidence attached and checked
+AS045-0017,Business Operations,Procurement and Purchase Approval Procedure,2026-04-30,Sales,Complete,High,EV-045-0017,Exception documented for review
+AS045-0018,Business Operations,Procurement and Purchase Approval Procedure,2026-05-07,Operations,Under Review,Medium,EV-045-0018,Action assigned with due date
+AS045-0019,Business Operations,Procurement and Purchase Approval Procedure,2026-05-14,Sales,In Progress,High,EV-045-0019,Action assigned with due date
+AS045-0020,Business Operations,Procurement and Purchase Approval Procedure,2026-05-21,Operations,Complete,High,EV-045-0020,Action assigned with due date
+AS045-0021,Business Operations,Procurement and Purchase Approval Procedure,2026-05-28,Sales,Open,Medium,EV-045-0021,Validated against source record
+AS045-0022,Business Operations,Procurement and Purchase Approval Procedure,2026-06-04,People Operations,Open,Medium,EV-045-0022,Evidence attached and checked
+AS045-0023,Business Operations,Procurement and Purchase Approval Procedure,2026-06-11,Finance,Complete,Medium,EV-045-0023,Validated against source record
+AS045-0024,Business Operations,Procurement and Purchase Approval Procedure,2026-06-18,Finance,In Progress,High,EV-045-0024,Exception documented for review
+AS045-0025,Business Operations,Procurement and Purchase Approval Procedure,2026-06-25,Security,Complete,Low,EV-045-0025,Evidence attached and checked
+AS045-0026,Business Operations,Procurement and Purchase Approval Procedure,2026-07-02,Security,Complete,High,EV-045-0026,Validated against source record
+AS045-0027,Business Operations,Procurement and Purchase Approval Procedure,2026-07-09,Support,Under Review,High,EV-045-0027,Awaiting manager review
+AS045-0028,Business Operations,Procurement and Purchase Approval Procedure,2026-07-16,Sales,In Progress,Medium,EV-045-0028,Awaiting manager review
+AS045-0029,Business Operations,Procurement and Purchase Approval Procedure,2026-07-23,Sales,Open,Low,EV-045-0029,Action assigned with due date
+AS045-0030,Business Operations,Procurement and Purchase Approval Procedure,2026-07-30,Security,Under Review,High,EV-045-0030,Validated against source record
+AS045-0031,Business Operations,Procurement and Purchase Approval Procedure,2026-08-06,Support,In Progress,Low,EV-045-0031,Exception documented for review
+AS045-0032,Business Operations,Procurement and Purchase Approval Procedure,2026-08-13,Finance,Open,Medium,EV-045-0032,Validated against source record
+AS045-0033,Business Operations,Procurement and Purchase Approval Procedure,2026-08-20,Support,Under Review,Medium,EV-045-0033,Awaiting manager review
+AS045-0034,Business Operations,Procurement and Purchase Approval Procedure,2026-08-27,Finance,Under Review,Low,EV-045-0034,Validated against source record
+AS045-0035,Business Operations,Procurement and Purchase Approval Procedure,2026-09-03,Customer Success,In Progress,High,EV-045-0035,Evidence attached and checked
+AS045-0036,Business Operations,Procurement and Purchase Approval Procedure,2026-09-10,Finance,Under Review,Low,EV-045-0036,Validated against source record
+AS045-0037,Business Operations,Procurement and Purchase Approval Procedure,2026-09-17,Support,Under Review,Medium,EV-045-0037,Evidence attached and checked
+AS045-0038,Business Operations,Procurement and Purchase Approval Procedure,2026-09-24,Sales,In Progress,Low,EV-045-0038,Exception documented for review
+AS045-0039,Business Operations,Procurement and Purchase Approval Procedure,2026-10-01,Support,Under Review,High,EV-045-0039,Validated against source record
+AS045-0040,Business Operations,Procurement and Purchase Approval Procedure,2026-10-08,Finance,Under Review,Low,EV-045-0040,Exception documented for review

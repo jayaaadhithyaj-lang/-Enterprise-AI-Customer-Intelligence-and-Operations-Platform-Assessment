@@ -1,0 +1,41 @@
+record_id,category,process_area,record_date,owner_team,status,risk_level,evidence_reference,notes
+AS040-0001,Recruitment,Interview Evaluation and Scorecard Guide,2026-01-08,Operations,Open,Medium,EV-040-0001,Evidence attached and checked
+AS040-0002,Recruitment,Interview Evaluation and Scorecard Guide,2026-01-15,Customer Success,Under Review,High,EV-040-0002,Action assigned with due date
+AS040-0003,Recruitment,Interview Evaluation and Scorecard Guide,2026-01-22,Customer Success,Complete,Low,EV-040-0003,Action assigned with due date
+AS040-0004,Recruitment,Interview Evaluation and Scorecard Guide,2026-01-29,Security,Open,Medium,EV-040-0004,Evidence attached and checked
+AS040-0005,Recruitment,Interview Evaluation and Scorecard Guide,2026-02-05,Operations,In Progress,High,EV-040-0005,Validated against source record
+AS040-0006,Recruitment,Interview Evaluation and Scorecard Guide,2026-02-12,People Operations,Open,Low,EV-040-0006,Exception documented for review
+AS040-0007,Recruitment,Interview Evaluation and Scorecard Guide,2026-02-19,Sales,Complete,High,EV-040-0007,Validated against source record
+AS040-0008,Recruitment,Interview Evaluation and Scorecard Guide,2026-02-26,Finance,Open,Medium,EV-040-0008,Action assigned with due date
+AS040-0009,Recruitment,Interview Evaluation and Scorecard Guide,2026-03-05,Finance,Complete,Medium,EV-040-0009,Evidence attached and checked
+AS040-0010,Recruitment,Interview Evaluation and Scorecard Guide,2026-03-12,People Operations,Complete,Medium,EV-040-0010,Awaiting manager review
+AS040-0011,Recruitment,Interview Evaluation and Scorecard Guide,2026-03-19,Security,Under Review,Low,EV-040-0011,Evidence attached and checked
+AS040-0012,Recruitment,Interview Evaluation and Scorecard Guide,2026-03-26,Sales,Open,Low,EV-040-0012,Exception documented for review
+AS040-0013,Recruitment,Interview Evaluation and Scorecard Guide,2026-04-02,Customer Success,Under Review,High,EV-040-0013,Evidence attached and checked
+AS040-0014,Recruitment,Interview Evaluation and Scorecard Guide,2026-04-09,Sales,Under Review,Low,EV-040-0014,Action assigned with due date
+AS040-0015,Recruitment,Interview Evaluation and Scorecard Guide,2026-04-16,Customer Success,Open,Medium,EV-040-0015,Evidence attached and checked
+AS040-0016,Recruitment,Interview Evaluation and Scorecard Guide,2026-04-23,Security,In Progress,High,EV-040-0016,Awaiting manager review
+AS040-0017,Recruitment,Interview Evaluation and Scorecard Guide,2026-04-30,Sales,Under Review,Medium,EV-040-0017,Validated against source record
+AS040-0018,Recruitment,Interview Evaluation and Scorecard Guide,2026-05-07,Finance,Open,Medium,EV-040-0018,Validated against source record
+AS040-0019,Recruitment,Interview Evaluation and Scorecard Guide,2026-05-14,Security,Under Review,Low,EV-040-0019,Action assigned with due date
+AS040-0020,Recruitment,Interview Evaluation and Scorecard Guide,2026-05-21,Finance,Open,Low,EV-040-0020,Validated against source record
+AS040-0021,Recruitment,Interview Evaluation and Scorecard Guide,2026-05-28,Security,Complete,High,EV-040-0021,Awaiting manager review
+AS040-0022,Recruitment,Interview Evaluation and Scorecard Guide,2026-06-04,Customer Success,Under Review,Low,EV-040-0022,Action assigned with due date
+AS040-0023,Recruitment,Interview Evaluation and Scorecard Guide,2026-06-11,Sales,Complete,Low,EV-040-0023,Awaiting manager review
+AS040-0024,Recruitment,Interview Evaluation and Scorecard Guide,2026-06-18,Finance,Under Review,Medium,EV-040-0024,Validated against source record
+AS040-0025,Recruitment,Interview Evaluation and Scorecard Guide,2026-06-25,Customer Success,Under Review,Medium,EV-040-0025,Exception documented for review
+AS040-0026,Recruitment,Interview Evaluation and Scorecard Guide,2026-07-02,Support,Complete,Low,EV-040-0026,Awaiting manager review
+AS040-0027,Recruitment,Interview Evaluation and Scorecard Guide,2026-07-09,People Operations,In Progress,High,EV-040-0027,Action assigned with due date
+AS040-0028,Recruitment,Interview Evaluation and Scorecard Guide,2026-07-16,Support,In Progress,High,EV-040-0028,Action assigned with due date
+AS040-0029,Recruitment,Interview Evaluation and Scorecard Guide,2026-07-23,People Operations,In Progress,High,EV-040-0029,Exception documented for review
+AS040-0030,Recruitment,Interview Evaluation and Scorecard Guide,2026-07-30,Finance,Under Review,Low,EV-040-0030,Exception documented for review
+AS040-0031,Recruitment,Interview Evaluation and Scorecard Guide,2026-08-06,Customer Success,In Progress,High,EV-040-0031,Exception documented for review
+AS040-0032,Recruitment,Interview Evaluation and Scorecard Guide,2026-08-13,Security,Open,Low,EV-040-0032,Validated against source record
+AS040-0033,Recruitment,Interview Evaluation and Scorecard Guide,2026-08-20,Sales,Under Review,Low,EV-040-0033,Exception documented for review
+AS040-0034,Recruitment,Interview Evaluation and Scorecard Guide,2026-08-27,Sales,In Progress,Medium,EV-040-0034,Action assigned with due date
+AS040-0035,Recruitment,Interview Evaluation and Scorecard Guide,2026-09-03,Customer Success,Complete,Low,EV-040-0035,Awaiting manager review
+AS040-0036,Recruitment,Interview Evaluation and Scorecard Guide,2026-09-10,Finance,Open,High,EV-040-0036,Validated against source record
+AS040-0037,Recruitment,Interview Evaluation and Scorecard Guide,2026-09-17,Operations,Under Review,Medium,EV-040-0037,Awaiting manager review
+AS040-0038,Recruitment,Interview Evaluation and Scorecard Guide,2026-09-24,Support,Under Review,Medium,EV-040-0038,Exception documented for review
+AS040-0039,Recruitment,Interview Evaluation and Scorecard Guide,2026-10-01,People Operations,Under Review,High,EV-040-0039,Validated against source record
+AS040-0040,Recruitment,Interview Evaluation and Scorecard Guide,2026-10-08,Operations,In Progress,Low,EV-040-0040,Evidence attached and checked

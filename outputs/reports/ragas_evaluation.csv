@@ -1,0 +1,960 @@
+question_id,question,expected_answer,generated_answer,retrieved_contexts,faithfulness,answer_relevancy,context_precision
+GQ-001,What authentication control is mandatory for company accounts?,Multi-factor authentication (MFA) is required for company accounts.,"Multi-factor authentication is required for company accounts (AS-DOC-002_Data_Classification_and_Handling_Standard.pdf, Page 3).","[Source: AS-DOC-002_Data_Classification_and_Handling_Standard.pdf, Page 3]
+security or privacy incidents must be reported through the incident channel without waiting to confirm the full impact.
+Mandatory security rules
+Multi-factor authentication is required for company accounts. Access is granted through role-based groups and
+reviewed
+quarterly by the relevant manager. Confidential files must be stored in approved company repositories; public
+file-sharing
+links are prohibited for confidential or restricted information. Security incidents must be reported immediately to the
+Security Operations channel.
+
+[Source: AS-DOC-005_Records_Retention_and_Disposal_Policy.pdf, Page 3]
+security or privacy incidents must be reported through the incident channel without waiting to confirm the full impact.
+Mandatory security rules
+Multi-factor authentication is required for company accounts. Access is granted through role-based groups and
+reviewed
+quarterly by the relevant manager. Confidential files must be stored in approved company repositories; public
+file-sharing
+links are prohibited for confidential or restricted information. Security incidents must be reported immediately to the
+Security Operations channel.
+
+[Source: AS-DOC-004_Privacy_and_Personal_Data_Protection_Policy.pdf, Page 3]
+security or privacy incidents must be reported through the incident channel without waiting to confirm the full impact.
+Mandatory security rules
+Multi-factor authentication is required for company accounts. Access is granted through role-based groups and
+reviewed
+quarterly by the relevant manager. Confidential files must be stored in approved company repositories; public
+file-sharing
+links are prohibited for confidential or restricted information. Security incidents must be reported immediately to the
+Security Operations channel.
+
+[Source: AS-DOC-006_Incident_Reporting_and_Response_Policy.pdf, Page 3]
+security or privacy incidents must be reported through the incident channel without waiting to confirm the full impact.
+Mandatory security rules
+Multi-factor authentication is required for company accounts. Access is granted through role-based groups and
+reviewed
+quarterly by the relevant manager. Confidential files must be stored in approved company repositories; public
+file-sharing
+links are prohibited for confidential or restricted information. Security incidents must be reported immediately to the
+Security Operations channel.
+
+[Source: AS-DOC-007_Remote_Work_and_Device_Security_Policy.pdf, Page 3]
+security or privacy incidents must be reported through the incident channel without waiting to confirm the full impact.
+Mandatory security rules
+Multi-factor authentication is required for company accounts. Access is granted through role-based groups and
+reviewed
+quarterly by the relevant manager. Confidential files must be stored in approved company repositories; public
+file-sharing
+links are prohibited for confidential or restricted information. Security incidents must be reported immediately to the
+Security Operations channel.",0.5,0.6400645266034831,0.99999999998
+GQ-002,How often must role-based access be reviewed?,Role-based access is reviewed quarterly by the relevant manager.,"Role-based access must be reviewed quarterly by the relevant manager (AS-DOC-002_Data_Classification_and_Handling_Standard.pdf, Page 3).","[Source: AS-DOC-002_Data_Classification_and_Handling_Standard.pdf, Page 3]
+security or privacy incidents must be reported through the incident channel without waiting to confirm the full impact.
+Mandatory security rules
+Multi-factor authentication is required for company accounts. Access is granted through role-based groups and
+reviewed
+quarterly by the relevant manager. Confidential files must be stored in approved company repositories; public
+file-sharing
+links are prohibited for confidential or restricted information. Security incidents must be reported immediately to the
+Security Operations channel.
+
+[Source: AS-DOC-005_Records_Retention_and_Disposal_Policy.pdf, Page 3]
+security or privacy incidents must be reported through the incident channel without waiting to confirm the full impact.
+Mandatory security rules
+Multi-factor authentication is required for company accounts. Access is granted through role-based groups and
+reviewed
+quarterly by the relevant manager. Confidential files must be stored in approved company repositories; public
+file-sharing
+links are prohibited for confidential or restricted information. Security incidents must be reported immediately to the
+Security Operations channel.
+
+[Source: AS-DOC-006_Incident_Reporting_and_Response_Policy.pdf, Page 3]
+security or privacy incidents must be reported through the incident channel without waiting to confirm the full impact.
+Mandatory security rules
+Multi-factor authentication is required for company accounts. Access is granted through role-based groups and
+reviewed
+quarterly by the relevant manager. Confidential files must be stored in approved company repositories; public
+file-sharing
+links are prohibited for confidential or restricted information. Security incidents must be reported immediately to the
+Security Operations channel.
+
+[Source: AS-DOC-004_Privacy_and_Personal_Data_Protection_Policy.pdf, Page 3]
+security or privacy incidents must be reported through the incident channel without waiting to confirm the full impact.
+Mandatory security rules
+Multi-factor authentication is required for company accounts. Access is granted through role-based groups and
+reviewed
+quarterly by the relevant manager. Confidential files must be stored in approved company repositories; public
+file-sharing
+links are prohibited for confidential or restricted information. Security incidents must be reported immediately to the
+Security Operations channel.
+
+[Source: AS-DOC-007_Remote_Work_and_Device_Security_Policy.pdf, Page 3]
+security or privacy incidents must be reported through the incident channel without waiting to confirm the full impact.
+Mandatory security rules
+Multi-factor authentication is required for company accounts. Access is granted through role-based groups and
+reviewed
+quarterly by the relevant manager. Confidential files must be stored in approved company repositories; public
+file-sharing
+links are prohibited for confidential or restricted information. Security incidents must be reported immediately to the
+Security Operations channel.",0.6666666666666666,0.9999999999997676,0.99999999998
+GQ-003,Where should confidential files be stored?,They must be stored in approved company repositories; public file-sharing links are prohibited for confidential or restricted information.,"Confidential files must be stored in approved company repositories; public file-sharing links are prohibited for confidential or restricted information (AS-DOC-008_Business_Continuity_and_Disaster_Recovery_Policy.pdf, Page 3).","[Source: AS-DOC-008_Business_Continuity_and_Disaster_Recovery_Policy.pdf, Page 3]
+Where information is classified, use the classification label and approved storage and transfer methods. Suspected
+security or privacy incidents must be reported through the incident channel without waiting to confirm the full impact.
+Mandatory security rules
+Multi-factor authentication is required for company accounts. Access is granted through role-based groups and
+reviewed
+quarterly by the relevant manager. Confidential files must be stored in approved company repositories; public
+file-sharing
+links are prohibited for confidential or restricted information. Security incidents must be reported immediately to the
+Security Operations channel.
+
+[Source: AS-DOC-003_Access_Control_and_Identity_Management_Policy.pdf, Page 3]
+Where information is classified, use the classification label and approved storage and transfer methods. Suspected
+security or privacy incidents must be reported through the incident channel without waiting to confirm the full impact.
+Mandatory security rules
+Multi-factor authentication is required for company accounts. Access is granted through role-based groups and
+reviewed
+quarterly by the relevant manager. Confidential files must be stored in approved company repositories; public
+file-sharing
+links are prohibited for confidential or restricted information. Security incidents must be reported immediately to the
+Security Operations channel.
+
+[Source: AS-DOC-001_Information_Security_and_Acceptable_Use_Policy.pdf, Page 3]
+Where information is classified, use the classification label and approved storage and transfer methods. Suspected
+security or privacy incidents must be reported through the incident channel without waiting to confirm the full impact.
+Mandatory security rules
+Multi-factor authentication is required for company accounts. Access is granted through role-based groups and
+reviewed
+quarterly by the relevant manager. Confidential files must be stored in approved company repositories; public
+file-sharing
+links are prohibited for confidential or restricted information. Security incidents must be reported immediately to the
+Security Operations channel.
+
+[Source: AS-DOC-002_Data_Classification_and_Handling_Standard.pdf, Page 3]
+security or privacy incidents must be reported through the incident channel without waiting to confirm the full impact.
+Mandatory security rules
+Multi-factor authentication is required for company accounts. Access is granted through role-based groups and
+reviewed
+quarterly by the relevant manager. Confidential files must be stored in approved company repositories; public
+file-sharing
+links are prohibited for confidential or restricted information. Security incidents must be reported immediately to the
+Security Operations channel.
+
+[Source: AS-DOC-005_Records_Retention_and_Disposal_Policy.pdf, Page 3]
+security or privacy incidents must be reported through the incident channel without waiting to confirm the full impact.
+Mandatory security rules
+Multi-factor authentication is required for company accounts. Access is granted through role-based groups and
+reviewed
+quarterly by the relevant manager. Confidential files must be stored in approved company repositories; public
+file-sharing
+links are prohibited for confidential or restricted information. Security incidents must be reported immediately to the
+Security Operations channel.",1.0,0.9898901512566874,0.99999999998
+GQ-004,When should a suspected security incident be reported?,It must be reported immediately to the Security Operations channel.,"A suspected security incident should be reported immediately through the incident channel without waiting to confirm the full impact (AS-DOC-008_Business_Continuity_and_Disaster_Recovery_Policy.pdf, Page 3; AS-DOC-001_Information_Security_and_Acceptable_Use_Policy.pdf, Page 3; AS-DOC-003_Access_Control_and_Identity_Management_Policy.pdf, Page 3; AS-DOC-005_Records_Retention_and_Disposal_Policy.pdf, Page 3; AS-DOC-004_Privacy_and_Personal_Data_Protection_Policy.pdf, Page 3).","[Source: AS-DOC-008_Business_Continuity_and_Disaster_Recovery_Policy.pdf, Page 3]
+Where information is classified, use the classification label and approved storage and transfer methods. Suspected
+security or privacy incidents must be reported through the incident channel without waiting to confirm the full impact.
+Mandatory security rules
+Multi-factor authentication is required for company accounts. Access is granted through role-based groups and
+reviewed
+quarterly by the relevant manager. Confidential files must be stored in approved company repositories; public
+file-sharing
+links are prohibited for confidential or restricted information. Security incidents must be reported immediately to the
+Security Operations channel.
+
+[Source: AS-DOC-001_Information_Security_and_Acceptable_Use_Policy.pdf, Page 3]
+Where information is classified, use the classification label and approved storage and transfer methods. Suspected
+security or privacy incidents must be reported through the incident channel without waiting to confirm the full impact.
+Mandatory security rules
+Multi-factor authentication is required for company accounts. Access is granted through role-based groups and
+reviewed
+quarterly by the relevant manager. Confidential files must be stored in approved company repositories; public
+file-sharing
+links are prohibited for confidential or restricted information. Security incidents must be reported immediately to the
+Security Operations channel.
+
+[Source: AS-DOC-003_Access_Control_and_Identity_Management_Policy.pdf, Page 3]
+Where information is classified, use the classification label and approved storage and transfer methods. Suspected
+security or privacy incidents must be reported through the incident channel without waiting to confirm the full impact.
+Mandatory security rules
+Multi-factor authentication is required for company accounts. Access is granted through role-based groups and
+reviewed
+quarterly by the relevant manager. Confidential files must be stored in approved company repositories; public
+file-sharing
+links are prohibited for confidential or restricted information. Security incidents must be reported immediately to the
+Security Operations channel.
+
+[Source: AS-DOC-005_Records_Retention_and_Disposal_Policy.pdf, Page 3]
+security or privacy incidents must be reported through the incident channel without waiting to confirm the full impact.
+Mandatory security rules
+Multi-factor authentication is required for company accounts. Access is granted through role-based groups and
+reviewed
+quarterly by the relevant manager. Confidential files must be stored in approved company repositories; public
+file-sharing
+links are prohibited for confidential or restricted information. Security incidents must be reported immediately to the
+Security Operations channel.
+
+[Source: AS-DOC-004_Privacy_and_Personal_Data_Protection_Policy.pdf, Page 3]
+security or privacy incidents must be reported through the incident channel without waiting to confirm the full impact.
+Mandatory security rules
+Multi-factor authentication is required for company accounts. Access is granted through role-based groups and
+reviewed
+quarterly by the relevant manager. Confidential files must be stored in approved company repositories; public
+file-sharing
+links are prohibited for confidential or restricted information. Security incidents must be reported immediately to the
+Security Operations channel.",1.0,0.8032918936855422,0.99999999998
+GQ-005,Which evidence groups are used in customer health reviews?,"Product adoption, support experience, stakeholder engagement, commercial status and customer feedback.","The customer health review uses five evidence groups: product adoption, support experience, stakeholder engagement, commercial status, and customer feedback (Source: AS-DOC-013_Customer_Renewal_Management_Playbook.pdf, Page 3).","[Source: AS-DOC-013_Customer_Renewal_Management_Playbook.pdf, Page 3]
+assessments should combine product adoption, support experience, stakeholder engagement, commercial status and
+verified customer feedback.
+Customer health indicators
+The customer health review uses five evidence groups: product adoption, support experience, stakeholder
+engagement,
+commercial status and customer feedback. A red health status requires a documented recovery plan, an accountable
+owner and a next review date. Health status must not be changed solely to improve a team dashboard.
+
+[Source: AS-DOC-010_Customer_Account_Lifecycle_Standard.pdf, Page 3]
+support history. Customer-facing commitments must be recorded with an owner and due date. Health and renewal
+assessments should combine product adoption, support experience, stakeholder engagement, commercial status and
+verified customer feedback.
+Customer health indicators
+The customer health review uses five evidence groups: product adoption, support experience, stakeholder
+engagement,
+commercial status and customer feedback. A red health status requires a documented recovery plan, an accountable
+owner and a next review date. Health status must not be changed solely to improve a team dashboard.
+
+[Source: AS-DOC-011_Customer_Health_Scoring_Framework.pdf, Page 3]
+support history. Customer-facing commitments must be recorded with an owner and due date. Health and renewal
+assessments should combine product adoption, support experience, stakeholder engagement, commercial status and
+verified customer feedback.
+Customer health indicators
+The customer health review uses five evidence groups: product adoption, support experience, stakeholder
+engagement,
+commercial status and customer feedback. A red health status requires a documented recovery plan, an accountable
+owner and a next review date. Health status must not be changed solely to improve a team dashboard.
+
+[Source: AS-DOC-016_Customer_Feedback_and_Voice_of_Customer_Process.pdf, Page 3]
+support history. Customer-facing commitments must be recorded with an owner and due date. Health and renewal
+assessments should combine product adoption, support experience, stakeholder engagement, commercial status and
+verified customer feedback.
+Customer health indicators
+The customer health review uses five evidence groups: product adoption, support experience, stakeholder
+engagement,
+commercial status and customer feedback. A red health status requires a documented recovery plan, an accountable
+owner and a next review date. Health status must not be changed solely to improve a team dashboard.
+
+[Source: AS-DOC-009_Customer_Onboarding_and_Verification_Procedure.pdf, Page 3]
+support history. Customer-facing commitments must be recorded with an owner and due date. Health and renewal
+assessments should combine product adoption, support experience, stakeholder engagement, commercial status and
+verified customer feedback.
+Customer health indicators
+The customer health review uses five evidence groups: product adoption, support experience, stakeholder
+engagement,
+commercial status and customer feedback. A red health status requires a documented recovery plan, an accountable
+owner and a next review date. Health status must not be changed solely to improve a team dashboard.",0.5714285714285714,0.9399539670929968,0.99999999998
+GQ-006,What is required when a customer receives a red health status?,"A documented recovery plan, an accountable owner and a next review date are required.","When a customer receives a red health status, it requires a documented recovery plan, an accountable owner, and a next review date. Additionally, the health status must not be changed solely to improve a team dashboard (Source: AS-DOC-013_Customer_Renewal_Management_Playbook.pdf, Page 3).","[Source: AS-DOC-013_Customer_Renewal_Management_Playbook.pdf, Page 3]
+assessments should combine product adoption, support experience, stakeholder engagement, commercial status and
+verified customer feedback.
+Customer health indicators
+The customer health review uses five evidence groups: product adoption, support experience, stakeholder
+engagement,
+commercial status and customer feedback. A red health status requires a documented recovery plan, an accountable
+owner and a next review date. Health status must not be changed solely to improve a team dashboard.
+
+[Source: AS-DOC-010_Customer_Account_Lifecycle_Standard.pdf, Page 3]
+support history. Customer-facing commitments must be recorded with an owner and due date. Health and renewal
+assessments should combine product adoption, support experience, stakeholder engagement, commercial status and
+verified customer feedback.
+Customer health indicators
+The customer health review uses five evidence groups: product adoption, support experience, stakeholder
+engagement,
+commercial status and customer feedback. A red health status requires a documented recovery plan, an accountable
+owner and a next review date. Health status must not be changed solely to improve a team dashboard.
+
+[Source: AS-DOC-009_Customer_Onboarding_and_Verification_Procedure.pdf, Page 3]
+support history. Customer-facing commitments must be recorded with an owner and due date. Health and renewal
+assessments should combine product adoption, support experience, stakeholder engagement, commercial status and
+verified customer feedback.
+Customer health indicators
+The customer health review uses five evidence groups: product adoption, support experience, stakeholder
+engagement,
+commercial status and customer feedback. A red health status requires a documented recovery plan, an accountable
+owner and a next review date. Health status must not be changed solely to improve a team dashboard.
+
+[Source: AS-DOC-016_Customer_Feedback_and_Voice_of_Customer_Process.pdf, Page 3]
+support history. Customer-facing commitments must be recorded with an owner and due date. Health and renewal
+assessments should combine product adoption, support experience, stakeholder engagement, commercial status and
+verified customer feedback.
+Customer health indicators
+The customer health review uses five evidence groups: product adoption, support experience, stakeholder
+engagement,
+commercial status and customer feedback. A red health status requires a documented recovery plan, an accountable
+owner and a next review date. Health status must not be changed solely to improve a team dashboard.
+
+[Source: AS-DOC-012_Customer_Communication_and_Consent_Standard.pdf, Page 3]
+support history. Customer-facing commitments must be recorded with an owner and due date. Health and renewal
+assessments should combine product adoption, support experience, stakeholder engagement, commercial status and
+verified customer feedback.
+Customer health indicators
+The customer health review uses five evidence groups: product adoption, support experience, stakeholder
+engagement,
+commercial status and customer feedback. A red health status requires a documented recovery plan, an accountable
+owner and a next review date. Health status must not be changed solely to improve a team dashboard.",1.0,0.9831828113413708,0.99999999998
+GQ-007,Can a customer health status be changed just to improve a dashboard?,No. Health status must not be changed solely to improve a team dashboard.,"No, a customer health status must not be changed solely to improve a team dashboard (AS-DOC-013_Customer_Renewal_Management_Playbook.pdf, Page 3).","[Source: AS-DOC-013_Customer_Renewal_Management_Playbook.pdf, Page 3]
+assessments should combine product adoption, support experience, stakeholder engagement, commercial status and
+verified customer feedback.
+Customer health indicators
+The customer health review uses five evidence groups: product adoption, support experience, stakeholder
+engagement,
+commercial status and customer feedback. A red health status requires a documented recovery plan, an accountable
+owner and a next review date. Health status must not be changed solely to improve a team dashboard.
+
+[Source: AS-DOC-010_Customer_Account_Lifecycle_Standard.pdf, Page 3]
+support history. Customer-facing commitments must be recorded with an owner and due date. Health and renewal
+assessments should combine product adoption, support experience, stakeholder engagement, commercial status and
+verified customer feedback.
+Customer health indicators
+The customer health review uses five evidence groups: product adoption, support experience, stakeholder
+engagement,
+commercial status and customer feedback. A red health status requires a documented recovery plan, an accountable
+owner and a next review date. Health status must not be changed solely to improve a team dashboard.
+
+[Source: AS-DOC-009_Customer_Onboarding_and_Verification_Procedure.pdf, Page 3]
+support history. Customer-facing commitments must be recorded with an owner and due date. Health and renewal
+assessments should combine product adoption, support experience, stakeholder engagement, commercial status and
+verified customer feedback.
+Customer health indicators
+The customer health review uses five evidence groups: product adoption, support experience, stakeholder
+engagement,
+commercial status and customer feedback. A red health status requires a documented recovery plan, an accountable
+owner and a next review date. Health status must not be changed solely to improve a team dashboard.
+
+[Source: AS-DOC-015_Customer_Data_Quality_and_Duplicate_Resolution.pdf, Page 3]
+support history. Customer-facing commitments must be recorded with an owner and due date. Health and renewal
+assessments should combine product adoption, support experience, stakeholder engagement, commercial status and
+verified customer feedback.
+Customer health indicators
+The customer health review uses five evidence groups: product adoption, support experience, stakeholder
+engagement,
+commercial status and customer feedback. A red health status requires a documented recovery plan, an accountable
+owner and a next review date. Health status must not be changed solely to improve a team dashboard.
+
+[Source: AS-DOC-014_Customer_Escalation_and_Relationship_Ownership.pdf, Page 3]
+support history. Customer-facing commitments must be recorded with an owner and due date. Health and renewal
+assessments should combine product adoption, support experience, stakeholder engagement, commercial status and
+verified customer feedback.
+Customer health indicators
+The customer health review uses five evidence groups: product adoption, support experience, stakeholder
+engagement,
+commercial status and customer feedback. A red health status requires a documented recovery plan, an accountable
+owner and a next review date. Health status must not be changed solely to improve a team dashboard.",1.0,0.9365468068159375,0.99999999998
+GQ-008,What is the target first response time for a P1 support ticket?,15 minutes.,"The target first response time for a P1 support ticket is 15 minutes (Source: AS-DOC-026_Priority_and_SLA_Management_Policy.docx, page 1).","[Source: AS-DOC-026_Priority_and_SLA_Management_Policy.docx, Page None]
+explain current status, workaround where available, next action and expected update cadence.
+Priority and response targets
+P1 means a critical outage or severe business impact affecting multiple users or a critical workflow; target first response is 15 minutes and updates are issued every 30 minutes. P2 means a major degradation with a viable workaround; target first response is 1 business hour and updates are issued every 4 business hours. P3 is a standard issue; target first response is 1 business day. P4 is a low-impact request or question; target first response is 2 business days.
+Document history
+Version 1.0 — issued 02 December 2026. Owner: Operations Governance. Review: annual and after material change.
+
+[Source: AS-DOC-029_Bug_Escalation_and_Engineering_Handoff.docx, Page None]
+s should explain current status, workaround where available, next action and expected update cadence.
+Priority and response targets
+P1 means a critical outage or severe business impact affecting multiple users or a critical workflow; target first response is 15 minutes and updates are issued every 30 minutes. P2 means a major degradation with a viable workaround; target first response is 1 business hour and updates are issued every 4 business hours. P3 is a standard issue; target first response is 1 business day. P4 is a low-impact request or question; target first response is 2 business days.
+Document history
+Version 1.0 — issued 02 December 2026. Owner: Operations Governance. Review: annual and after material change.
+
+[Source: AS-DOC-025_Support_Ticket_Classification_Standard.docx, Page None]
+s should explain current status, workaround where available, next action and expected update cadence.
+Priority and response targets
+P1 means a critical outage or severe business impact affecting multiple users or a critical workflow; target first response is 15 minutes and updates are issued every 30 minutes. P2 means a major degradation with a viable workaround; target first response is 1 business hour and updates are issued every 4 business hours. P3 is a standard issue; target first response is 1 business day. P4 is a low-impact request or question; target first response is 2 business days.
+Document history
+Version 1.0 — issued 02 December 2026. Owner: Operations Governance. Review: annual and after material change.
+
+[Source: AS-DOC-032_Support_Queue_and_Workforce_Management.docx, Page None]
+s should explain current status, workaround where available, next action and expected update cadence.
+Priority and response targets
+P1 means a critical outage or severe business impact affecting multiple users or a critical workflow; target first response is 15 minutes and updates are issued every 30 minutes. P2 means a major degradation with a viable workaround; target first response is 1 business hour and updates are issued every 4 business hours. P3 is a standard issue; target first response is 1 business day. P4 is a low-impact request or question; target first response is 2 business days.
+Document history
+Version 1.0 — issued 02 December 2026. Owner: Operations Governance. Review: annual and after material change.
+
+[Source: AS-DOC-030_Support_Quality_Assurance_Rubric.docx, Page None]
+lain current status, workaround where available, next action and expected update cadence.
+Priority and response targets
+P1 means a critical outage or severe business impact affecting multiple users or a critical workflow; target first response is 15 minutes and updates are issued every 30 minutes. P2 means a major degradation with a viable workaround; target first response is 1 business hour and updates are issued every 4 business hours. P3 is a standard issue; target first response is 1 business day. P4 is a low-impact request or question; target first response is 2 business days.
+Document history
+Version 1.0 — issued 02 December 2026. Owner: Operations Governance. Review: annual and after material change.",0.5,0.9999999999999999,0.99999999998
+GQ-009,How frequently should customers receive updates for a P1 issue?,Every 30 minutes.,"Customers should receive updates for a P1 issue every 30 minutes (Source: AS-DOC-027_Major_Incident_Customer_Communication_Plan.docx, page not specified).","[Source: AS-DOC-027_Major_Incident_Customer_Communication_Plan.docx, Page None]
+r updates should explain current status, workaround where available, next action and expected update cadence.
+Priority and response targets
+P1 means a critical outage or severe business impact affecting multiple users or a critical workflow; target first response is 15 minutes and updates are issued every 30 minutes. P2 means a major degradation with a viable workaround; target first response is 1 business hour and updates are issued every 4 business hours. P3 is a standard issue; target first response is 1 business day. P4 is a low-impact request or question; target first response is 2 business days.
+Document history
+Version 1.0 — issued 02 December 2026. Owner: Operations Governance. Review: annual and after material change.
+
+[Source: AS-DOC-032_Support_Queue_and_Workforce_Management.docx, Page None]
+s should explain current status, workaround where available, next action and expected update cadence.
+Priority and response targets
+P1 means a critical outage or severe business impact affecting multiple users or a critical workflow; target first response is 15 minutes and updates are issued every 30 minutes. P2 means a major degradation with a viable workaround; target first response is 1 business hour and updates are issued every 4 business hours. P3 is a standard issue; target first response is 1 business day. P4 is a low-impact request or question; target first response is 2 business days.
+Document history
+Version 1.0 — issued 02 December 2026. Owner: Operations Governance. Review: annual and after material change.
+
+[Source: AS-DOC-029_Bug_Escalation_and_Engineering_Handoff.docx, Page None]
+s should explain current status, workaround where available, next action and expected update cadence.
+Priority and response targets
+P1 means a critical outage or severe business impact affecting multiple users or a critical workflow; target first response is 15 minutes and updates are issued every 30 minutes. P2 means a major degradation with a viable workaround; target first response is 1 business hour and updates are issued every 4 business hours. P3 is a standard issue; target first response is 1 business day. P4 is a low-impact request or question; target first response is 2 business days.
+Document history
+Version 1.0 — issued 02 December 2026. Owner: Operations Governance. Review: annual and after material change.
+
+[Source: AS-DOC-025_Support_Ticket_Classification_Standard.docx, Page None]
+s should explain current status, workaround where available, next action and expected update cadence.
+Priority and response targets
+P1 means a critical outage or severe business impact affecting multiple users or a critical workflow; target first response is 15 minutes and updates are issued every 30 minutes. P2 means a major degradation with a viable workaround; target first response is 1 business hour and updates are issued every 4 business hours. P3 is a standard issue; target first response is 1 business day. P4 is a low-impact request or question; target first response is 2 business days.
+Document history
+Version 1.0 — issued 02 December 2026. Owner: Operations Governance. Review: annual and after material change.
+
+[Source: AS-DOC-031_Service_Credit_and_Complaint_Resolution.docx, Page None]
+tes should explain current status, workaround where available, next action and expected update cadence.
+Priority and response targets
+P1 means a critical outage or severe business impact affecting multiple users or a critical workflow; target first response is 15 minutes and updates are issued every 30 minutes. P2 means a major degradation with a viable workaround; target first response is 1 business hour and updates are issued every 4 business hours. P3 is a standard issue; target first response is 1 business day. P4 is a low-impact request or question; target first response is 2 business days.
+Document history
+Version 1.0 — issued 02 December 2026. Owner: Operations Governance. Review: annual and after material change.",1.0,0.9949671329456371,0.99999999998
+GQ-010,What is the target first response time for a P2 support ticket?,1 business hour.,"The target first response time for a P2 support ticket is 1 business hour (Source: AS-DOC-026_Priority_and_SLA_Management_Policy.docx, page not specified).","[Source: AS-DOC-026_Priority_and_SLA_Management_Policy.docx, Page None]
+explain current status, workaround where available, next action and expected update cadence.
+Priority and response targets
+P1 means a critical outage or severe business impact affecting multiple users or a critical workflow; target first response is 15 minutes and updates are issued every 30 minutes. P2 means a major degradation with a viable workaround; target first response is 1 business hour and updates are issued every 4 business hours. P3 is a standard issue; target first response is 1 business day. P4 is a low-impact request or question; target first response is 2 business days.
+Document history
+Version 1.0 — issued 02 December 2026. Owner: Operations Governance. Review: annual and after material change.
+
+[Source: AS-DOC-032_Support_Queue_and_Workforce_Management.docx, Page None]
+s should explain current status, workaround where available, next action and expected update cadence.
+Priority and response targets
+P1 means a critical outage or severe business impact affecting multiple users or a critical workflow; target first response is 15 minutes and updates are issued every 30 minutes. P2 means a major degradation with a viable workaround; target first response is 1 business hour and updates are issued every 4 business hours. P3 is a standard issue; target first response is 1 business day. P4 is a low-impact request or question; target first response is 2 business days.
+Document history
+Version 1.0 — issued 02 December 2026. Owner: Operations Governance. Review: annual and after material change.
+
+[Source: AS-DOC-025_Support_Ticket_Classification_Standard.docx, Page None]
+s should explain current status, workaround where available, next action and expected update cadence.
+Priority and response targets
+P1 means a critical outage or severe business impact affecting multiple users or a critical workflow; target first response is 15 minutes and updates are issued every 30 minutes. P2 means a major degradation with a viable workaround; target first response is 1 business hour and updates are issued every 4 business hours. P3 is a standard issue; target first response is 1 business day. P4 is a low-impact request or question; target first response is 2 business days.
+Document history
+Version 1.0 — issued 02 December 2026. Owner: Operations Governance. Review: annual and after material change.
+
+[Source: AS-DOC-029_Bug_Escalation_and_Engineering_Handoff.docx, Page None]
+s should explain current status, workaround where available, next action and expected update cadence.
+Priority and response targets
+P1 means a critical outage or severe business impact affecting multiple users or a critical workflow; target first response is 15 minutes and updates are issued every 30 minutes. P2 means a major degradation with a viable workaround; target first response is 1 business hour and updates are issued every 4 business hours. P3 is a standard issue; target first response is 1 business day. P4 is a low-impact request or question; target first response is 2 business days.
+Document history
+Version 1.0 — issued 02 December 2026. Owner: Operations Governance. Review: annual and after material change.
+
+[Source: AS-DOC-030_Support_Quality_Assurance_Rubric.docx, Page None]
+lain current status, workaround where available, next action and expected update cadence.
+Priority and response targets
+P1 means a critical outage or severe business impact affecting multiple users or a critical workflow; target first response is 15 minutes and updates are issued every 30 minutes. P2 means a major degradation with a viable workaround; target first response is 1 business hour and updates are issued every 4 business hours. P3 is a standard issue; target first response is 1 business day. P4 is a low-impact request or question; target first response is 2 business days.
+Document history
+Version 1.0 — issued 02 December 2026. Owner: Operations Governance. Review: annual and after material change.",0.5,0.9999999999999996,0.99999999998
+GQ-011,How frequently should customers receive updates for a P2 issue?,Every 4 business hours.,"Customers should receive updates for a P2 issue every 4 business hours (Source: AS-DOC-025_Support_Ticket_Classification_Standard.docx, page not specified).","[Source: AS-DOC-025_Support_Ticket_Classification_Standard.docx, Page None]
+s should explain current status, workaround where available, next action and expected update cadence.
+Priority and response targets
+P1 means a critical outage or severe business impact affecting multiple users or a critical workflow; target first response is 15 minutes and updates are issued every 30 minutes. P2 means a major degradation with a viable workaround; target first response is 1 business hour and updates are issued every 4 business hours. P3 is a standard issue; target first response is 1 business day. P4 is a low-impact request or question; target first response is 2 business days.
+Document history
+Version 1.0 — issued 02 December 2026. Owner: Operations Governance. Review: annual and after material change.
+
+[Source: AS-DOC-032_Support_Queue_and_Workforce_Management.docx, Page None]
+s should explain current status, workaround where available, next action and expected update cadence.
+Priority and response targets
+P1 means a critical outage or severe business impact affecting multiple users or a critical workflow; target first response is 15 minutes and updates are issued every 30 minutes. P2 means a major degradation with a viable workaround; target first response is 1 business hour and updates are issued every 4 business hours. P3 is a standard issue; target first response is 1 business day. P4 is a low-impact request or question; target first response is 2 business days.
+Document history
+Version 1.0 — issued 02 December 2026. Owner: Operations Governance. Review: annual and after material change.
+
+[Source: AS-DOC-029_Bug_Escalation_and_Engineering_Handoff.docx, Page None]
+s should explain current status, workaround where available, next action and expected update cadence.
+Priority and response targets
+P1 means a critical outage or severe business impact affecting multiple users or a critical workflow; target first response is 15 minutes and updates are issued every 30 minutes. P2 means a major degradation with a viable workaround; target first response is 1 business hour and updates are issued every 4 business hours. P3 is a standard issue; target first response is 1 business day. P4 is a low-impact request or question; target first response is 2 business days.
+Document history
+Version 1.0 — issued 02 December 2026. Owner: Operations Governance. Review: annual and after material change.
+
+[Source: AS-DOC-027_Major_Incident_Customer_Communication_Plan.docx, Page None]
+r updates should explain current status, workaround where available, next action and expected update cadence.
+Priority and response targets
+P1 means a critical outage or severe business impact affecting multiple users or a critical workflow; target first response is 15 minutes and updates are issued every 30 minutes. P2 means a major degradation with a viable workaround; target first response is 1 business hour and updates are issued every 4 business hours. P3 is a standard issue; target first response is 1 business day. P4 is a low-impact request or question; target first response is 2 business days.
+Document history
+Version 1.0 — issued 02 December 2026. Owner: Operations Governance. Review: annual and after material change.
+
+[Source: AS-DOC-031_Service_Credit_and_Complaint_Resolution.docx, Page None]
+tes should explain current status, workaround where available, next action and expected update cadence.
+Priority and response targets
+P1 means a critical outage or severe business impact affecting multiple users or a critical workflow; target first response is 15 minutes and updates are issued every 30 minutes. P2 means a major degradation with a viable workaround; target first response is 1 business hour and updates are issued every 4 business hours. P3 is a standard issue; target first response is 1 business day. P4 is a low-impact request or question; target first response is 2 business days.
+Document history
+Version 1.0 — issued 02 December 2026. Owner: Operations Governance. Review: annual and after material change.",0.5,0.9948437956253294,0.99999999998
+GQ-012,What is the target first response time for a P3 issue?,1 business day.,"The target first response time for a P3 issue is 1 business day (Source: AS-DOC-030_Support_Quality_Assurance_Rubric.docx, page not specified).","[Source: AS-DOC-030_Support_Quality_Assurance_Rubric.docx, Page None]
+lain current status, workaround where available, next action and expected update cadence.
+Priority and response targets
+P1 means a critical outage or severe business impact affecting multiple users or a critical workflow; target first response is 15 minutes and updates are issued every 30 minutes. P2 means a major degradation with a viable workaround; target first response is 1 business hour and updates are issued every 4 business hours. P3 is a standard issue; target first response is 1 business day. P4 is a low-impact request or question; target first response is 2 business days.
+Document history
+Version 1.0 — issued 02 December 2026. Owner: Operations Governance. Review: annual and after material change.
+
+[Source: AS-DOC-026_Priority_and_SLA_Management_Policy.docx, Page None]
+explain current status, workaround where available, next action and expected update cadence.
+Priority and response targets
+P1 means a critical outage or severe business impact affecting multiple users or a critical workflow; target first response is 15 minutes and updates are issued every 30 minutes. P2 means a major degradation with a viable workaround; target first response is 1 business hour and updates are issued every 4 business hours. P3 is a standard issue; target first response is 1 business day. P4 is a low-impact request or question; target first response is 2 business days.
+Document history
+Version 1.0 — issued 02 December 2026. Owner: Operations Governance. Review: annual and after material change.
+
+[Source: AS-DOC-032_Support_Queue_and_Workforce_Management.docx, Page None]
+s should explain current status, workaround where available, next action and expected update cadence.
+Priority and response targets
+P1 means a critical outage or severe business impact affecting multiple users or a critical workflow; target first response is 15 minutes and updates are issued every 30 minutes. P2 means a major degradation with a viable workaround; target first response is 1 business hour and updates are issued every 4 business hours. P3 is a standard issue; target first response is 1 business day. P4 is a low-impact request or question; target first response is 2 business days.
+Document history
+Version 1.0 — issued 02 December 2026. Owner: Operations Governance. Review: annual and after material change.
+
+[Source: AS-DOC-025_Support_Ticket_Classification_Standard.docx, Page None]
+s should explain current status, workaround where available, next action and expected update cadence.
+Priority and response targets
+P1 means a critical outage or severe business impact affecting multiple users or a critical workflow; target first response is 15 minutes and updates are issued every 30 minutes. P2 means a major degradation with a viable workaround; target first response is 1 business hour and updates are issued every 4 business hours. P3 is a standard issue; target first response is 1 business day. P4 is a low-impact request or question; target first response is 2 business days.
+Document history
+Version 1.0 — issued 02 December 2026. Owner: Operations Governance. Review: annual and after material change.
+
+[Source: AS-DOC-029_Bug_Escalation_and_Engineering_Handoff.docx, Page None]
+s should explain current status, workaround where available, next action and expected update cadence.
+Priority and response targets
+P1 means a critical outage or severe business impact affecting multiple users or a critical workflow; target first response is 15 minutes and updates are issued every 30 minutes. P2 means a major degradation with a viable workaround; target first response is 1 business hour and updates are issued every 4 business hours. P3 is a standard issue; target first response is 1 business day. P4 is a low-impact request or question; target first response is 2 business days.
+Document history
+Version 1.0 — issued 02 December 2026. Owner: Operations Governance. Review: annual and after material change.",0.5,0.9999999999996936,0.99999999998
+GQ-013,What is the target first response time for a P4 request?,2 business days.,"The target first response time for a P4 request is 2 business days [Source: AS-DOC-025_Support_Ticket_Classification_Standard.docx, page 1].","[Source: AS-DOC-025_Support_Ticket_Classification_Standard.docx, Page None]
+s should explain current status, workaround where available, next action and expected update cadence.
+Priority and response targets
+P1 means a critical outage or severe business impact affecting multiple users or a critical workflow; target first response is 15 minutes and updates are issued every 30 minutes. P2 means a major degradation with a viable workaround; target first response is 1 business hour and updates are issued every 4 business hours. P3 is a standard issue; target first response is 1 business day. P4 is a low-impact request or question; target first response is 2 business days.
+Document history
+Version 1.0 — issued 02 December 2026. Owner: Operations Governance. Review: annual and after material change.
+
+[Source: AS-DOC-032_Support_Queue_and_Workforce_Management.docx, Page None]
+s should explain current status, workaround where available, next action and expected update cadence.
+Priority and response targets
+P1 means a critical outage or severe business impact affecting multiple users or a critical workflow; target first response is 15 minutes and updates are issued every 30 minutes. P2 means a major degradation with a viable workaround; target first response is 1 business hour and updates are issued every 4 business hours. P3 is a standard issue; target first response is 1 business day. P4 is a low-impact request or question; target first response is 2 business days.
+Document history
+Version 1.0 — issued 02 December 2026. Owner: Operations Governance. Review: annual and after material change.
+
+[Source: AS-DOC-029_Bug_Escalation_and_Engineering_Handoff.docx, Page None]
+s should explain current status, workaround where available, next action and expected update cadence.
+Priority and response targets
+P1 means a critical outage or severe business impact affecting multiple users or a critical workflow; target first response is 15 minutes and updates are issued every 30 minutes. P2 means a major degradation with a viable workaround; target first response is 1 business hour and updates are issued every 4 business hours. P3 is a standard issue; target first response is 1 business day. P4 is a low-impact request or question; target first response is 2 business days.
+Document history
+Version 1.0 — issued 02 December 2026. Owner: Operations Governance. Review: annual and after material change.
+
+[Source: AS-DOC-030_Support_Quality_Assurance_Rubric.docx, Page None]
+lain current status, workaround where available, next action and expected update cadence.
+Priority and response targets
+P1 means a critical outage or severe business impact affecting multiple users or a critical workflow; target first response is 15 minutes and updates are issued every 30 minutes. P2 means a major degradation with a viable workaround; target first response is 1 business hour and updates are issued every 4 business hours. P3 is a standard issue; target first response is 1 business day. P4 is a low-impact request or question; target first response is 2 business days.
+Document history
+Version 1.0 — issued 02 December 2026. Owner: Operations Governance. Review: annual and after material change.
+
+[Source: AS-DOC-026_Priority_and_SLA_Management_Policy.docx, Page None]
+explain current status, workaround where available, next action and expected update cadence.
+Priority and response targets
+P1 means a critical outage or severe business impact affecting multiple users or a critical workflow; target first response is 15 minutes and updates are issued every 30 minutes. P2 means a major degradation with a viable workaround; target first response is 1 business hour and updates are issued every 4 business hours. P3 is a standard issue; target first response is 1 business day. P4 is a low-impact request or question; target first response is 2 business days.
+Document history
+Version 1.0 — issued 02 December 2026. Owner: Operations Governance. Review: annual and after material change.",1.0,0.9999999999997925,0.99999999998
+GQ-014,Who can approve a discount of up to 10%?,The account manager may approve discounts up to 10% within their delegated authority.,"Discounts up to 10% may be approved by the account manager within their delegated authority (AS-DOC-022_Revenue_Recognition_Operations_Guide.pdf, Page 3).","[Source: AS-DOC-022_Revenue_Recognition_Operations_Guide.pdf, Page 3]
+or product commitments require the appropriate approval before they are promised to a customer.
+Commercial approval thresholds
+Discounts up to 10% may be approved by the account manager within their delegated authority. Discounts above 10%
+and up to 20% require Sales Director approval. Discounts above 20%, non-standard payment terms or material
+contractual deviations require Finance and Legal review before the proposal is sent.
+
+[Source: AS-DOC-020_Proposal_Contract_and_Order_Handover.pdf, Page 3]
+or product commitments require the appropriate approval before they are promised to a customer.
+Commercial approval thresholds
+Discounts up to 10% may be approved by the account manager within their delegated authority. Discounts above 10%
+and up to 20% require Sales Director approval. Discounts above 20%, non-standard payment terms or material
+contractual deviations require Finance and Legal review before the proposal is sent.
+
+[Source: AS-DOC-019_Product_Portfolio_and_Service_Catalogue.pdf, Page 3]
+or product commitments require the appropriate approval before they are promised to a customer.
+Commercial approval thresholds
+Discounts up to 10% may be approved by the account manager within their delegated authority. Discounts above 10%
+and up to 20% require Sales Director approval. Discounts above 20%, non-standard payment terms or material
+contractual deviations require Finance and Legal review before the proposal is sent.
+
+[Source: AS-DOC-021_Sales_Forecasting_and_Pipeline_Governance.pdf, Page 3]
+or product commitments require the appropriate approval before they are promised to a customer.
+Commercial approval thresholds
+Discounts up to 10% may be approved by the account manager within their delegated authority. Discounts above 10%
+and up to 20% require Sales Director approval. Discounts above 20%, non-standard payment terms or material
+contractual deviations require Finance and Legal review before the proposal is sent.
+
+[Source: AS-DOC-018_Pricing_Discount_and_Approval_Matrix.pdf, Page 3]
+or product commitments require the appropriate approval before they are promised to a customer.
+Commercial approval thresholds
+Discounts up to 10% may be approved by the account manager within their delegated authority. Discounts above 10%
+and up to 20% require Sales Director approval. Discounts above 20%, non-standard payment terms or material
+contractual deviations require Finance and Legal review before the proposal is sent.",1.0,0.9252520456828649,0.99999999998
+GQ-015,Who must approve a discount above 10% and up to 20%?,Sales Director approval is required.,"Discounts above 10% and up to 20% require Sales Director approval (AS-DOC-019_Product_Portfolio_and_Service_Catalogue.pdf, Page 3).","[Source: AS-DOC-019_Product_Portfolio_and_Service_Catalogue.pdf, Page 3]
+or product commitments require the appropriate approval before they are promised to a customer.
+Commercial approval thresholds
+Discounts up to 10% may be approved by the account manager within their delegated authority. Discounts above 10%
+and up to 20% require Sales Director approval. Discounts above 20%, non-standard payment terms or material
+contractual deviations require Finance and Legal review before the proposal is sent.
+
+[Source: AS-DOC-022_Revenue_Recognition_Operations_Guide.pdf, Page 3]
+or product commitments require the appropriate approval before they are promised to a customer.
+Commercial approval thresholds
+Discounts up to 10% may be approved by the account manager within their delegated authority. Discounts above 10%
+and up to 20% require Sales Director approval. Discounts above 20%, non-standard payment terms or material
+contractual deviations require Finance and Legal review before the proposal is sent.
+
+[Source: AS-DOC-020_Proposal_Contract_and_Order_Handover.pdf, Page 3]
+or product commitments require the appropriate approval before they are promised to a customer.
+Commercial approval thresholds
+Discounts up to 10% may be approved by the account manager within their delegated authority. Discounts above 10%
+and up to 20% require Sales Director approval. Discounts above 20%, non-standard payment terms or material
+contractual deviations require Finance and Legal review before the proposal is sent.
+
+[Source: AS-DOC-021_Sales_Forecasting_and_Pipeline_Governance.pdf, Page 3]
+or product commitments require the appropriate approval before they are promised to a customer.
+Commercial approval thresholds
+Discounts up to 10% may be approved by the account manager within their delegated authority. Discounts above 10%
+and up to 20% require Sales Director approval. Discounts above 20%, non-standard payment terms or material
+contractual deviations require Finance and Legal review before the proposal is sent.
+
+[Source: AS-DOC-018_Pricing_Discount_and_Approval_Matrix.pdf, Page 3]
+or product commitments require the appropriate approval before they are promised to a customer.
+Commercial approval thresholds
+Discounts up to 10% may be approved by the account manager within their delegated authority. Discounts above 10%
+and up to 20% require Sales Director approval. Discounts above 20%, non-standard payment terms or material
+contractual deviations require Finance and Legal review before the proposal is sent.",0.5,0.9025736091847509,0.99999999998
+GQ-016,What review is required for discounts above 20%?,Finance and Legal review is required before the proposal is sent.,Discounts above 20% require Finance and Legal review before the proposal is sent (Source: AS-DOC-024_Product_Release_and_Change_Communication.docx).,"[Source: AS-DOC-024_Product_Release_and_Change_Communication.docx, Page None]
+s or product commitments require the appropriate approval before they are promised to a customer.
+Commercial approval thresholds
+Discounts up to 10% may be approved by the account manager within their delegated authority. Discounts above 10% and up to 20% require Sales Director approval. Discounts above 20%, non-standard payment terms or material contractual deviations require Finance and Legal review before the proposal is sent.
+Document history
+Version 1.0 — issued 02 December 2026. Owner: Operations Governance. Review: annual and after material change.
+
+[Source: AS-DOC-023_Partner_and_Channel_Sales_Operating_Rules.docx, Page None]
+rms or product commitments require the appropriate approval before they are promised to a customer.
+Commercial approval thresholds
+Discounts up to 10% may be approved by the account manager within their delegated authority. Discounts above 10% and up to 20% require Sales Director approval. Discounts above 20%, non-standard payment terms or material contractual deviations require Finance and Legal review before the proposal is sent.
+Document history
+Version 1.0 — issued 02 December 2026. Owner: Operations Governance. Review: annual and after material change.
+
+[Source: AS-DOC-019_Product_Portfolio_and_Service_Catalogue.pdf, Page 3]
+or product commitments require the appropriate approval before they are promised to a customer.
+Commercial approval thresholds
+Discounts up to 10% may be approved by the account manager within their delegated authority. Discounts above 10%
+and up to 20% require Sales Director approval. Discounts above 20%, non-standard payment terms or material
+contractual deviations require Finance and Legal review before the proposal is sent.
+
+[Source: AS-DOC-022_Revenue_Recognition_Operations_Guide.pdf, Page 3]
+or product commitments require the appropriate approval before they are promised to a customer.
+Commercial approval thresholds
+Discounts up to 10% may be approved by the account manager within their delegated authority. Discounts above 10%
+and up to 20% require Sales Director approval. Discounts above 20%, non-standard payment terms or material
+contractual deviations require Finance and Legal review before the proposal is sent.
+
+[Source: AS-DOC-018_Pricing_Discount_and_Approval_Matrix.pdf, Page 3]
+or product commitments require the appropriate approval before they are promised to a customer.
+Commercial approval thresholds
+Discounts up to 10% may be approved by the account manager within their delegated authority. Discounts above 10%
+and up to 20% require Sales Director approval. Discounts above 20%, non-standard payment terms or material
+contractual deviations require Finance and Legal review before the proposal is sent.",1.0,0.7435999552839495,0.99999999998
+GQ-017,What scale is used by interviewers to score recruitment competencies?,A 1–5 scale.,I don't have information on that.,"[Source: AS-DOC-040_Interview_Evaluation_and_Scorecard_Guide.csv, Page None]
+Interview Evaluation and Scorecard Guide  2026-08-20             Sales Under Review        Low        EV-040-0033 Exception documented for review
+AS040-0034 Recruitment Interview Evaluation and Scorecard Guide  2026-08-27             Sales  In Progress     Medium        EV-040-0034   Action assigned with due date
+AS040-0035 Recruitment Interview Evaluation and Scorecard Guide  2026-09-03  Customer Success     Complete        Low        EV-040-0035         Awaiting manager review
+AS040-0036 Recruitment Interview Evaluation and Scorecard Guide  2026-09-10           Finance         Open       High        EV-040-0036 Validated against source record
+AS040-0037 Recruitment Interview Evaluation and Scorecard Guide  2026-09-17        Operations Under Review     Medium        EV-040-0037         Awaiting manager review
+AS040-0038 Recruitment Interview Evaluation and Scorecard Guide  2026-09-24           Support Under Review     Medium        EV-040-0038 Exception documented for review
+AS040-003
+
+[Source: AS-DOC-040_Interview_Evaluation_and_Scorecard_Guide.csv, Page None]
+aiting manager review
+AS040-0038 Recruitment Interview Evaluation and Scorecard Guide  2026-09-24           Support Under Review     Medium        EV-040-0038 Exception documented for review
+AS040-0039 Recruitment Interview Evaluation and Scorecard Guide  2026-10-01 People Operations Under Review       High        EV-040-0039 Validated against source record
+AS040-0040 Recruitment Interview Evaluation and Scorecard Guide  2026-10-08        Operations  In Progress        Low        EV-040-0040   Evidence attached and checked
+
+[Source: AS-DOC-040_Interview_Evaluation_and_Scorecard_Guide.csv, Page None]
+record_id    category                             process_area record_date        owner_team       status risk_level evidence_reference                           notes
+AS040-0001 Recruitment Interview Evaluation and Scorecard Guide  2026-01-08        Operations         Open     Medium        EV-040-0001   Evidence attached and checked
+AS040-0002 Recruitment Interview Evaluation and Scorecard Guide  2026-01-15  Customer Success Under Review       High        EV-040-0002   Action assigned with due date
+AS040-0003 Recruitment Interview Evaluation and Scorecard Guide  2026-01-22  Customer Success     Complete        Low        EV-040-0003   Action assigned with due date
+AS040-0004 Recruitment Interview Evaluation and Scorecard Guide  2026-01-29          Security         Open     Medium        EV-040-0004   Evidence attached and checked
+AS040-0005 Recruitment Interview Evaluation and Scorecard Guide  2026-02-05        Operations  In Progress       High        EV-040-0005 Validated against
+
+[Source: AS-DOC-040_Interview_Evaluation_and_Scorecard_Guide.csv, Page None]
+EV-040-0004   Evidence attached and checked
+AS040-0005 Recruitment Interview Evaluation and Scorecard Guide  2026-02-05        Operations  In Progress       High        EV-040-0005 Validated against source record
+AS040-0006 Recruitment Interview Evaluation and Scorecard Guide  2026-02-12 People Operations         Open        Low        EV-040-0006 Exception documented for review
+AS040-0007 Recruitment Interview Evaluation and Scorecard Guide  2026-02-19             Sales     Complete       High        EV-040-0007 Validated against source record
+AS040-0008 Recruitment Interview Evaluation and Scorecard Guide  2026-02-26           Finance         Open     Medium        EV-040-0008   Action assigned with due date
+AS040-0009 Recruitment Interview Evaluation and Scorecard Guide  2026-03-05           Finance     Complete     Medium        EV-040-0009   Evidence attached and checked
+AS040-0010 Recruitment Interview Evaluation and Scorecard Guide  2026-03-12 People Operations     Complete
+
+[Source: AS-DOC-040_Interview_Evaluation_and_Scorecard_Guide.csv, Page None]
+valuation and Scorecard Guide  2026-04-09             Sales Under Review        Low        EV-040-0014   Action assigned with due date
+AS040-0015 Recruitment Interview Evaluation and Scorecard Guide  2026-04-16  Customer Success         Open     Medium        EV-040-0015   Evidence attached and checked
+AS040-0016 Recruitment Interview Evaluation and Scorecard Guide  2026-04-23          Security  In Progress       High        EV-040-0016         Awaiting manager review
+AS040-0017 Recruitment Interview Evaluation and Scorecard Guide  2026-04-30             Sales Under Review     Medium        EV-040-0017 Validated against source record
+AS040-0018 Recruitment Interview Evaluation and Scorecard Guide  2026-05-07           Finance         Open     Medium        EV-040-0018 Validated against source record
+AS040-0019 Recruitment Interview Evaluation and Scorecard Guide  2026-05-14          Security Under Review        Low        EV-040-0019   Action assigned with due date
+AS040-0020 Recruitme",0.0,0.0,0.0
+GQ-018,What does a score of 3 mean in the interview scorecard?,It indicates the expected level.,I don't have information on that.,"[Source: AS-DOC-040_Interview_Evaluation_and_Scorecard_Guide.csv, Page None]
+Interview Evaluation and Scorecard Guide  2026-08-20             Sales Under Review        Low        EV-040-0033 Exception documented for review
+AS040-0034 Recruitment Interview Evaluation and Scorecard Guide  2026-08-27             Sales  In Progress     Medium        EV-040-0034   Action assigned with due date
+AS040-0035 Recruitment Interview Evaluation and Scorecard Guide  2026-09-03  Customer Success     Complete        Low        EV-040-0035         Awaiting manager review
+AS040-0036 Recruitment Interview Evaluation and Scorecard Guide  2026-09-10           Finance         Open       High        EV-040-0036 Validated against source record
+AS040-0037 Recruitment Interview Evaluation and Scorecard Guide  2026-09-17        Operations Under Review     Medium        EV-040-0037         Awaiting manager review
+AS040-0038 Recruitment Interview Evaluation and Scorecard Guide  2026-09-24           Support Under Review     Medium        EV-040-0038 Exception documented for review
+AS040-003
+
+[Source: AS-DOC-040_Interview_Evaluation_and_Scorecard_Guide.csv, Page None]
+Finance     Complete     Medium        EV-040-0009   Evidence attached and checked
+AS040-0010 Recruitment Interview Evaluation and Scorecard Guide  2026-03-12 People Operations     Complete     Medium        EV-040-0010         Awaiting manager review
+AS040-0011 Recruitment Interview Evaluation and Scorecard Guide  2026-03-19          Security Under Review        Low        EV-040-0011   Evidence attached and checked
+AS040-0012 Recruitment Interview Evaluation and Scorecard Guide  2026-03-26             Sales         Open        Low        EV-040-0012 Exception documented for review
+AS040-0013 Recruitment Interview Evaluation and Scorecard Guide  2026-04-02  Customer Success Under Review       High        EV-040-0013   Evidence attached and checked
+AS040-0014 Recruitment Interview Evaluation and Scorecard Guide  2026-04-09             Sales Under Review        Low        EV-040-0014   Action assigned with due date
+AS040-0015 Recruitment Interview Evaluation and Scorecard Guide
+
+[Source: AS-DOC-040_Interview_Evaluation_and_Scorecard_Guide.csv, Page None]
+EV-040-0004   Evidence attached and checked
+AS040-0005 Recruitment Interview Evaluation and Scorecard Guide  2026-02-05        Operations  In Progress       High        EV-040-0005 Validated against source record
+AS040-0006 Recruitment Interview Evaluation and Scorecard Guide  2026-02-12 People Operations         Open        Low        EV-040-0006 Exception documented for review
+AS040-0007 Recruitment Interview Evaluation and Scorecard Guide  2026-02-19             Sales     Complete       High        EV-040-0007 Validated against source record
+AS040-0008 Recruitment Interview Evaluation and Scorecard Guide  2026-02-26           Finance         Open     Medium        EV-040-0008   Action assigned with due date
+AS040-0009 Recruitment Interview Evaluation and Scorecard Guide  2026-03-05           Finance     Complete     Medium        EV-040-0009   Evidence attached and checked
+AS040-0010 Recruitment Interview Evaluation and Scorecard Guide  2026-03-12 People Operations     Complete
+
+[Source: AS-DOC-040_Interview_Evaluation_and_Scorecard_Guide.csv, Page None]
+record_id    category                             process_area record_date        owner_team       status risk_level evidence_reference                           notes
+AS040-0001 Recruitment Interview Evaluation and Scorecard Guide  2026-01-08        Operations         Open     Medium        EV-040-0001   Evidence attached and checked
+AS040-0002 Recruitment Interview Evaluation and Scorecard Guide  2026-01-15  Customer Success Under Review       High        EV-040-0002   Action assigned with due date
+AS040-0003 Recruitment Interview Evaluation and Scorecard Guide  2026-01-22  Customer Success     Complete        Low        EV-040-0003   Action assigned with due date
+AS040-0004 Recruitment Interview Evaluation and Scorecard Guide  2026-01-29          Security         Open     Medium        EV-040-0004   Evidence attached and checked
+AS040-0005 Recruitment Interview Evaluation and Scorecard Guide  2026-02-05        Operations  In Progress       High        EV-040-0005 Validated against
+
+[Source: AS-DOC-040_Interview_Evaluation_and_Scorecard_Guide.csv, Page None]
+aiting manager review
+AS040-0038 Recruitment Interview Evaluation and Scorecard Guide  2026-09-24           Support Under Review     Medium        EV-040-0038 Exception documented for review
+AS040-0039 Recruitment Interview Evaluation and Scorecard Guide  2026-10-01 People Operations Under Review       High        EV-040-0039 Validated against source record
+AS040-0040 Recruitment Interview Evaluation and Scorecard Guide  2026-10-08        Operations  In Progress        Low        EV-040-0040   Evidence attached and checked",1.0,0.0,0.0
+GQ-019,What does a score of 5 mean in the interview scorecard?,It indicates consistently strong evidence above the role requirement.,I don't have information on that.,"[Source: AS-DOC-040_Interview_Evaluation_and_Scorecard_Guide.csv, Page None]
+Interview Evaluation and Scorecard Guide  2026-08-20             Sales Under Review        Low        EV-040-0033 Exception documented for review
+AS040-0034 Recruitment Interview Evaluation and Scorecard Guide  2026-08-27             Sales  In Progress     Medium        EV-040-0034   Action assigned with due date
+AS040-0035 Recruitment Interview Evaluation and Scorecard Guide  2026-09-03  Customer Success     Complete        Low        EV-040-0035         Awaiting manager review
+AS040-0036 Recruitment Interview Evaluation and Scorecard Guide  2026-09-10           Finance         Open       High        EV-040-0036 Validated against source record
+AS040-0037 Recruitment Interview Evaluation and Scorecard Guide  2026-09-17        Operations Under Review     Medium        EV-040-0037         Awaiting manager review
+AS040-0038 Recruitment Interview Evaluation and Scorecard Guide  2026-09-24           Support Under Review     Medium        EV-040-0038 Exception documented for review
+AS040-003
+
+[Source: AS-DOC-040_Interview_Evaluation_and_Scorecard_Guide.csv, Page None]
+EV-040-0004   Evidence attached and checked
+AS040-0005 Recruitment Interview Evaluation and Scorecard Guide  2026-02-05        Operations  In Progress       High        EV-040-0005 Validated against source record
+AS040-0006 Recruitment Interview Evaluation and Scorecard Guide  2026-02-12 People Operations         Open        Low        EV-040-0006 Exception documented for review
+AS040-0007 Recruitment Interview Evaluation and Scorecard Guide  2026-02-19             Sales     Complete       High        EV-040-0007 Validated against source record
+AS040-0008 Recruitment Interview Evaluation and Scorecard Guide  2026-02-26           Finance         Open     Medium        EV-040-0008   Action assigned with due date
+AS040-0009 Recruitment Interview Evaluation and Scorecard Guide  2026-03-05           Finance     Complete     Medium        EV-040-0009   Evidence attached and checked
+AS040-0010 Recruitment Interview Evaluation and Scorecard Guide  2026-03-12 People Operations     Complete
+
+[Source: AS-DOC-040_Interview_Evaluation_and_Scorecard_Guide.csv, Page None]
+record_id    category                             process_area record_date        owner_team       status risk_level evidence_reference                           notes
+AS040-0001 Recruitment Interview Evaluation and Scorecard Guide  2026-01-08        Operations         Open     Medium        EV-040-0001   Evidence attached and checked
+AS040-0002 Recruitment Interview Evaluation and Scorecard Guide  2026-01-15  Customer Success Under Review       High        EV-040-0002   Action assigned with due date
+AS040-0003 Recruitment Interview Evaluation and Scorecard Guide  2026-01-22  Customer Success     Complete        Low        EV-040-0003   Action assigned with due date
+AS040-0004 Recruitment Interview Evaluation and Scorecard Guide  2026-01-29          Security         Open     Medium        EV-040-0004   Evidence attached and checked
+AS040-0005 Recruitment Interview Evaluation and Scorecard Guide  2026-02-05        Operations  In Progress       High        EV-040-0005 Validated against
+
+[Source: AS-DOC-040_Interview_Evaluation_and_Scorecard_Guide.csv, Page None]
+valuation and Scorecard Guide  2026-04-09             Sales Under Review        Low        EV-040-0014   Action assigned with due date
+AS040-0015 Recruitment Interview Evaluation and Scorecard Guide  2026-04-16  Customer Success         Open     Medium        EV-040-0015   Evidence attached and checked
+AS040-0016 Recruitment Interview Evaluation and Scorecard Guide  2026-04-23          Security  In Progress       High        EV-040-0016         Awaiting manager review
+AS040-0017 Recruitment Interview Evaluation and Scorecard Guide  2026-04-30             Sales Under Review     Medium        EV-040-0017 Validated against source record
+AS040-0018 Recruitment Interview Evaluation and Scorecard Guide  2026-05-07           Finance         Open     Medium        EV-040-0018 Validated against source record
+AS040-0019 Recruitment Interview Evaluation and Scorecard Guide  2026-05-14          Security Under Review        Low        EV-040-0019   Action assigned with due date
+AS040-0020 Recruitme
+
+[Source: AS-DOC-040_Interview_Evaluation_and_Scorecard_Guide.csv, Page None]
+Finance     Complete     Medium        EV-040-0009   Evidence attached and checked
+AS040-0010 Recruitment Interview Evaluation and Scorecard Guide  2026-03-12 People Operations     Complete     Medium        EV-040-0010         Awaiting manager review
+AS040-0011 Recruitment Interview Evaluation and Scorecard Guide  2026-03-19          Security Under Review        Low        EV-040-0011   Evidence attached and checked
+AS040-0012 Recruitment Interview Evaluation and Scorecard Guide  2026-03-26             Sales         Open        Low        EV-040-0012 Exception documented for review
+AS040-0013 Recruitment Interview Evaluation and Scorecard Guide  2026-04-02  Customer Success Under Review       High        EV-040-0013   Evidence attached and checked
+AS040-0014 Recruitment Interview Evaluation and Scorecard Guide  2026-04-09             Sales Under Review        Low        EV-040-0014   Action assigned with due date
+AS040-0015 Recruitment Interview Evaluation and Scorecard Guide",1.0,0.0,0.0
+GQ-020,What are the three stages of the standard performance cycle?,"Goal setting at the start of the cycle, a documented mid-cycle check-in and an end-cycle review.","The three stages of the standard performance cycle are: goal setting at the start of the cycle, a documented mid-cycle check-in, and an end-cycle review (Source: AS-DOC-033_Employee_Code_of_Conduct.docx).","[Source: AS-DOC-033_Employee_Code_of_Conduct.docx, Page None]
+e restricted to authorised People Operations staff and managers with a legitimate need.
+Performance cycle
+The standard performance cycle includes goal setting at the start of the cycle, a documented mid-cycle check-in and an end-cycle review. Feedback should describe observable behaviour, impact and a practical next step. Employees may add written comments to the review record.
+Document history
+Version 1.0 — issued 02 December 2026. Owner: Operations Governance. Review: annual and after material change.
+
+[Source: AS-DOC-034_Performance_Review_and_Development_Process.docx, Page None]
+nity to respond. Employee records are restricted to authorised People Operations staff and managers with a legitimate need.
+Performance cycle
+The standard performance cycle includes goal setting at the start of the cycle, a documented mid-cycle check-in and an end-cycle review. Feedback should describe observable behaviour, impact and a practical next step. Employees may add written comments to the review record.
+Document history
+Version 1.0 — issued 02 December 2026. Owner: Operations Governance. Review: annual and after material change.
+
+[Source: AS-DOC-035_Leave_Attendance_and_Flexible_Work_Guide.docx, Page None]
+ty to respond. Employee records are restricted to authorised People Operations staff and managers with a legitimate need.
+Performance cycle
+The standard performance cycle includes goal setting at the start of the cycle, a documented mid-cycle check-in and an end-cycle review. Feedback should describe observable behaviour, impact and a practical next step. Employees may add written comments to the review record.
+Document history
+Version 1.0 — issued 02 December 2026. Owner: Operations Governance. Review: annual and after material change.
+
+[Source: AS-DOC-033_Employee_Code_of_Conduct.docx, Page None]
+of completed records each month, including exceptions and reopened items. Useful indicators include completion time, overdue rate, rework, exception volume, quality defects and feedback. A metric must have a named owner, a defined calculation and a stable reporting period.
+Related dependencies
+This process depends on accurate source records, trained role holders, functioning systems and timely input from partner teams. The team must document hand-offs and avoid relying on personal inboxes or undocumented spreadsheets as the only record of a decision. People decisions must be fair, consistent, confidential and supported by relevant evidence. Managers should communicate expectations early, provide actionable feedback and give employees a reasonable opportunity to respond. Employee records are restricted to authorised People Operations staff and managers with a legitimate need.
+Performance cycle
+The standard performance cycle includes goal setting at the start of the cycle, a documented m
+
+[Source: AS-DOC-034_Performance_Review_and_Development_Process.docx, Page None]
+The manager should review a sample of completed records each month, including exceptions and reopened items. Useful indicators include completion time, overdue rate, rework, exception volume, quality defects and feedback. A metric must have a named owner, a defined calculation and a stable reporting period.
+Related dependencies
+This process depends on accurate source records, trained role holders, functioning systems and timely input from partner teams. The team must document hand-offs and avoid relying on personal inboxes or undocumented spreadsheets as the only record of a decision. People decisions must be fair, consistent, confidential and supported by relevant evidence. Managers should communicate expectations early, provide actionable feedback and give employees a reasonable opportunity to respond. Employee records are restricted to authorised People Operations staff and managers with a legitimate need.
+Performance cycle
+The standard performance cycle includes goal setting at th",1.0,0.9999999999998227,0.99999999998
+GQ-021,Can an employee add written comments to a performance review?,Yes. Employees may add written comments to the review record.,"Yes, employees may add written comments to the review record during the performance review process (Source: AS-DOC-034_Performance_Review_and_Development_Process.docx).","[Source: AS-DOC-034_Performance_Review_and_Development_Process.docx, Page None]
+nity to respond. Employee records are restricted to authorised People Operations staff and managers with a legitimate need.
+Performance cycle
+The standard performance cycle includes goal setting at the start of the cycle, a documented mid-cycle check-in and an end-cycle review. Feedback should describe observable behaviour, impact and a practical next step. Employees may add written comments to the review record.
+Document history
+Version 1.0 — issued 02 December 2026. Owner: Operations Governance. Review: annual and after material change.
+
+[Source: AS-DOC-035_Leave_Attendance_and_Flexible_Work_Guide.docx, Page None]
+ty to respond. Employee records are restricted to authorised People Operations staff and managers with a legitimate need.
+Performance cycle
+The standard performance cycle includes goal setting at the start of the cycle, a documented mid-cycle check-in and an end-cycle review. Feedback should describe observable behaviour, impact and a practical next step. Employees may add written comments to the review record.
+Document history
+Version 1.0 — issued 02 December 2026. Owner: Operations Governance. Review: annual and after material change.
+
+[Source: AS-DOC-033_Employee_Code_of_Conduct.docx, Page None]
+e restricted to authorised People Operations staff and managers with a legitimate need.
+Performance cycle
+The standard performance cycle includes goal setting at the start of the cycle, a documented mid-cycle check-in and an end-cycle review. Feedback should describe observable behaviour, impact and a practical next step. Employees may add written comments to the review record.
+Document history
+Version 1.0 — issued 02 December 2026. Owner: Operations Governance. Review: annual and after material change.
+
+[Source: AS-DOC-034_Performance_Review_and_Development_Process.docx, Page None]
+The manager should review a sample of completed records each month, including exceptions and reopened items. Useful indicators include completion time, overdue rate, rework, exception volume, quality defects and feedback. A metric must have a named owner, a defined calculation and a stable reporting period.
+Related dependencies
+This process depends on accurate source records, trained role holders, functioning systems and timely input from partner teams. The team must document hand-offs and avoid relying on personal inboxes or undocumented spreadsheets as the only record of a decision. People decisions must be fair, consistent, confidential and supported by relevant evidence. Managers should communicate expectations early, provide actionable feedback and give employees a reasonable opportunity to respond. Employee records are restricted to authorised People Operations staff and managers with a legitimate need.
+Performance cycle
+The standard performance cycle includes goal setting at th
+
+[Source: AS-DOC-035_Leave_Attendance_and_Flexible_Work_Guide.docx, Page None]
+he manager should review a sample of completed records each month, including exceptions and reopened items. Useful indicators include completion time, overdue rate, rework, exception volume, quality defects and feedback. A metric must have a named owner, a defined calculation and a stable reporting period.
+Related dependencies
+This process depends on accurate source records, trained role holders, functioning systems and timely input from partner teams. The team must document hand-offs and avoid relying on personal inboxes or undocumented spreadsheets as the only record of a decision. People decisions must be fair, consistent, confidential and supported by relevant evidence. Managers should communicate expectations early, provide actionable feedback and give employees a reasonable opportunity to respond. Employee records are restricted to authorised People Operations staff and managers with a legitimate need.
+Performance cycle
+The standard performance cycle includes goal setting at the",1.0,0.9457938181428229,0.9999999999666667
+GQ-022,When must purchase requests be approved?,Before a purchase order is issued.,"Purchase requests must be approved before a purchase order is issued. The requester cannot approve their own purchase (Source: AS-DOC-050_Analytics_Metric_Definitions_and_Data_Governance.txt, AS-DOC-054_Facilities_Safety_and_Workplace_Operations.txt, AS-DOC-051_Application_Change_and_Release_Management.txt, AS-DOC-048_Financial_Close_and_Management_Reporting.txt, AS-DOC-049_Operational_Risk_and_Control_Register.txt).","[Source: AS-DOC-050_Analytics_Metric_Definitions_and_Data_Governance.txt, Page None]
+approver and supporting documentation. System changes must be tested, reviewed, approved, communicated and capable of rollback before production deployment.
+
+APPROVAL AND CONTROL EVIDENCE
+Purchase requests must be approved before a purchase order is issued. The requester cannot approve their own purchase. Production changes require peer review, test evidence, an authorised change approval and a rollback plan. Emergency changes are reviewed retrospectively on the next business day.
+
+[Source: AS-DOC-054_Facilities_Safety_and_Workplace_Operations.txt, Page None]
+and supporting documentation. System changes must be tested, reviewed, approved, communicated and capable of rollback before production deployment.
+
+APPROVAL AND CONTROL EVIDENCE
+Purchase requests must be approved before a purchase order is issued. The requester cannot approve their own purchase. Production changes require peer review, test evidence, an authorised change approval and a rollback plan. Emergency changes are reviewed retrospectively on the next business day.
+
+[Source: AS-DOC-051_Application_Change_and_Release_Management.txt, Page None]
+supporting documentation. System changes must be tested, reviewed, approved, communicated and capable of rollback before production deployment.
+
+APPROVAL AND CONTROL EVIDENCE
+Purchase requests must be approved before a purchase order is issued. The requester cannot approve their own purchase. Production changes require peer review, test evidence, an authorised change approval and a rollback plan. Emergency changes are reviewed retrospectively on the next business day.
+
+[Source: AS-DOC-048_Financial_Close_and_Management_Reporting.txt, Page None]
+pporting documentation. System changes must be tested, reviewed, approved, communicated and capable of rollback before production deployment.
+
+APPROVAL AND CONTROL EVIDENCE
+Purchase requests must be approved before a purchase order is issued. The requester cannot approve their own purchase. Production changes require peer review, test evidence, an authorised change approval and a rollback plan. Emergency changes are reviewed retrospectively on the next business day.
+
+[Source: AS-DOC-049_Operational_Risk_and_Control_Register.txt, Page None]
+ng documentation. System changes must be tested, reviewed, approved, communicated and capable of rollback before production deployment.
+
+APPROVAL AND CONTROL EVIDENCE
+Purchase requests must be approved before a purchase order is issued. The requester cannot approve their own purchase. Production changes require peer review, test evidence, an authorised change approval and a rollback plan. Emergency changes are reviewed retrospectively on the next business day.",1.0,0.6397898993768109,0.99999999998
+GQ-023,Can a requester approve their own purchase?,No. The requester cannot approve their own purchase.,"No, a requester cannot approve their own purchase. Purchase requests must be approved before a purchase order is issued, and the requester is not allowed to approve their own purchase (AS-DOC-050_Analytics_Metric_Definitions_and_Data_Governance.txt, AS-DOC-054_Facilities_Safety_and_Workplace_Operations.txt, AS-DOC-051_Application_Change_and_Release_Management.txt, AS-DOC-055_Third_Party_Service_Review_and_Exit_Planning.txt, AS-DOC-048_Financial_Close_and_Management_Reporting.txt).","[Source: AS-DOC-050_Analytics_Metric_Definitions_and_Data_Governance.txt, Page None]
+approver and supporting documentation. System changes must be tested, reviewed, approved, communicated and capable of rollback before production deployment.
+
+APPROVAL AND CONTROL EVIDENCE
+Purchase requests must be approved before a purchase order is issued. The requester cannot approve their own purchase. Production changes require peer review, test evidence, an authorised change approval and a rollback plan. Emergency changes are reviewed retrospectively on the next business day.
+
+[Source: AS-DOC-054_Facilities_Safety_and_Workplace_Operations.txt, Page None]
+and supporting documentation. System changes must be tested, reviewed, approved, communicated and capable of rollback before production deployment.
+
+APPROVAL AND CONTROL EVIDENCE
+Purchase requests must be approved before a purchase order is issued. The requester cannot approve their own purchase. Production changes require peer review, test evidence, an authorised change approval and a rollback plan. Emergency changes are reviewed retrospectively on the next business day.
+
+[Source: AS-DOC-051_Application_Change_and_Release_Management.txt, Page None]
+supporting documentation. System changes must be tested, reviewed, approved, communicated and capable of rollback before production deployment.
+
+APPROVAL AND CONTROL EVIDENCE
+Purchase requests must be approved before a purchase order is issued. The requester cannot approve their own purchase. Production changes require peer review, test evidence, an authorised change approval and a rollback plan. Emergency changes are reviewed retrospectively on the next business day.
+
+[Source: AS-DOC-055_Third_Party_Service_Review_and_Exit_Planning.txt, Page None]
+r and supporting documentation. System changes must be tested, reviewed, approved, communicated and capable of rollback before production deployment.
+
+APPROVAL AND CONTROL EVIDENCE
+Purchase requests must be approved before a purchase order is issued. The requester cannot approve their own purchase. Production changes require peer review, test evidence, an authorised change approval and a rollback plan. Emergency changes are reviewed retrospectively on the next business day.
+
+[Source: AS-DOC-048_Financial_Close_and_Management_Reporting.txt, Page None]
+pporting documentation. System changes must be tested, reviewed, approved, communicated and capable of rollback before production deployment.
+
+APPROVAL AND CONTROL EVIDENCE
+Purchase requests must be approved before a purchase order is issued. The requester cannot approve their own purchase. Production changes require peer review, test evidence, an authorised change approval and a rollback plan. Emergency changes are reviewed retrospectively on the next business day.",1.0,0.9999999999997898,0.99999999998
+GQ-024,What evidence is required before a production change?,"Peer review, test evidence, authorised change approval and a rollback plan are required.","Before a production change, the following evidence is required: peer review, test evidence, an authorised change approval, and a rollback plan. Additionally, system changes must be tested, reviewed, approved, communicated, and capable of rollback before deployment (Source: AS-DOC-054_Facilities_Safety_and_Workplace_Operations.txt; AS-DOC-050_Analytics_Metric_Definitions_and_Data_Governance.txt; AS-DOC-051_Application_Change_and_Release_Management.txt; AS-DOC-055_Third_Party_Service_Review_and_Exit_Planning.txt; AS-DOC-048_Financial_Close_and_Management_Reporting.txt).","[Source: AS-DOC-054_Facilities_Safety_and_Workplace_Operations.txt, Page None]
+and supporting documentation. System changes must be tested, reviewed, approved, communicated and capable of rollback before production deployment.
+
+APPROVAL AND CONTROL EVIDENCE
+Purchase requests must be approved before a purchase order is issued. The requester cannot approve their own purchase. Production changes require peer review, test evidence, an authorised change approval and a rollback plan. Emergency changes are reviewed retrospectively on the next business day.
+
+[Source: AS-DOC-050_Analytics_Metric_Definitions_and_Data_Governance.txt, Page None]
+approver and supporting documentation. System changes must be tested, reviewed, approved, communicated and capable of rollback before production deployment.
+
+APPROVAL AND CONTROL EVIDENCE
+Purchase requests must be approved before a purchase order is issued. The requester cannot approve their own purchase. Production changes require peer review, test evidence, an authorised change approval and a rollback plan. Emergency changes are reviewed retrospectively on the next business day.
+
+[Source: AS-DOC-051_Application_Change_and_Release_Management.txt, Page None]
+supporting documentation. System changes must be tested, reviewed, approved, communicated and capable of rollback before production deployment.
+
+APPROVAL AND CONTROL EVIDENCE
+Purchase requests must be approved before a purchase order is issued. The requester cannot approve their own purchase. Production changes require peer review, test evidence, an authorised change approval and a rollback plan. Emergency changes are reviewed retrospectively on the next business day.
+
+[Source: AS-DOC-055_Third_Party_Service_Review_and_Exit_Planning.txt, Page None]
+r and supporting documentation. System changes must be tested, reviewed, approved, communicated and capable of rollback before production deployment.
+
+APPROVAL AND CONTROL EVIDENCE
+Purchase requests must be approved before a purchase order is issued. The requester cannot approve their own purchase. Production changes require peer review, test evidence, an authorised change approval and a rollback plan. Emergency changes are reviewed retrospectively on the next business day.
+
+[Source: AS-DOC-048_Financial_Close_and_Management_Reporting.txt, Page None]
+pporting documentation. System changes must be tested, reviewed, approved, communicated and capable of rollback before production deployment.
+
+APPROVAL AND CONTROL EVIDENCE
+Purchase requests must be approved before a purchase order is issued. The requester cannot approve their own purchase. Production changes require peer review, test evidence, an authorised change approval and a rollback plan. Emergency changes are reviewed retrospectively on the next business day.",1.0,0.9999999999996975,0.99999999998
+GQ-025,When must an emergency production change be reviewed retrospectively?,On the next business day.,"Emergency changes are reviewed retrospectively on the next business day (Source: AS-DOC-054_Facilities_Safety_and_Workplace_Operations.txt, page not specified).","[Source: AS-DOC-054_Facilities_Safety_and_Workplace_Operations.txt, Page None]
+and supporting documentation. System changes must be tested, reviewed, approved, communicated and capable of rollback before production deployment.
+
+APPROVAL AND CONTROL EVIDENCE
+Purchase requests must be approved before a purchase order is issued. The requester cannot approve their own purchase. Production changes require peer review, test evidence, an authorised change approval and a rollback plan. Emergency changes are reviewed retrospectively on the next business day.
+
+[Source: AS-DOC-051_Application_Change_and_Release_Management.txt, Page None]
+supporting documentation. System changes must be tested, reviewed, approved, communicated and capable of rollback before production deployment.
+
+APPROVAL AND CONTROL EVIDENCE
+Purchase requests must be approved before a purchase order is issued. The requester cannot approve their own purchase. Production changes require peer review, test evidence, an authorised change approval and a rollback plan. Emergency changes are reviewed retrospectively on the next business day.
+
+[Source: AS-DOC-055_Third_Party_Service_Review_and_Exit_Planning.txt, Page None]
+r and supporting documentation. System changes must be tested, reviewed, approved, communicated and capable of rollback before production deployment.
+
+APPROVAL AND CONTROL EVIDENCE
+Purchase requests must be approved before a purchase order is issued. The requester cannot approve their own purchase. Production changes require peer review, test evidence, an authorised change approval and a rollback plan. Emergency changes are reviewed retrospectively on the next business day.
+
+[Source: AS-DOC-048_Financial_Close_and_Management_Reporting.txt, Page None]
+pporting documentation. System changes must be tested, reviewed, approved, communicated and capable of rollback before production deployment.
+
+APPROVAL AND CONTROL EVIDENCE
+Purchase requests must be approved before a purchase order is issued. The requester cannot approve their own purchase. Production changes require peer review, test evidence, an authorised change approval and a rollback plan. Emergency changes are reviewed retrospectively on the next business day.
+
+[Source: AS-DOC-050_Analytics_Metric_Definitions_and_Data_Governance.txt, Page None]
+approver and supporting documentation. System changes must be tested, reviewed, approved, communicated and capable of rollback before production deployment.
+
+APPROVAL AND CONTROL EVIDENCE
+Purchase requests must be approved before a purchase order is issued. The requester cannot approve their own purchase. Production changes require peer review, test evidence, an authorised change approval and a rollback plan. Emergency changes are reviewed retrospectively on the next business day.",0.5,0.8069468922316702,0.99999999998

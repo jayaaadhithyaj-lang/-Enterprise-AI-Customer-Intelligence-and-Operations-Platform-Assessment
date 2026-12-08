@@ -1,0 +1,41 @@
+record_id,category,process_area,record_date,owner_team,status,risk_level,evidence_reference,notes
+AS039-0001,Recruitment,Recruitment and Selection Standard,2026-01-08,Operations,In Progress,High,EV-039-0001,Validated against source record
+AS039-0002,Recruitment,Recruitment and Selection Standard,2026-01-15,Finance,In Progress,Low,EV-039-0002,Validated against source record
+AS039-0003,Recruitment,Recruitment and Selection Standard,2026-01-22,Support,Complete,High,EV-039-0003,Evidence attached and checked
+AS039-0004,Recruitment,Recruitment and Selection Standard,2026-01-29,Support,Open,Low,EV-039-0004,Evidence attached and checked
+AS039-0005,Recruitment,Recruitment and Selection Standard,2026-02-05,Operations,Under Review,Low,EV-039-0005,Awaiting manager review
+AS039-0006,Recruitment,Recruitment and Selection Standard,2026-02-12,Security,Open,High,EV-039-0006,Evidence attached and checked
+AS039-0007,Recruitment,Recruitment and Selection Standard,2026-02-19,Sales,Under Review,Low,EV-039-0007,Validated against source record
+AS039-0008,Recruitment,Recruitment and Selection Standard,2026-02-26,Sales,Under Review,Medium,EV-039-0008,Evidence attached and checked
+AS039-0009,Recruitment,Recruitment and Selection Standard,2026-03-05,Finance,In Progress,High,EV-039-0009,Exception documented for review
+AS039-0010,Recruitment,Recruitment and Selection Standard,2026-03-12,Operations,Open,High,EV-039-0010,Action assigned with due date
+AS039-0011,Recruitment,Recruitment and Selection Standard,2026-03-19,Finance,Under Review,Low,EV-039-0011,Exception documented for review
+AS039-0012,Recruitment,Recruitment and Selection Standard,2026-03-26,Finance,In Progress,Low,EV-039-0012,Action assigned with due date
+AS039-0013,Recruitment,Recruitment and Selection Standard,2026-04-02,Sales,Complete,Low,EV-039-0013,Exception documented for review
+AS039-0014,Recruitment,Recruitment and Selection Standard,2026-04-09,Finance,Complete,Low,EV-039-0014,Exception documented for review
+AS039-0015,Recruitment,Recruitment and Selection Standard,2026-04-16,Sales,Open,Medium,EV-039-0015,Exception documented for review
+AS039-0016,Recruitment,Recruitment and Selection Standard,2026-04-23,Operations,Open,Medium,EV-039-0016,Validated against source record
+AS039-0017,Recruitment,Recruitment and Selection Standard,2026-04-30,Customer Success,Open,Low,EV-039-0017,Action assigned with due date
+AS039-0018,Recruitment,Recruitment and Selection Standard,2026-05-07,Customer Success,Complete,Low,EV-039-0018,Action assigned with due date
+AS039-0019,Recruitment,Recruitment and Selection Standard,2026-05-14,Customer Success,Complete,High,EV-039-0019,Validated against source record
+AS039-0020,Recruitment,Recruitment and Selection Standard,2026-05-21,People Operations,Under Review,Low,EV-039-0020,Validated against source record
+AS039-0021,Recruitment,Recruitment and Selection Standard,2026-05-28,Security,Open,High,EV-039-0021,Exception documented for review
+AS039-0022,Recruitment,Recruitment and Selection Standard,2026-06-04,Finance,Open,High,EV-039-0022,Awaiting manager review
+AS039-0023,Recruitment,Recruitment and Selection Standard,2026-06-11,Security,Complete,Low,EV-039-0023,Validated against source record
+AS039-0024,Recruitment,Recruitment and Selection Standard,2026-06-18,Finance,Complete,High,EV-039-0024,Awaiting manager review
+AS039-0025,Recruitment,Recruitment and Selection Standard,2026-06-25,Customer Success,Open,Low,EV-039-0025,Action assigned with due date
+AS039-0026,Recruitment,Recruitment and Selection Standard,2026-07-02,Sales,In Progress,Medium,EV-039-0026,Exception documented for review
+AS039-0027,Recruitment,Recruitment and Selection Standard,2026-07-09,Operations,Open,High,EV-039-0027,Evidence attached and checked
+AS039-0028,Recruitment,Recruitment and Selection Standard,2026-07-16,People Operations,Under Review,Low,EV-039-0028,Exception documented for review
+AS039-0029,Recruitment,Recruitment and Selection Standard,2026-07-23,People Operations,Complete,Low,EV-039-0029,Action assigned with due date
+AS039-0030,Recruitment,Recruitment and Selection Standard,2026-07-30,Security,Open,Medium,EV-039-0030,Awaiting manager review
+AS039-0031,Recruitment,Recruitment and Selection Standard,2026-08-06,Sales,Complete,Medium,EV-039-0031,Action assigned with due date
+AS039-0032,Recruitment,Recruitment and Selection Standard,2026-08-13,Customer Success,Complete,Medium,EV-039-0032,Validated against source record
+AS039-0033,Recruitment,Recruitment and Selection Standard,2026-08-20,Customer Success,Complete,High,EV-039-0033,Exception documented for review
+AS039-0034,Recruitment,Recruitment and Selection Standard,2026-08-27,Security,Complete,High,EV-039-0034,Action assigned with due date
+AS039-0035,Recruitment,Recruitment and Selection Standard,2026-09-03,Customer Success,Complete,Medium,EV-039-0035,Exception documented for review
+AS039-0036,Recruitment,Recruitment and Selection Standard,2026-09-10,Support,Complete,Low,EV-039-0036,Validated against source record
+AS039-0037,Recruitment,Recruitment and Selection Standard,2026-09-17,Finance,Complete,High,EV-039-0037,Awaiting manager review
+AS039-0038,Recruitment,Recruitment and Selection Standard,2026-09-24,People Operations,Under Review,Medium,EV-039-0038,Validated against source record
+AS039-0039,Recruitment,Recruitment and Selection Standard,2026-10-01,Sales,Open,High,EV-039-0039,Evidence attached and checked
+AS039-0040,Recruitment,Recruitment and Selection Standard,2026-10-08,Customer Success,Complete,Low,EV-039-0040,Validated against source record

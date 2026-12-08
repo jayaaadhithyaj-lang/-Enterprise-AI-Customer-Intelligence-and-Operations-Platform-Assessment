@@ -1,0 +1,233 @@
+{
+  "dataset_name": "Asterion Digital Services Enterprise RAG Golden Evaluation Set",
+  "version": "1.0",
+  "created_date": "02 December 2026",
+  "question_count": 25,
+  "questions": [
+    {
+      "question_id": "GQ-001",
+      "question": "What authentication control is mandatory for company accounts?",
+      "expected_answer": "Multi-factor authentication (MFA) is required for company accounts.",
+      "source": "AS-DOC-001_Information_Security_and_Acceptable_Use_Policy.pdf",
+      "source_document_id": "AS-DOC-001",
+      "source_section": "Mandatory security rules",
+      "answerable": true
+    },
+    {
+      "question_id": "GQ-002",
+      "question": "How often must role-based access be reviewed?",
+      "expected_answer": "Role-based access is reviewed quarterly by the relevant manager.",
+      "source": "AS-DOC-003_Access_Control_and_Identity_Management_Policy.pdf",
+      "source_document_id": "AS-DOC-003",
+      "source_section": "Mandatory security rules",
+      "answerable": true
+    },
+    {
+      "question_id": "GQ-003",
+      "question": "Where should confidential files be stored?",
+      "expected_answer": "They must be stored in approved company repositories; public file-sharing links are prohibited for confidential or restricted information.",
+      "source": "AS-DOC-001_Information_Security_and_Acceptable_Use_Policy.pdf",
+      "source_document_id": "AS-DOC-001",
+      "source_section": "Mandatory security rules",
+      "answerable": true
+    },
+    {
+      "question_id": "GQ-004",
+      "question": "When should a suspected security incident be reported?",
+      "expected_answer": "It must be reported immediately to the Security Operations channel.",
+      "source": "AS-DOC-006_Incident_Reporting_and_Response_Policy.pdf",
+      "source_document_id": "AS-DOC-006",
+      "source_section": "Mandatory security rules",
+      "answerable": true
+    },
+    {
+      "question_id": "GQ-005",
+      "question": "Which evidence groups are used in customer health reviews?",
+      "expected_answer": "Product adoption, support experience, stakeholder engagement, commercial status and customer feedback.",
+      "source": "AS-DOC-011_Customer_Health_Scoring_Framework.pdf",
+      "source_document_id": "AS-DOC-011",
+      "source_section": "Customer health indicators",
+      "answerable": true
+    },
+    {
+      "question_id": "GQ-006",
+      "question": "What is required when a customer receives a red health status?",
+      "expected_answer": "A documented recovery plan, an accountable owner and a next review date are required.",
+      "source": "AS-DOC-011_Customer_Health_Scoring_Framework.pdf",
+      "source_document_id": "AS-DOC-011",
+      "source_section": "Customer health indicators",
+      "answerable": true
+    },
+    {
+      "question_id": "GQ-007",
+      "question": "Can a customer health status be changed just to improve a dashboard?",
+      "expected_answer": "No. Health status must not be changed solely to improve a team dashboard.",
+      "source": "AS-DOC-011_Customer_Health_Scoring_Framework.pdf",
+      "source_document_id": "AS-DOC-011",
+      "source_section": "Customer health indicators",
+      "answerable": true
+    },
+    {
+      "question_id": "GQ-008",
+      "question": "What is the target first response time for a P1 support ticket?",
+      "expected_answer": "15 minutes.",
+      "source": "AS-DOC-025_Support_Ticket_Classification_Standard.docx",
+      "source_document_id": "AS-DOC-025",
+      "source_section": "Priority and response targets",
+      "answerable": true
+    },
+    {
+      "question_id": "GQ-009",
+      "question": "How frequently should customers receive updates for a P1 issue?",
+      "expected_answer": "Every 30 minutes.",
+      "source": "AS-DOC-025_Support_Ticket_Classification_Standard.docx",
+      "source_document_id": "AS-DOC-025",
+      "source_section": "Priority and response targets",
+      "answerable": true
+    },
+    {
+      "question_id": "GQ-010",
+      "question": "What is the target first response time for a P2 support ticket?",
+      "expected_answer": "1 business hour.",
+      "source": "AS-DOC-026_Priority_and_SLA_Management_Policy.docx",
+      "source_document_id": "AS-DOC-026",
+      "source_section": "Priority and response targets",
+      "answerable": true
+    },
+    {
+      "question_id": "GQ-011",
+      "question": "How frequently should customers receive updates for a P2 issue?",
+      "expected_answer": "Every 4 business hours.",
+      "source": "AS-DOC-026_Priority_and_SLA_Management_Policy.docx",
+      "source_document_id": "AS-DOC-026",
+      "source_section": "Priority and response targets",
+      "answerable": true
+    },
+    {
+      "question_id": "GQ-012",
+      "question": "What is the target first response time for a P3 issue?",
+      "expected_answer": "1 business day.",
+      "source": "AS-DOC-026_Priority_and_SLA_Management_Policy.docx",
+      "source_document_id": "AS-DOC-026",
+      "source_section": "Priority and response targets",
+      "answerable": true
+    },
+    {
+      "question_id": "GQ-013",
+      "question": "What is the target first response time for a P4 request?",
+      "expected_answer": "2 business days.",
+      "source": "AS-DOC-026_Priority_and_SLA_Management_Policy.docx",
+      "source_document_id": "AS-DOC-026",
+      "source_section": "Priority and response targets",
+      "answerable": true
+    },
+    {
+      "question_id": "GQ-014",
+      "question": "Who can approve a discount of up to 10%?",
+      "expected_answer": "The account manager may approve discounts up to 10% within their delegated authority.",
+      "source": "AS-DOC-018_Pricing_Discount_and_Approval_Matrix.pdf",
+      "source_document_id": "AS-DOC-018",
+      "source_section": "Commercial approval thresholds",
+      "answerable": true
+    },
+    {
+      "question_id": "GQ-015",
+      "question": "Who must approve a discount above 10% and up to 20%?",
+      "expected_answer": "Sales Director approval is required.",
+      "source": "AS-DOC-018_Pricing_Discount_and_Approval_Matrix.pdf",
+      "source_document_id": "AS-DOC-018",
+      "source_section": "Commercial approval thresholds",
+      "answerable": true
+    },
+    {
+      "question_id": "GQ-016",
+      "question": "What review is required for discounts above 20%?",
+      "expected_answer": "Finance and Legal review is required before the proposal is sent.",
+      "source": "AS-DOC-018_Pricing_Discount_and_Approval_Matrix.pdf",
+      "source_document_id": "AS-DOC-018",
+      "source_section": "Commercial approval thresholds",
+      "answerable": true
+    },
+    {
+      "question_id": "GQ-017",
+      "question": "What scale is used by interviewers to score recruitment competencies?",
+      "expected_answer": "A 1–5 scale.",
+      "source": "AS-DOC-040_Interview_Evaluation_and_Scorecard_Guide.csv",
+      "source_document_id": "AS-DOC-040",
+      "source_section": "Interview scoring",
+      "answerable": true
+    },
+    {
+      "question_id": "GQ-018",
+      "question": "What does a score of 3 mean in the interview scorecard?",
+      "expected_answer": "It indicates the expected level.",
+      "source": "AS-DOC-040_Interview_Evaluation_and_Scorecard_Guide.csv",
+      "source_document_id": "AS-DOC-040",
+      "source_section": "Interview scoring",
+      "answerable": true
+    },
+    {
+      "question_id": "GQ-019",
+      "question": "What does a score of 5 mean in the interview scorecard?",
+      "expected_answer": "It indicates consistently strong evidence above the role requirement.",
+      "source": "AS-DOC-040_Interview_Evaluation_and_Scorecard_Guide.csv",
+      "source_document_id": "AS-DOC-040",
+      "source_section": "Interview scoring",
+      "answerable": true
+    },
+    {
+      "question_id": "GQ-020",
+      "question": "What are the three stages of the standard performance cycle?",
+      "expected_answer": "Goal setting at the start of the cycle, a documented mid-cycle check-in and an end-cycle review.",
+      "source": "AS-DOC-034_Performance_Review_and_Development_Process.docx",
+      "source_document_id": "AS-DOC-034",
+      "source_section": "Performance cycle",
+      "answerable": true
+    },
+    {
+      "question_id": "GQ-021",
+      "question": "Can an employee add written comments to a performance review?",
+      "expected_answer": "Yes. Employees may add written comments to the review record.",
+      "source": "AS-DOC-034_Performance_Review_and_Development_Process.docx",
+      "source_document_id": "AS-DOC-034",
+      "source_section": "Performance cycle",
+      "answerable": true
+    },
+    {
+      "question_id": "GQ-022",
+      "question": "When must purchase requests be approved?",
+      "expected_answer": "Before a purchase order is issued.",
+      "source": "AS-DOC-045_Procurement_and_Purchase_Approval_Procedure.csv",
+      "source_document_id": "AS-DOC-045",
+      "source_section": "Approval and control evidence",
+      "answerable": true
+    },
+    {
+      "question_id": "GQ-023",
+      "question": "Can a requester approve their own purchase?",
+      "expected_answer": "No. The requester cannot approve their own purchase.",
+      "source": "AS-DOC-045_Procurement_and_Purchase_Approval_Procedure.csv",
+      "source_document_id": "AS-DOC-045",
+      "source_section": "Approval and control evidence",
+      "answerable": true
+    },
+    {
+      "question_id": "GQ-024",
+      "question": "What evidence is required before a production change?",
+      "expected_answer": "Peer review, test evidence, authorised change approval and a rollback plan are required.",
+      "source": "AS-DOC-052_Cloud_Service_Monitoring_and_Capacity_Planning.txt",
+      "source_document_id": "AS-DOC-052",
+      "source_section": "Approval and control evidence",
+      "answerable": true
+    },
+    {
+      "question_id": "GQ-025",
+      "question": "When must an emergency production change be reviewed retrospectively?",
+      "expected_answer": "On the next business day.",
+      "source": "AS-DOC-052_Cloud_Service_Monitoring_and_Capacity_Planning.txt",
+      "source_document_id": "AS-DOC-052",
+      "source_section": "Approval and control evidence",
+      "answerable": true
+    }
+  ]
+}

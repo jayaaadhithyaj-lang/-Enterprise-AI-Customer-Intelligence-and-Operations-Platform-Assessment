@@ -1,0 +1,501 @@
+customer_id,company_name,industry,region,account_manager_id,plan,annual_contract_value,signup_date,renewal_date,customer_status,health_score,monthly_active_users,consent_marketing,country,country_code,revenue,customer_segment
+CUST-00001,Cedar Peak Financial Services 001,Financial Services,Central,EMP-0043,Growth,102301.04,2023-09-20,2026-09-19,Active,79,552,True,India,IN,72986.9246,3
+CUST-00002,Bluehaven Financial Services 002,Financial Services,North,EMP-0021,Starter,111419.98,2024-07-04,2025-07-04,Active,52,997,True,United States,US,258713.7416,6
+CUST-00003,Silverline Financial Services 003,Financial Services,North,EMP-0042,Enterprise,10543.06,2026-08-17,2028-08-16,At Risk,34,423,True,United Kingdom,GB,48582.847,0
+CUST-00004,Northstar Healthcare 004,Healthcare,North,EMP-0068,Enterprise,58170.13,2023-08-14,2024-08-13,Active,42,994,True,Germany,DE,274458.5788,4
+CUST-00005,Maple Ridge Logistics 005,Logistics,South,EMP-0039,Growth,10132.67,2024-03-01,2027-03-01,Active,79,819,True,Singapore,SG,626497.468,2
+CUST-00006,BrightPath Technology 006,Technology,North,EMP-0054,Growth,126816.79,2024-07-05,2025-07-05,Active,20,28,True,Australia,AU,1942.1480000000001,5
+CUST-00007,Summit Grove Manufacturing 007,Manufacturing,North,EMP-0051,Growth,80376.55,2026-04-18,2028-04-17,Active,63,1052,True,India,IN,9524.5075,2
+CUST-00008,Harborstone Logistics 008,Logistics,South,EMP-0069,Enterprise,72602.13,2024-10-07,2026-10-07,At Risk,28,716,True,United States,US,532548.2833,4
+CUST-00009,Cedar Peak Retail 009,Retail,East,EMP-0018,Starter,7099.43,2025-08-08,2028-08-07,Active,51,565,True,United Kingdom,GB,149777.2104,0
+CUST-00010,Bluehaven Education 010,Education,West,EMP-0075,Starter,120650.69,2024-03-04,2026-03-04,Active,31,447,False,Germany,DE,279323.54600000003,5
+CUST-00011,Silverline Technology 011,Technology,East,EMP-0039,Enterprise,36307.77,2026-09-21,2029-09-20,Active,93,969,False,Singapore,SG,158679.57700000002,2
+CUST-00012,Northstar Manufacturing 012,Manufacturing,South,EMP-0042,Enterprise,17370.11,2024-01-25,2026-01-24,Active,98,1397,True,Australia,AU,145956.016,2
+CUST-00013,Maple Ridge Financial Services 013,Financial Services,North,EMP-0018,Growth,144264.39,2023-11-11,2026-11-10,Active,59,316,True,India,IN,81145.0814,3
+CUST-00014,BrightPath Education 014,Education,Central,EMP-0080,Starter,123641.73,2024-06-24,2027-06-24,Active,76,522,False,United States,US,206169.35699999996,3
+CUST-00015,Summit Grove Financial Services 015,Financial Services,East,EMP-0051,Enterprise,15171.16,2024-12-12,2026-12-12,At Risk,16,1235,False,United Kingdom,GB,55402.6785,4
+CUST-00016,Harborstone Technology 016,Technology,South,EMP-0040,Enterprise,143188.2,2026-09-21,2029-09-20,At Risk,41,1408,True,Germany,DE,163850.847,6
+CUST-00017,Cedar Peak Retail 017,Retail,North,EMP-0014,Starter,87939.75,2024-02-26,2027-02-25,Active,75,100,True,Singapore,SG,116039.2256,7
+CUST-00018,Bluehaven Education 018,Education,West,EMP-0044,Starter,92151.94,2024-01-06,2025-01-05,Active,76,338,True,Australia,AU,246070.63549999997,7
+CUST-00019,Silverline Technology 019,Technology,Central,EMP-0065,Starter,102769.59,2023-07-14,2026-07-13,Active,77,687,True,India,IN,153652.1335,3
+CUST-00020,Northstar Retail 020,Retail,East,EMP-0060,Enterprise,78041.18,2024-03-24,2026-03-24,Active,21,1268,True,United States,US,204193.577,4
+CUST-00021,Maple Ridge Retail 021,Retail,East,EMP-0006,Growth,34117.92,2025-10-09,2027-10-09,At Risk,79,1160,True,United Kingdom,GB,166447.041,2
+CUST-00022,BrightPath Financial Services 022,Financial Services,Central,EMP-0014,Growth,111219.98,2026-09-23,2029-09-22,At Risk,95,26,True,Germany,DE,333213.20999999996,3
+CUST-00023,Summit Grove Financial Services 023,Financial Services,West,EMP-0043,Enterprise,101004.73,2026-07-27,2029-07-26,Active,97,1367,True,Singapore,SG,193344.642,1
+CUST-00024,Harborstone Healthcare 024,Healthcare,North,EMP-0030,Starter,53707.12,2024-07-09,2027-07-09,Churned,1,936,False,Australia,AU,397795.81799999997,4
+CUST-00025,Cedar Peak Education 025,Education,South,EMP-0033,Growth,125925.51,2023-10-03,2026-10-02,At Risk,89,250,True,India,IN,172361.004,3
+CUST-00026,Bluehaven Logistics 026,Logistics,West,EMP-0006,Growth,162273.25,2025-01-02,2026-01-02,Active,31,679,False,United States,US,321610.6274,5
+CUST-00027,Silverline Manufacturing 027,Manufacturing,South,EMP-0046,Starter,116217.81,2024-10-29,2025-10-29,Active,68,1076,True,United Kingdom,GB,243149.26400000002,1
+CUST-00028,Northstar Retail 028,Retail,South,EMP-0028,Enterprise,80379.56,2025-10-12,2026-10-12,Active,42,256,True,Germany,DE,176409.75960000002,0
+CUST-00029,Maple Ridge Manufacturing 029,Manufacturing,East,EMP-0061,Enterprise,46844.9,2023-02-01,2026-01-31,Active,21,297,True,Singapore,SG,292160.5383,0
+CUST-00030,BrightPath Financial Services 030,Financial Services,Central,EMP-0025,Enterprise,94523.06,2023-11-10,2025-11-09,Active,86,1486,False,Australia,AU,138141.495,1
+CUST-00031,Summit Grove Financial Services 031,Financial Services,North,EMP-0077,Enterprise,159152.97,2024-09-16,2026-09-16,Active,50,1203,True,India,IN,271839.6425,6
+CUST-00032,Harborstone Technology 032,Technology,Central,EMP-0013,Enterprise,119022.92,2026-01-30,2028-01-30,Active,34,1301,True,United States,US,133419.755,6
+CUST-00033,Cedar Peak Education 033,Education,South,EMP-0025,Starter,57070.25,2024-10-27,2027-10-27,Active,63,327,True,United Kingdom,GB,73533.708,7
+CUST-00034,Bluehaven Manufacturing 034,Manufacturing,West,EMP-0068,Growth,45260.08,2023-01-10,2025-01-09,At Risk,56,355,True,Germany,DE,107397.11850000001,7
+CUST-00035,Silverline Financial Services 035,Financial Services,South,EMP-0006,Enterprise,174897.4,2026-10-30,2027-10-30,At Risk,97,56,True,Singapore,SG,215655.54690000002,3
+CUST-00036,Northstar Healthcare 036,Healthcare,South,EMP-0023,Enterprise,125540.46,2026-10-29,2029-10-28,At Risk,45,506,True,Australia,AU,253960.13999999998,5
+CUST-00037,Maple Ridge Education 037,Education,South,EMP-0029,Enterprise,177713.41,2024-11-17,2025-11-17,Active,89,1340,True,India,IN,89733.92199999999,1
+CUST-00038,BrightPath Financial Services 038,Financial Services,Central,EMP-0079,Growth,49852.57,2025-07-13,2027-07-13,Active,20,741,False,United States,US,425592.1555,4
+CUST-00039,Summit Grove Retail 039,Retail,East,EMP-0024,Enterprise,49003.34,2024-04-13,2025-04-13,Active,15,1070,True,United Kingdom,GB,478704.25399999996,4
+CUST-00040,Harborstone Logistics 040,Logistics,West,EMP-0077,Enterprise,148103.52,2025-01-03,2028-01-03,Active,31,1460,True,Germany,DE,13109.357,6
+CUST-00041,Cedar Peak Financial Services 041,Financial Services,North,EMP-0047,Starter,114176.97,2024-05-30,2027-05-30,Active,33,44,True,Singapore,SG,140644.437,5
+CUST-00042,Bluehaven Technology 042,Technology,Central,EMP-0008,Growth,164552.3,2024-08-01,2026-08-01,Active,76,745,True,Australia,AU,83373.19780000001,3
+CUST-00043,Silverline Technology 043,Technology,West,EMP-0051,Enterprise,54248.77,2024-05-14,2027-05-14,Active,20,360,True,India,IN,197745.01200000002,0
+CUST-00044,Northstar Retail 044,Retail,South,EMP-0023,Growth,162475.94,2024-02-22,2027-02-21,Active,58,670,True,United States,US,271781.5785,3
+CUST-00045,Maple Ridge Financial Services 045,Financial Services,East,EMP-0016,Enterprise,133167.3,2024-11-30,2025-11-30,Active,28,90,True,United Kingdom,GB,327238.04099999997,5
+CUST-00046,BrightPath Healthcare 046,Healthcare,West,EMP-0031,Starter,135140.56,2024-01-04,2025-01-03,Churned,41,1086,False,Germany,DE,128570.88960000002,6
+CUST-00047,Summit Grove Technology 047,Technology,West,EMP-0024,Starter,174244.22,2023-08-28,2024-08-27,Active,98,1347,True,Singapore,SG,22736.952,1
+CUST-00048,Harborstone Manufacturing 048,Manufacturing,West,EMP-0043,Growth,38604.95,2024-10-26,2026-10-26,Active,78,1136,False,Australia,AU,197743.2242,2
+CUST-00049,Cedar Peak Technology 049,Technology,North,EMP-0068,Enterprise,122613.09,2025-09-27,2026-09-27,Active,44,733,True,India,IN,139361.5995,5
+CUST-00050,Bluehaven Healthcare 050,Healthcare,North,EMP-0036,Starter,134956.08,2025-06-20,2027-06-20,Active,53,1286,True,United States,US,264086.5676,6
+CUST-00051,Silverline Logistics 051,Logistics,East,EMP-0044,Starter,147032.82,2025-03-03,2026-03-03,Active,59,779,True,United Kingdom,GB,428625.12429999997,3
+CUST-00052,Northstar Retail 052,Retail,North,EMP-0037,Growth,120311.32,2026-06-15,2028-06-14,Active,63,315,True,Germany,DE,654235.3799,3
+CUST-00053,Maple Ridge Manufacturing 053,Manufacturing,Central,EMP-0018,Starter,145460.3,2025-12-10,2028-12-09,Active,60,970,True,Singapore,SG,222160.3975,1
+CUST-00054,BrightPath Healthcare 054,Healthcare,North,EMP-0024,Growth,133882.79,2023-05-13,2024-05-12,Active,15,692,False,Australia,AU,117801.18800000001,5
+CUST-00055,Summit Grove Manufacturing 055,Manufacturing,East,EMP-0020,Enterprise,126563.61,2025-04-28,2027-04-28,Active,97,1042,True,India,IN,397756.336,1
+CUST-00056,Harborstone Retail 056,Retail,North,EMP-0039,Enterprise,83857.71,2026-07-01,2027-07-01,Active,69,17,True,United States,US,218260.2,7
+CUST-00057,Cedar Peak Manufacturing 057,Manufacturing,North,EMP-0006,Starter,173328.93,2024-03-09,2026-03-09,At Risk,64,22,False,United Kingdom,GB,0.0,3
+CUST-00058,Bluehaven Healthcare 058,Healthcare,West,EMP-0031,Starter,89867.62,2025-09-13,2026-09-13,Active,57,468,True,Germany,DE,540162.1468,7
+CUST-00059,Silverline Manufacturing 059,Manufacturing,North,EMP-0063,Growth,30011.57,2026-06-01,2029-05-31,Active,16,955,True,Singapore,SG,135801.4,4
+CUST-00060,Northstar Retail 060,Retail,South,EMP-0034,Enterprise,140867.98,2024-03-08,2025-03-08,Active,80,1384,False,Australia,AU,214624.0509,1
+CUST-00061,Maple Ridge Education 061,Education,East,EMP-0045,Enterprise,33799.06,2025-09-06,2028-09-05,Active,64,918,False,India,IN,86491.36,2
+CUST-00062,BrightPath Healthcare 062,Healthcare,Central,EMP-0014,Enterprise,174909.28,2025-12-25,2026-12-25,Churned,4,634,True,United States,US,39902.359,5
+CUST-00063,Summit Grove Education 063,Education,West,EMP-0062,Growth,53026.46,2024-10-06,2026-10-06,Active,20,417,True,United Kingdom,GB,401552.0504,0
+CUST-00064,Harborstone Healthcare 064,Healthcare,West,EMP-0037,Starter,70525.54,2024-03-08,2027-03-08,Active,68,430,True,Germany,DE,78299.60399999999,7
+CUST-00065,Cedar Peak Manufacturing 065,Manufacturing,North,EMP-0002,Starter,137918.85,2023-09-20,2024-09-19,Active,16,894,False,Singapore,SG,168302.35,6
+CUST-00066,Bluehaven Financial Services 066,Financial Services,North,EMP-0065,Starter,27161.44,2024-01-01,2025-12-31,Active,46,1010,False,Australia,AU,93852.768,4
+CUST-00067,Silverline Technology 067,Technology,North,EMP-0032,Growth,75582.3,2023-07-02,2024-07-01,Active,44,1355,True,India,IN,364777.081,4
+CUST-00068,Northstar Education 068,Education,North,EMP-0050,Growth,151766.48,2023-01-21,2025-01-20,Active,35,902,True,United States,US,220061.95140000002,6
+CUST-00069,Maple Ridge Healthcare 069,Healthcare,Central,EMP-0012,Enterprise,50138.9,2023-02-16,2026-02-15,At Risk,67,1245,True,United Kingdom,GB,0.0,2
+CUST-00070,BrightPath Healthcare 070,Healthcare,North,EMP-0046,Starter,125005.86,2023-12-27,2026-12-26,Churned,7,817,True,Germany,DE,53331.2,5
+CUST-00071,Summit Grove Manufacturing 071,Manufacturing,South,EMP-0010,Starter,83570.1,2024-12-01,2025-12-01,Active,58,721,False,Singapore,SG,86463.333,7
+CUST-00072,Harborstone Manufacturing 072,Manufacturing,East,EMP-0002,Growth,28695.43,2026-08-11,2027-08-11,Active,46,977,True,Australia,AU,386982.0495,4
+CUST-00073,Cedar Peak Technology 073,Technology,North,EMP-0003,Starter,125860.53,2024-06-19,2026-06-19,Active,57,516,True,India,IN,0.0,3
+CUST-00074,Bluehaven Logistics 074,Logistics,East,EMP-0060,Starter,106688.65,2026-09-03,2028-09-02,Active,54,357,True,United States,US,431613.8626,3
+CUST-00075,Silverline Technology 075,Technology,West,EMP-0007,Enterprise,77120.57,2023-12-07,2026-12-06,Active,91,229,True,United Kingdom,GB,526252.8511,7
+CUST-00076,Northstar Financial Services 076,Financial Services,East,EMP-0031,Starter,7087.43,2024-12-16,2027-12-16,Active,56,414,True,Germany,DE,314966.2765,0
+CUST-00077,Maple Ridge Retail 077,Retail,West,EMP-0014,Growth,178671.61,2026-07-05,2029-07-04,Active,95,954,True,Singapore,SG,180370.5,1
+CUST-00078,BrightPath Education 078,Education,East,EMP-0057,Starter,22398.88,2025-11-14,2027-11-14,Active,68,101,True,Australia,AU,0.0,7
+CUST-00079,Summit Grove Education 079,Education,South,EMP-0032,Growth,14999.06,2024-09-10,2026-09-10,At Risk,89,934,True,India,IN,129957.29980000001,2
+CUST-00080,Harborstone Financial Services 080,Financial Services,Central,EMP-0060,Growth,130578.96,2023-11-02,2024-11-01,Active,36,1085,False,United States,US,605906.5757,6
+CUST-00081,Cedar Peak Logistics 081,Logistics,East,EMP-0008,Growth,47461.74,2024-01-18,2026-01-17,Active,71,655,True,United Kingdom,GB,242062.755,7
+CUST-00082,Bluehaven Manufacturing 082,Manufacturing,Central,EMP-0052,Starter,25949.85,2025-12-08,2028-12-07,Active,66,1480,True,Germany,DE,419830.844,2
+CUST-00083,Silverline Financial Services 083,Financial Services,East,EMP-0006,Starter,146456.75,2025-11-09,2027-11-09,Active,17,498,True,Singapore,SG,512656.3864,5
+CUST-00084,Northstar Education 084,Education,West,EMP-0071,Starter,110590.26,2025-03-21,2027-03-21,Active,56,135,True,Australia,AU,482978.43960000004,3
+CUST-00085,Maple Ridge Logistics 085,Logistics,South,EMP-0019,Starter,112527.0,2026-03-17,2028-03-16,At Risk,69,1329,True,India,IN,510996.8692,1
+CUST-00086,BrightPath Manufacturing 086,Manufacturing,North,EMP-0069,Enterprise,21034.97,2024-01-31,2025-01-30,Active,69,1299,True,United States,US,64799.857,2
+CUST-00087,Summit Grove Education 087,Education,South,EMP-0044,Starter,72843.95,2025-08-01,2028-07-31,Active,15,378,True,United Kingdom,GB,41958.0,0
+CUST-00088,Harborstone Healthcare 088,Healthcare,South,EMP-0056,Starter,101864.93,2025-02-08,2027-02-08,At Risk,68,675,False,Germany,DE,206785.6494,3
+CUST-00089,Cedar Peak Education 089,Education,West,EMP-0041,Enterprise,89543.43,2024-11-10,2027-11-10,Active,63,245,True,Singapore,SG,58078.965,7
+CUST-00090,Bluehaven Education 090,Education,Central,EMP-0029,Enterprise,117311.39,2024-08-02,2025-08-02,Active,53,1108,True,Australia,AU,89988.8915,6
+CUST-00091,Silverline Logistics 091,Logistics,Central,EMP-0072,Enterprise,29273.82,2025-09-30,2026-09-30,Active,22,551,True,India,IN,172557.8112,0
+CUST-00092,Northstar Healthcare 092,Healthcare,West,EMP-0019,Starter,171474.12,2024-11-08,2025-11-08,Active,22,267,True,United States,US,166096.2194,5
+CUST-00093,Maple Ridge Financial Services 093,Financial Services,East,EMP-0037,Starter,126522.24,2025-08-27,2027-08-27,Active,27,931,False,United Kingdom,GB,41061.451199999996,6
+CUST-00094,BrightPath Education 094,Education,East,EMP-0069,Growth,131853.2,2023-09-27,2024-09-26,Active,47,837,True,Germany,DE,260310.37099999998,6
+CUST-00095,Summit Grove Financial Services 095,Financial Services,South,EMP-0065,Enterprise,133872.59,2024-01-19,2026-01-18,Active,16,162,False,Singapore,SG,326267.9443,5
+CUST-00096,Harborstone Education 096,Education,South,EMP-0040,Growth,174456.21,2025-01-01,2026-01-01,Active,33,1252,False,Australia,AU,35270.19,6
+CUST-00097,Cedar Peak Retail 097,Retail,Central,EMP-0021,Enterprise,53638.43,2023-06-17,2024-06-16,At Risk,85,1346,False,India,IN,86410.0632,2
+CUST-00098,Bluehaven Financial Services 098,Financial Services,West,EMP-0025,Starter,73888.35,2023-01-03,2026-01-02,Active,75,440,True,United States,US,110265.12,7
+CUST-00099,Silverline Technology 099,Technology,South,EMP-0028,Starter,110509.03,2023-01-15,2025-01-14,Active,30,932,True,United Kingdom,GB,452904.69389999995,6
+CUST-00100,Northstar Manufacturing 100,Manufacturing,North,EMP-0080,Starter,137471.19,2024-05-07,2026-05-07,Active,22,392,True,Germany,DE,79132.213,5
+CUST-00101,Maple Ridge Logistics 101,Logistics,North,EMP-0073,Enterprise,68748.17,2023-02-16,2026-02-15,Active,37,669,True,Singapore,SG,219771.19999999998,4
+CUST-00102,BrightPath Financial Services 102,Financial Services,North,EMP-0006,Enterprise,144607.49,2025-01-16,2026-01-16,Active,27,853,True,Australia,AU,11852.550000000001,6
+CUST-00103,Summit Grove Healthcare 103,Healthcare,North,EMP-0027,Growth,87251.27,2023-12-27,2026-12-26,At Risk,71,93,False,India,IN,170893.16999999998,7
+CUST-00104,Harborstone Education 104,Education,West,EMP-0018,Starter,57059.11,2026-03-19,2028-03-18,Active,27,632,False,United States,US,344748.1345,0
+CUST-00105,Cedar Peak Manufacturing 105,Manufacturing,South,EMP-0019,Starter,85766.58,2025-07-06,2028-07-05,Active,17,958,True,United Kingdom,GB,48606.165,4
+CUST-00106,Bluehaven Technology 106,Technology,West,EMP-0031,Enterprise,75969.82,2026-07-26,2027-07-26,Churned,12,67,True,Germany,DE,685792.558,0
+CUST-00107,Silverline Retail 107,Retail,Central,EMP-0064,Starter,65004.68,2023-04-07,2024-04-06,Active,62,387,True,Singapore,SG,156640.28999999998,7
+CUST-00108,Northstar Healthcare 108,Healthcare,Central,EMP-0003,Enterprise,51792.78,2024-01-24,2027-01-23,Active,15,929,True,Australia,AU,161277.436,4
+CUST-00109,Maple Ridge Healthcare 109,Healthcare,Central,EMP-0077,Enterprise,19244.79,2026-09-14,2028-09-13,Active,96,741,True,India,IN,279181.68850000005,2
+CUST-00110,BrightPath Logistics 110,Logistics,East,EMP-0017,Starter,76735.42,2024-02-22,2025-02-21,Active,74,203,True,United States,US,130507.88,7
+CUST-00111,Summit Grove Technology 111,Technology,East,EMP-0052,Enterprise,60609.83,2025-12-14,2026-12-14,Active,71,653,False,United Kingdom,GB,391217.7561,7
+CUST-00112,Harborstone Logistics 112,Logistics,Central,EMP-0034,Enterprise,138155.02,2025-11-09,2028-11-08,Active,58,1496,False,Germany,DE,458551.2871,1
+CUST-00113,Cedar Peak Logistics 113,Logistics,South,EMP-0043,Starter,146579.93,2024-02-17,2027-02-16,Active,94,264,True,Singapore,SG,198388.83000000002,3
+CUST-00114,Bluehaven Financial Services 114,Financial Services,East,EMP-0006,Starter,165446.77,2024-06-25,2027-06-25,Active,88,157,True,Australia,AU,299369.1727,3
+CUST-00115,Silverline Financial Services 115,Financial Services,West,EMP-0045,Enterprise,8552.5,2023-12-02,2026-12-01,Active,82,812,True,India,IN,253294.69799999997,2
+CUST-00116,Northstar Education 116,Education,North,EMP-0042,Growth,107908.54,2025-11-16,2027-11-16,Active,64,516,True,United States,US,62841.493500000004,3
+CUST-00117,Maple Ridge Financial Services 117,Financial Services,North,EMP-0013,Starter,46354.46,2023-08-31,2025-08-30,Active,50,823,True,United Kingdom,GB,93347.19679999999,4
+CUST-00118,BrightPath Manufacturing 118,Manufacturing,North,EMP-0016,Growth,104259.21,2023-12-07,2024-12-06,Churned,35,750,True,Germany,DE,68490.9048,5
+CUST-00119,Summit Grove Technology 119,Technology,North,EMP-0036,Growth,97538.03,2024-11-09,2026-11-09,At Risk,76,1361,True,Singapore,SG,130568.93920000001,1
+CUST-00120,Harborstone Healthcare 120,Healthcare,Central,EMP-0047,Growth,27105.26,2026-09-19,2028-09-18,Active,26,1094,False,Australia,AU,292799.929,4
+CUST-00121,Cedar Peak Financial Services 121,Financial Services,West,EMP-0077,Enterprise,103721.64,2024-11-10,2026-11-10,Active,66,1156,False,India,IN,296223.28320000006,1
+CUST-00122,Bluehaven Manufacturing 122,Manufacturing,North,EMP-0042,Growth,69457.6,2026-06-28,2028-06-27,Churned,12,1133,True,United States,US,149903.77360000001,4
+CUST-00123,Silverline Education 123,Education,West,EMP-0058,Starter,130270.41,2025-10-17,2027-10-17,Active,65,128,False,United Kingdom,GB,35639.008,3
+CUST-00124,Northstar Retail 124,Retail,South,EMP-0016,Enterprise,139893.03,2025-11-29,2026-11-29,Active,62,65,False,Germany,DE,327271.968,3
+CUST-00125,Maple Ridge Logistics 125,Logistics,South,EMP-0057,Growth,40896.91,2024-05-04,2026-05-04,Active,39,66,True,Singapore,SG,197473.176,0
+CUST-00126,BrightPath Healthcare 126,Healthcare,South,EMP-0077,Growth,46829.85,2025-01-09,2028-01-09,Active,26,295,True,Australia,AU,121194.74399999999,0
+CUST-00127,Summit Grove Healthcare 127,Healthcare,Central,EMP-0039,Enterprise,55883.85,2024-06-05,2025-06-05,At Risk,78,827,False,India,IN,0.0,2
+CUST-00128,Harborstone Manufacturing 128,Manufacturing,South,EMP-0040,Starter,109346.7,2025-04-12,2027-04-12,At Risk,51,1443,True,United States,US,326153.48,6
+CUST-00129,Cedar Peak Education 129,Education,West,EMP-0054,Enterprise,8329.15,2025-03-11,2027-03-11,Active,35,471,False,United Kingdom,GB,91706.451,0
+CUST-00130,Bluehaven Healthcare 130,Healthcare,Central,EMP-0063,Starter,38586.96,2026-05-21,2027-05-21,Active,65,891,False,Germany,DE,192821.057,2
+CUST-00131,Silverline Healthcare 131,Healthcare,West,EMP-0027,Enterprise,71269.08,2023-06-22,2026-06-21,Active,77,884,True,Singapore,SG,440327.2246,2
+CUST-00132,Northstar Retail 132,Retail,South,EMP-0021,Starter,76504.18,2023-07-23,2024-07-22,Churned,20,405,True,Australia,AU,252888.37949999998,0
+CUST-00133,Maple Ridge Retail 133,Retail,North,EMP-0044,Enterprise,7493.83,2024-02-28,2026-02-27,Active,49,141,True,India,IN,256017.2376,0
+CUST-00134,BrightPath Retail 134,Retail,West,EMP-0031,Growth,7707.3,2026-04-17,2027-04-17,Active,48,1496,True,United States,US,240591.6455,2
+CUST-00135,Summit Grove Education 135,Education,East,EMP-0075,Enterprise,150631.75,2026-07-27,2027-07-27,Churned,24,1180,False,United Kingdom,GB,298126.3515,6
+CUST-00136,Harborstone Financial Services 136,Financial Services,North,EMP-0079,Starter,106430.04,2023-01-06,2025-01-05,Active,59,699,True,Germany,DE,346548.0052,3
+CUST-00137,Cedar Peak Healthcare 137,Healthcare,Central,EMP-0013,Growth,156856.68,2026-04-23,2029-04-22,Active,36,1429,True,Singapore,SG,428939.2525,6
+CUST-00138,Bluehaven Technology 138,Technology,North,EMP-0057,Enterprise,118906.6,2024-12-27,2025-12-27,Active,21,430,True,Australia,AU,348950.999,5
+CUST-00139,Silverline Manufacturing 139,Manufacturing,East,EMP-0061,Growth,79719.9,2025-05-23,2026-05-23,At Risk,52,1220,True,India,IN,292847.23360000004,4
+CUST-00140,Northstar Education 140,Education,South,EMP-0054,Starter,165650.15,2024-10-11,2027-10-11,Active,54,855,True,United States,US,106348.68000000001,6
+CUST-00141,Maple Ridge Healthcare 141,Healthcare,Central,EMP-0049,Growth,41011.21,2023-03-25,2026-03-24,Active,72,634,False,United Kingdom,GB,106235.67199999999,7
+CUST-00142,BrightPath Retail 142,Retail,West,EMP-0062,Starter,70164.06,2023-05-28,2025-05-27,Active,56,1168,False,Germany,DE,150270.8865,2
+CUST-00143,Summit Grove Education 143,Education,North,EMP-0046,Enterprise,158876.3,2026-04-12,2028-04-11,Active,30,1303,True,Singapore,SG,133551.352,6
+CUST-00144,Harborstone Financial Services 144,Financial Services,East,EMP-0014,Enterprise,174437.84,2026-04-19,2028-04-18,At Risk,64,872,True,Australia,AU,49957.69,1
+CUST-00145,Cedar Peak Technology 145,Technology,East,EMP-0072,Growth,82856.51,2023-06-15,2024-06-14,Active,19,1127,False,India,IN,4577.84,4
+CUST-00146,Bluehaven Education 146,Education,Central,EMP-0038,Growth,59138.68,2026-05-24,2028-05-23,Churned,11,962,False,United States,US,120442.719,4
+CUST-00147,Silverline Technology 147,Technology,West,EMP-0041,Starter,132312.18,2024-08-11,2027-08-11,Churned,4,298,False,United Kingdom,GB,63959.20960000001,5
+CUST-00148,Northstar Technology 148,Technology,Central,EMP-0031,Growth,149483.45,2023-02-14,2026-02-13,Active,89,884,True,Germany,DE,123313.3792,1
+CUST-00149,Maple Ridge Education 149,Education,North,EMP-0069,Growth,148628.35,2023-11-29,2025-11-28,Active,54,100,True,Singapore,SG,7539.704,3
+CUST-00150,BrightPath Logistics 150,Logistics,East,EMP-0036,Starter,142232.81,2025-09-02,2027-09-02,Active,25,1182,True,Australia,AU,372314.995,6
+CUST-00151,Summit Grove Manufacturing 151,Manufacturing,Central,EMP-0076,Starter,118064.34,2023-06-23,2024-06-22,Active,51,1448,True,India,IN,297238.8,6
+CUST-00152,Harborstone Retail 152,Retail,West,EMP-0033,Growth,160535.36,2026-06-04,2027-06-04,Active,88,455,True,United States,US,16742.749200000002,3
+CUST-00153,Cedar Peak Financial Services 153,Financial Services,Central,EMP-0024,Growth,115318.98,2026-10-19,2027-10-19,Active,55,427,True,United Kingdom,GB,356812.10959999997,3
+CUST-00154,Bluehaven Financial Services 154,Financial Services,West,EMP-0075,Starter,137859.42,2024-11-19,2026-11-19,Active,23,1277,True,Germany,DE,56410.32,6
+CUST-00155,Silverline Education 155,Education,West,EMP-0008,Starter,157646.4,2024-04-30,2027-04-30,Churned,10,648,True,Singapore,SG,161789.40660000002,5
+CUST-00156,Northstar Retail 156,Retail,Central,EMP-0075,Enterprise,43992.54,2024-06-24,2026-06-24,Active,51,256,True,Australia,AU,551323.9055999999,0
+CUST-00157,Maple Ridge Healthcare 157,Healthcare,North,EMP-0039,Starter,53466.42,2025-06-03,2028-06-02,Active,37,408,True,India,IN,104325.975,0
+CUST-00158,BrightPath Healthcare 158,Healthcare,North,EMP-0058,Starter,40937.51,2026-07-14,2029-07-13,Active,49,1007,False,United States,US,10176.0,4
+CUST-00159,Summit Grove Manufacturing 159,Manufacturing,Central,EMP-0017,Growth,113832.45,2025-06-30,2028-06-29,Active,49,852,True,United Kingdom,GB,117357.4248,6
+CUST-00160,Harborstone Retail 160,Retail,West,EMP-0013,Starter,176983.33,2025-06-05,2026-06-05,Active,96,562,True,Germany,DE,312815.4572,3
+CUST-00161,Cedar Peak Manufacturing 161,Manufacturing,East,EMP-0068,Growth,116082.36,2026-04-17,2029-04-16,Active,33,649,True,Singapore,SG,73712.9072,5
+CUST-00162,Bluehaven Financial Services 162,Financial Services,South,EMP-0003,Growth,136043.43,2026-05-24,2027-05-24,Active,55,218,False,Australia,AU,222503.65999999997,3
+CUST-00163,Silverline Financial Services 163,Financial Services,South,EMP-0024,Enterprise,25805.86,2024-11-01,2027-11-01,Active,50,596,False,India,IN,37946.25,0
+CUST-00164,Northstar Manufacturing 164,Manufacturing,North,EMP-0068,Growth,61454.78,2026-03-15,2027-03-15,Active,20,837,True,United States,US,135537.556,4
+CUST-00165,Maple Ridge Retail 165,Retail,West,EMP-0025,Enterprise,64589.12,2023-03-01,2026-02-28,Active,42,530,True,United Kingdom,GB,266738.892,0
+CUST-00166,BrightPath Healthcare 166,Healthcare,South,EMP-0023,Growth,111706.81,2023-12-10,2024-12-09,Churned,17,237,True,Germany,DE,278632.17000000004,5
+CUST-00167,Summit Grove Manufacturing 167,Manufacturing,East,EMP-0039,Growth,15633.38,2025-05-07,2027-05-07,Active,51,1158,True,Singapore,SG,128370.94900000002,2
+CUST-00168,Harborstone Manufacturing 168,Manufacturing,West,EMP-0039,Enterprise,75565.02,2023-11-24,2024-11-23,Active,41,1116,True,Australia,AU,134511.7,4
+CUST-00169,Cedar Peak Logistics 169,Logistics,Central,EMP-0034,Starter,61566.4,2023-08-16,2025-08-15,Churned,13,1107,True,India,IN,8732.035,4
+CUST-00170,Bluehaven Technology 170,Technology,East,EMP-0075,Starter,135198.69,2024-07-16,2027-07-16,At Risk,15,1019,True,United States,US,137514.31530000002,6
+CUST-00171,Silverline Technology 171,Technology,West,EMP-0050,Enterprise,33313.92,2025-07-31,2027-07-31,Active,29,535,True,United Kingdom,GB,186605.0648,0
+CUST-00172,Northstar Financial Services 172,Financial Services,West,EMP-0070,Starter,84904.46,2024-07-31,2027-07-31,Churned,28,1479,True,Germany,DE,8707.664499999999,4
+CUST-00173,Maple Ridge Education 173,Education,North,EMP-0059,Growth,170309.54,2023-04-10,2025-04-09,Active,51,1068,True,Singapore,SG,220746.37699999998,6
+CUST-00174,BrightPath Healthcare 174,Healthcare,South,EMP-0046,Enterprise,149173.48,2023-03-26,2026-03-25,Active,24,1209,True,Australia,AU,305370.9485,6
+CUST-00175,Summit Grove Education 175,Education,West,EMP-0046,Enterprise,117151.73,2025-01-08,2026-01-08,Active,77,741,True,India,IN,660220.2619,3
+CUST-00176,Harborstone Healthcare 176,Healthcare,Central,EMP-0070,Enterprise,10815.19,2023-03-09,2025-03-08,At Risk,67,871,False,United States,US,118338.39,2
+CUST-00177,Cedar Peak Healthcare 177,Healthcare,South,EMP-0040,Growth,143375.97,2026-03-21,2029-03-20,Active,66,1226,True,United Kingdom,GB,342587.3223,1
+CUST-00178,Bluehaven Logistics 178,Logistics,North,EMP-0028,Enterprise,19832.45,2026-08-20,2027-08-20,Active,48,444,True,Germany,DE,204505.18,0
+CUST-00179,Silverline Education 179,Education,West,EMP-0053,Growth,61525.84,2024-03-04,2027-03-04,Active,74,474,False,Singapore,SG,82283.68,7
+CUST-00180,Northstar Manufacturing 180,Manufacturing,West,EMP-0063,Growth,163391.89,2024-10-21,2025-10-21,At Risk,88,683,True,Australia,AU,263426.7128,3
+CUST-00181,Maple Ridge Education 181,Education,Central,EMP-0078,Enterprise,138780.75,2023-12-28,2025-12-27,Active,44,964,True,India,IN,391587.1536,6
+CUST-00182,BrightPath Education 182,Education,East,EMP-0016,Growth,96487.02,2026-09-22,2029-09-21,Active,83,839,True,United States,US,312423.4495,1
+CUST-00183,Summit Grove Manufacturing 183,Manufacturing,West,EMP-0038,Growth,143433.01,2023-01-24,2026-01-23,Active,25,1154,True,United Kingdom,GB,106585.058,6
+CUST-00184,Harborstone Logistics 184,Logistics,Central,EMP-0061,Enterprise,34143.5,2023-11-06,2025-11-05,Active,52,593,True,Germany,DE,147090.10000000003,0
+CUST-00185,Cedar Peak Manufacturing 185,Manufacturing,West,EMP-0002,Starter,58391.02,2025-07-06,2027-07-06,Churned,7,768,True,Singapore,SG,228539.684,4
+CUST-00186,Bluehaven Manufacturing 186,Manufacturing,North,EMP-0058,Growth,114459.64,2024-03-17,2027-03-17,Active,47,113,True,Australia,AU,259205.6862,5
+CUST-00187,Silverline Financial Services 187,Financial Services,North,EMP-0005,Growth,32126.03,2026-07-14,2028-07-13,Active,60,1478,False,India,IN,210781.87099999998,2
+CUST-00188,Northstar Logistics 188,Logistics,West,EMP-0058,Growth,55662.42,2023-04-02,2024-04-01,Active,24,264,True,United States,US,406355.7358,0
+CUST-00189,Maple Ridge Technology 189,Technology,East,EMP-0064,Enterprise,91692.09,2023-02-17,2024-02-17,Active,16,6,True,United Kingdom,GB,50558.8,0
+CUST-00190,BrightPath Financial Services 190,Financial Services,East,EMP-0062,Starter,76074.53,2026-07-29,2029-07-28,Active,47,297,True,Germany,DE,320699.223,0
+CUST-00191,Summit Grove Technology 191,Technology,North,EMP-0031,Enterprise,85654.84,2025-04-06,2028-04-05,At Risk,92,1095,False,Singapore,SG,11265.1075,1
+CUST-00192,Harborstone Logistics 192,Logistics,South,EMP-0049,Enterprise,70724.95,2023-02-03,2024-02-03,Active,56,635,False,Australia,AU,146203.6028,7
+CUST-00193,Cedar Peak Financial Services 193,Financial Services,East,EMP-0008,Starter,100965.97,2026-01-06,2029-01-05,Active,39,1122,False,India,IN,143160.77,6
+CUST-00194,Bluehaven Logistics 194,Logistics,Central,EMP-0041,Enterprise,29757.02,2023-11-26,2025-11-25,Active,92,578,True,United States,US,549535.2209,7
+CUST-00195,Silverline Technology 195,Technology,West,EMP-0007,Enterprise,69873.62,2025-03-04,2027-03-04,Churned,44,82,False,United Kingdom,GB,56005.0368,0
+CUST-00196,Northstar Logistics 196,Logistics,South,EMP-0078,Starter,39711.84,2024-05-27,2027-05-27,Active,94,357,False,Germany,DE,290927.15650000004,7
+CUST-00197,Maple Ridge Financial Services 197,Financial Services,East,EMP-0025,Enterprise,84510.67,2026-10-29,2028-10-28,Active,26,1162,False,Singapore,SG,121128.25600000001,4
+CUST-00198,BrightPath Education 198,Education,Central,EMP-0034,Growth,103141.4,2026-09-11,2028-09-10,Active,77,1002,True,Australia,AU,182754.36999999997,1
+CUST-00199,Summit Grove Retail 199,Retail,Central,EMP-0067,Growth,118845.72,2024-04-26,2025-04-26,Active,75,1213,True,India,IN,231125.68300000002,1
+CUST-00200,Harborstone Retail 200,Retail,North,EMP-0021,Starter,35991.17,2024-08-29,2027-08-29,Active,89,1209,True,United States,US,258480.65399999998,2
+CUST-00201,Cedar Peak Education 201,Education,West,EMP-0038,Growth,174222.91,2026-03-11,2029-03-10,Active,91,1139,False,United Kingdom,GB,179987.3002,1
+CUST-00202,Bluehaven Healthcare 202,Healthcare,South,EMP-0010,Growth,133512.82,2023-12-01,2024-11-30,Active,91,385,False,Germany,DE,83879.88,3
+CUST-00203,Silverline Retail 203,Retail,West,EMP-0028,Starter,66065.05,2026-10-08,2027-10-08,Active,94,706,False,Singapore,SG,132890.42580000003,7
+CUST-00204,Northstar Education 204,Education,North,EMP-0042,Growth,167623.11,2025-08-04,2026-08-04,At Risk,79,1453,False,Australia,AU,12512.922499999997,1
+CUST-00205,Maple Ridge Healthcare 205,Healthcare,North,EMP-0068,Starter,84168.02,2025-11-13,2026-11-13,Active,48,949,False,India,IN,261955.2716,4
+CUST-00206,BrightPath Financial Services 206,Financial Services,West,EMP-0007,Starter,122498.51,2023-02-27,2026-02-26,Active,78,1143,True,United States,US,237458.84900000002,1
+CUST-00207,Summit Grove Education 207,Education,West,EMP-0045,Growth,97559.21,2024-01-28,2025-01-27,Active,96,445,True,United Kingdom,GB,128085.0348,7
+CUST-00208,Harborstone Financial Services 208,Financial Services,South,EMP-0064,Enterprise,153526.86,2025-05-07,2026-05-07,At Risk,89,372,True,Germany,DE,228473.5185,3
+CUST-00209,Cedar Peak Education 209,Education,East,EMP-0049,Enterprise,74210.73,2025-09-01,2028-08-31,Active,71,517,True,Singapore,SG,196412.62230000002,7
+CUST-00210,Bluehaven Education 210,Education,South,EMP-0014,Starter,146630.79,2024-12-23,2025-12-23,Active,44,607,True,Australia,AU,274920.7975,5
+CUST-00211,Silverline Retail 211,Retail,East,EMP-0060,Starter,160628.86,2026-03-27,2029-03-26,Active,91,299,True,India,IN,219221.4966,3
+CUST-00212,Northstar Retail 212,Retail,Central,EMP-0019,Enterprise,168072.88,2025-10-08,2028-10-07,At Risk,40,1213,True,United States,US,104648.0601,6
+CUST-00213,Maple Ridge Manufacturing 213,Manufacturing,East,EMP-0024,Starter,152726.48,2025-05-04,2028-05-03,Active,66,341,False,United Kingdom,GB,260998.59350000002,3
+CUST-00214,BrightPath Education 214,Education,South,EMP-0032,Growth,36044.36,2026-07-03,2028-07-02,At Risk,89,451,True,Germany,DE,282558.657,7
+CUST-00215,Summit Grove Technology 215,Technology,North,EMP-0057,Enterprise,167792.45,2024-01-12,2025-01-11,Active,95,843,False,Singapore,SG,470984.21160000004,1
+CUST-00216,Harborstone Logistics 216,Logistics,West,EMP-0035,Starter,33099.18,2023-06-07,2025-06-06,Active,26,140,False,Australia,AU,44687.848,0
+CUST-00217,Cedar Peak Education 217,Education,West,EMP-0075,Growth,85205.67,2026-10-05,2027-10-05,At Risk,98,189,True,India,IN,1073.097,7
+CUST-00218,Bluehaven Manufacturing 218,Manufacturing,East,EMP-0077,Starter,170049.8,2023-01-22,2024-01-22,Active,51,803,True,United States,US,10924.735,6
+CUST-00219,Silverline Retail 219,Retail,West,EMP-0072,Starter,146505.99,2025-12-15,2026-12-15,Active,96,972,True,United Kingdom,GB,278758.8066,1
+CUST-00220,Northstar Healthcare 220,Healthcare,Central,EMP-0059,Enterprise,31753.6,2026-04-18,2027-04-18,Active,50,773,True,Germany,DE,103755.72720000001,4
+CUST-00221,Maple Ridge Healthcare 221,Healthcare,Central,EMP-0037,Growth,17420.44,2024-10-18,2025-10-18,Active,49,570,True,Singapore,SG,187018.82080000002,0
+CUST-00222,BrightPath Manufacturing 222,Manufacturing,East,EMP-0061,Growth,81558.82,2023-04-02,2025-04-01,Active,43,289,False,Australia,AU,368073.43,0
+CUST-00223,Summit Grove Retail 223,Retail,West,EMP-0025,Growth,34863.59,2025-07-09,2028-07-08,Active,23,150,True,India,IN,612487.092,0
+CUST-00224,Harborstone Healthcare 224,Healthcare,West,EMP-0023,Enterprise,158436.58,2024-11-25,2027-11-25,Active,44,892,True,United States,US,621249.8425,6
+CUST-00225,Cedar Peak Healthcare 225,Healthcare,Central,EMP-0036,Growth,121575.42,2025-10-29,2026-10-29,Active,91,1233,False,United Kingdom,GB,157231.40399999998,1
+CUST-00226,Bluehaven Manufacturing 226,Manufacturing,West,EMP-0065,Enterprise,27729.32,2025-10-26,2027-10-26,Active,78,240,True,Germany,DE,292353.1492,7
+CUST-00227,Silverline Logistics 227,Logistics,North,EMP-0044,Enterprise,55823.55,2025-06-10,2026-06-10,Active,84,789,False,Singapore,SG,1953.1864000000003,2
+CUST-00228,Northstar Manufacturing 228,Manufacturing,West,EMP-0055,Enterprise,59612.7,2026-05-16,2029-05-15,Active,95,781,True,Australia,AU,267214.444,2
+CUST-00229,Maple Ridge Financial Services 229,Financial Services,Central,EMP-0013,Starter,147495.14,2023-07-21,2026-07-20,Active,30,709,True,India,IN,415591.47849999997,5
+CUST-00230,BrightPath Technology 230,Technology,North,EMP-0013,Starter,137537.58,2025-11-01,2028-10-31,Churned,14,1122,True,United States,US,0.0,6
+CUST-00231,Summit Grove Logistics 231,Logistics,South,EMP-0045,Enterprise,129625.02,2025-10-29,2028-10-28,At Risk,25,536,True,United Kingdom,GB,198722.04680000004,5
+CUST-00232,Harborstone Retail 232,Retail,West,EMP-0004,Enterprise,95613.11,2026-01-11,2028-01-11,Active,97,1274,True,Germany,DE,394826.96400000004,1
+CUST-00233,Cedar Peak Logistics 233,Logistics,West,EMP-0041,Starter,160472.04,2025-06-16,2028-06-15,Active,22,160,True,Singapore,SG,129596.3112,5
+CUST-00234,Bluehaven Education 234,Education,South,EMP-0004,Enterprise,158227.96,2026-03-16,2029-03-15,Active,52,1483,True,Australia,AU,62532.195,6
+CUST-00235,Silverline Manufacturing 235,Manufacturing,North,EMP-0016,Enterprise,80233.26,2025-12-29,2028-12-28,At Risk,28,420,True,India,IN,71615.44,0
+CUST-00236,Northstar Manufacturing 236,Manufacturing,North,EMP-0022,Starter,128368.14,2024-12-04,2027-12-04,Active,42,230,True,United States,US,82808.06400000001,5
+CUST-00237,Maple Ridge Manufacturing 237,Manufacturing,North,EMP-0074,Enterprise,80201.02,2024-04-23,2027-04-23,Active,40,497,True,United Kingdom,GB,387681.9118,0
+CUST-00238,BrightPath Retail 238,Retail,North,EMP-0041,Enterprise,116344.74,2026-10-14,2027-10-14,Active,91,390,False,Germany,DE,428810.9401,3
+CUST-00239,Summit Grove Technology 239,Technology,East,EMP-0003,Enterprise,128025.55,2025-06-11,2027-06-11,At Risk,36,1417,False,Singapore,SG,366373.41599999997,6
+CUST-00240,Harborstone Education 240,Education,West,EMP-0077,Enterprise,27551.07,2026-02-06,2027-02-06,Active,45,1284,True,Australia,AU,378603.702,4
+CUST-00241,Cedar Peak Healthcare 241,Healthcare,East,EMP-0010,Growth,33475.04,2023-08-26,2025-08-25,Active,93,434,True,India,IN,143152.6073,7
+CUST-00242,Bluehaven Technology 242,Technology,South,EMP-0064,Starter,142016.15,2024-10-27,2026-10-27,Active,32,1257,True,United States,US,218179.86600000004,6
+CUST-00243,Silverline Retail 243,Retail,North,EMP-0066,Growth,100949.91,2026-01-31,2027-01-31,Active,28,336,True,United Kingdom,GB,255497.7989,5
+CUST-00244,Northstar Financial Services 244,Financial Services,West,EMP-0021,Growth,126533.14,2025-02-14,2026-02-14,Active,74,1434,True,Germany,DE,179070.524,1
+CUST-00245,Maple Ridge Logistics 245,Logistics,North,EMP-0004,Starter,54656.05,2024-08-31,2026-08-31,Active,77,876,True,Singapore,SG,289790.2799,2
+CUST-00246,BrightPath Healthcare 246,Healthcare,East,EMP-0019,Growth,52473.22,2024-12-03,2025-12-03,Active,18,1147,True,Australia,AU,250619.42100000003,4
+CUST-00247,Summit Grove Financial Services 247,Financial Services,South,EMP-0073,Enterprise,16764.06,2026-08-09,2028-08-08,Active,66,381,True,India,IN,309150.9782,7
+CUST-00248,Harborstone Technology 248,Technology,West,EMP-0069,Enterprise,119334.97,2023-10-16,2025-10-15,Active,88,427,False,United States,US,131351.85,3
+CUST-00249,Cedar Peak Retail 249,Retail,Central,EMP-0006,Enterprise,113171.91,2023-11-05,2024-11-04,Churned,5,1247,True,United Kingdom,GB,125729.712,6
+CUST-00250,Bluehaven Technology 250,Technology,Central,EMP-0022,Growth,147579.95,2026-09-01,2027-09-01,Active,76,802,False,Germany,DE,224615.7252,1
+CUST-00251,Silverline Retail 251,Retail,East,EMP-0027,Starter,83523.3,2023-10-13,2025-10-12,Active,56,315,True,Singapore,SG,470075.80499999993,7
+CUST-00252,Northstar Manufacturing 252,Manufacturing,West,EMP-0055,Growth,74543.17,2025-04-30,2028-04-29,Churned,10,657,True,Australia,AU,416523.717,4
+CUST-00253,Maple Ridge Technology 253,Technology,East,EMP-0017,Starter,55703.35,2026-06-20,2027-06-20,Active,59,73,True,India,IN,164351.2104,7
+CUST-00254,BrightPath Logistics 254,Logistics,South,EMP-0051,Growth,37116.04,2026-07-18,2027-07-18,At Risk,41,456,True,United States,US,273177.939,0
+CUST-00255,Summit Grove Financial Services 255,Financial Services,West,EMP-0073,Starter,130390.69,2025-02-16,2027-02-16,Active,55,1438,False,United Kingdom,GB,336684.28539999994,6
+CUST-00256,Harborstone Retail 256,Retail,North,EMP-0036,Enterprise,133186.23,2023-04-27,2024-04-26,Active,98,1015,True,Germany,DE,352170.79500000004,1
+CUST-00257,Cedar Peak Technology 257,Technology,Central,EMP-0066,Starter,7557.65,2024-01-25,2026-01-24,Active,42,883,True,Singapore,SG,253765.874,4
+CUST-00258,Bluehaven Manufacturing 258,Manufacturing,South,EMP-0040,Enterprise,175295.1,2026-01-05,2029-01-04,At Risk,18,1156,True,Australia,AU,259853.1876,6
+CUST-00259,Silverline Manufacturing 259,Manufacturing,Central,EMP-0032,Growth,133338.38,2023-02-08,2026-02-07,Active,46,47,True,India,IN,222278.5136,5
+CUST-00260,Northstar Financial Services 260,Financial Services,South,EMP-0045,Starter,47498.3,2023-03-28,2026-03-27,Active,32,579,True,United States,US,96916.79680000001,0
+CUST-00261,Maple Ridge Education 261,Education,Central,EMP-0021,Growth,122428.88,2026-03-30,2027-03-30,Active,88,460,True,United Kingdom,GB,113587.66759999999,3
+CUST-00262,BrightPath Education 262,Education,Central,EMP-0055,Growth,76613.21,2024-03-22,2027-03-22,Active,82,967,False,Germany,DE,46800.479999999996,2
+CUST-00263,Summit Grove Technology 263,Technology,West,EMP-0052,Starter,26848.72,2024-04-05,2025-04-05,Active,65,954,False,Singapore,SG,91415.47099999999,2
+CUST-00264,Harborstone Manufacturing 264,Manufacturing,Central,EMP-0001,Enterprise,100495.02,2023-11-11,2024-11-10,Active,42,709,True,Australia,AU,192602.1011,5
+CUST-00265,Cedar Peak Financial Services 265,Financial Services,South,EMP-0047,Growth,138241.48,2025-02-25,2026-02-25,Active,57,339,True,India,IN,481025.4204,3
+CUST-00266,Bluehaven Education 266,Education,South,EMP-0021,Enterprise,17188.03,2023-04-05,2024-04-04,Active,20,108,True,United States,US,0.0,0
+CUST-00267,Silverline Financial Services 267,Financial Services,North,EMP-0066,Growth,120763.67,2026-03-28,2027-03-28,Active,17,539,False,United Kingdom,GB,188109.6386,5
+CUST-00268,Northstar Healthcare 268,Healthcare,West,EMP-0023,Growth,88582.66,2024-06-29,2027-06-29,Active,48,1295,True,Germany,DE,439678.75659999996,4
+CUST-00269,Maple Ridge Manufacturing 269,Manufacturing,East,EMP-0032,Starter,74764.74,2023-02-13,2026-02-12,At Risk,69,20,True,Singapore,SG,173663.3076,7
+CUST-00270,BrightPath Retail 270,Retail,Central,EMP-0074,Growth,171218.37,2023-06-15,2025-06-14,Active,18,807,True,Australia,AU,136184.8452,6
+CUST-00271,Summit Grove Retail 271,Retail,South,EMP-0060,Starter,56597.61,2024-08-21,2025-08-21,Active,60,292,True,India,IN,0.0,7
+CUST-00272,Harborstone Logistics 272,Logistics,North,EMP-0080,Starter,45520.87,2024-08-21,2026-08-21,Active,44,1154,False,United States,US,261511.80200000003,4
+CUST-00273,Cedar Peak Retail 273,Retail,West,EMP-0008,Starter,74916.17,2024-02-03,2025-02-02,Active,58,247,True,United Kingdom,GB,203285.99300000002,7
+CUST-00274,Bluehaven Technology 274,Technology,West,EMP-0027,Enterprise,94291.4,2025-12-21,2026-12-21,Active,80,761,True,Germany,DE,76462.804,7
+CUST-00275,Silverline Technology 275,Technology,East,EMP-0019,Growth,136214.42,2026-02-21,2027-02-21,Active,60,430,True,Singapore,SG,328665.0552,3
+CUST-00276,Northstar Healthcare 276,Healthcare,East,EMP-0074,Growth,79095.51,2025-09-29,2028-09-28,At Risk,31,369,False,Australia,AU,432392.2427,0
+CUST-00277,Maple Ridge Healthcare 277,Healthcare,North,EMP-0032,Growth,23940.32,2024-02-18,2026-02-17,Active,20,1208,True,India,IN,39179.124200000006,4
+CUST-00278,BrightPath Retail 278,Retail,South,EMP-0037,Growth,130212.37,2026-07-31,2028-07-30,Active,93,779,True,United States,US,182322.7796,1
+CUST-00279,Summit Grove Retail 279,Retail,East,EMP-0036,Growth,65015.76,2023-11-10,2024-11-09,Active,25,40,True,United Kingdom,GB,515024.3136,0
+CUST-00280,Harborstone Manufacturing 280,Manufacturing,East,EMP-0066,Starter,114719.12,2024-07-20,2025-07-20,At Risk,74,902,True,Germany,DE,179887.09499999997,1
+CUST-00281,Cedar Peak Logistics 281,Logistics,South,EMP-0013,Enterprise,76928.23,2023-10-22,2026-10-21,Active,43,1355,True,Singapore,SG,248377.893,4
+CUST-00282,Bluehaven Technology 282,Technology,Central,EMP-0011,Enterprise,58337.4,2026-06-26,2029-06-25,Active,96,1257,True,Australia,AU,277517.8068,2
+CUST-00283,Silverline Financial Services 283,Financial Services,West,EMP-0070,Growth,32489.47,2023-10-19,2025-10-18,Active,20,146,True,India,IN,235469.1628,0
+CUST-00284,Northstar Retail 284,Retail,North,EMP-0078,Starter,49757.38,2023-12-07,2024-12-06,Active,71,582,True,United States,US,512920.066,7
+CUST-00285,Maple Ridge Healthcare 285,Healthcare,East,EMP-0069,Starter,32802.32,2025-02-11,2027-02-11,Active,74,1104,False,United Kingdom,GB,220009.48,2
+CUST-00286,BrightPath Technology 286,Technology,Central,EMP-0059,Enterprise,10090.87,2025-05-16,2027-05-16,Churned,4,734,True,Germany,DE,34934.61720000001,4
+CUST-00287,Summit Grove Financial Services 287,Financial Services,West,EMP-0065,Growth,134838.27,2025-04-01,2028-03-31,At Risk,16,75,True,Singapore,SG,336858.4812,5
+CUST-00288,Harborstone Manufacturing 288,Manufacturing,East,EMP-0073,Growth,155701.26,2024-03-23,2025-03-23,Active,48,1211,True,Australia,AU,281520.7862,6
+CUST-00289,Cedar Peak Logistics 289,Logistics,West,EMP-0045,Growth,139276.33,2025-09-19,2028-09-18,Active,74,200,True,India,IN,71188.1628,3
+CUST-00290,Bluehaven Education 290,Education,West,EMP-0047,Starter,136616.88,2026-09-25,2028-09-24,Active,46,421,True,United States,US,370943.155,5
+CUST-00291,Silverline Logistics 291,Logistics,North,EMP-0078,Starter,129793.79,2025-08-01,2028-07-31,Active,74,1322,False,United Kingdom,GB,218151.7084,1
+CUST-00292,Northstar Healthcare 292,Healthcare,Central,EMP-0014,Enterprise,54103.12,2023-09-02,2025-09-01,Active,52,880,False,Germany,DE,221413.6975,4
+CUST-00293,Maple Ridge Retail 293,Retail,North,EMP-0039,Enterprise,62745.5,2025-10-05,2027-10-05,Active,79,226,False,Singapore,SG,211598.296,7
+CUST-00294,BrightPath Retail 294,Retail,Central,EMP-0009,Enterprise,72558.38,2026-06-18,2028-06-17,Active,60,244,True,Australia,AU,8340.192000000001,7
+CUST-00295,Summit Grove Healthcare 295,Healthcare,North,EMP-0076,Growth,56775.5,2025-02-15,2027-02-15,Active,39,270,True,India,IN,232826.879,0
+CUST-00296,Harborstone Logistics 296,Logistics,West,EMP-0059,Growth,129928.24,2025-05-05,2027-05-05,At Risk,18,787,False,United States,US,448746.80199999997,5
+CUST-00297,Cedar Peak Manufacturing 297,Manufacturing,South,EMP-0015,Enterprise,174318.44,2025-02-28,2027-02-28,At Risk,84,259,True,United Kingdom,GB,242328.62889999998,3
+CUST-00298,Bluehaven Retail 298,Retail,West,EMP-0050,Enterprise,152511.6,2025-08-02,2028-08-01,Active,65,1070,True,Germany,DE,185887.34900000002,1
+CUST-00299,Silverline Retail 299,Retail,Central,EMP-0017,Starter,154176.7,2024-03-16,2027-03-16,Active,75,1331,False,Singapore,SG,97764.63299999999,1
+CUST-00300,Northstar Logistics 300,Logistics,Central,EMP-0037,Enterprise,38681.37,2024-01-05,2026-01-04,At Risk,43,493,True,Australia,AU,612705.038,0
+CUST-00301,Maple Ridge Manufacturing 301,Manufacturing,North,EMP-0048,Growth,166113.09,2023-10-02,2026-10-01,Active,32,1420,True,India,IN,251341.10520000005,6
+CUST-00302,BrightPath Logistics 302,Logistics,South,EMP-0076,Growth,75765.84,2024-10-29,2025-10-29,Active,22,532,True,United States,US,178112.13569999998,0
+CUST-00303,Summit Grove Financial Services 303,Financial Services,North,EMP-0060,Growth,30094.46,2026-01-12,2027-01-12,Active,29,179,True,United Kingdom,GB,175545.675,0
+CUST-00304,Harborstone Healthcare 304,Healthcare,West,EMP-0059,Growth,43705.46,2025-01-02,2026-01-02,At Risk,52,247,True,Germany,DE,136223.1269,0
+CUST-00305,Cedar Peak Manufacturing 305,Manufacturing,West,EMP-0078,Enterprise,73575.95,2024-01-08,2027-01-07,At Risk,76,660,True,Singapore,SG,112136.2125,7
+CUST-00306,Bluehaven Education 306,Education,East,EMP-0037,Starter,80639.52,2026-09-14,2028-09-13,Active,32,769,True,Australia,AU,296775.0697,4
+CUST-00307,Silverline Healthcare 307,Healthcare,Central,EMP-0006,Growth,57850.54,2025-11-11,2028-11-10,Active,18,1304,False,India,IN,152394.09960000002,4
+CUST-00308,Northstar Financial Services 308,Financial Services,North,EMP-0079,Starter,135759.18,2024-09-24,2025-09-24,Active,52,315,True,United States,US,42010.469,5
+CUST-00309,Maple Ridge Education 309,Education,East,EMP-0039,Growth,36849.54,2023-01-15,2026-01-14,Churned,43,314,True,United Kingdom,GB,112756.888,0
+CUST-00310,BrightPath Logistics 310,Logistics,South,EMP-0080,Starter,134864.82,2024-07-11,2027-07-11,Active,54,1206,True,Germany,DE,238032.6795,6
+CUST-00311,Summit Grove Technology 311,Technology,North,EMP-0021,Enterprise,45900.43,2024-03-06,2026-03-06,Active,82,1450,True,Singapore,SG,78689.916,2
+CUST-00312,Harborstone Healthcare 312,Healthcare,East,EMP-0063,Starter,12969.34,2024-01-13,2025-01-12,Active,87,1455,True,Australia,AU,6346.664000000001,2
+CUST-00313,Cedar Peak Education 313,Education,South,EMP-0050,Starter,24352.48,2024-08-15,2027-08-15,At Risk,77,965,True,India,IN,112518.117,2
+CUST-00314,Bluehaven Logistics 314,Logistics,West,EMP-0038,Growth,58738.65,2026-01-17,2027-01-17,At Risk,43,1038,True,United States,US,127545.4917,4
+CUST-00315,Silverline Logistics 315,Logistics,West,EMP-0030,Growth,21472.94,2026-07-14,2028-07-13,Active,24,747,False,United Kingdom,GB,215838.082,4
+CUST-00316,Northstar Healthcare 316,Healthcare,South,EMP-0031,Enterprise,100950.99,2023-12-27,2026-12-26,Active,44,1146,False,Germany,DE,205289.17200000002,6
+CUST-00317,Maple Ridge Financial Services 317,Financial Services,North,EMP-0011,Starter,145567.6,2025-03-22,2028-03-21,Active,88,1147,True,Singapore,SG,41749.049999999996,1
+CUST-00318,BrightPath Logistics 318,Logistics,Central,EMP-0043,Enterprise,75062.66,2023-11-29,2024-11-28,Active,24,795,True,Australia,AU,396320.5328,4
+CUST-00319,Summit Grove Retail 319,Retail,Central,EMP-0007,Enterprise,8830.83,2025-08-21,2027-08-21,Active,23,61,False,India,IN,150496.3182,0
+CUST-00320,Harborstone Logistics 320,Logistics,West,EMP-0023,Starter,46242.9,2023-12-04,2026-12-03,Active,94,1165,True,United States,US,226850.78600000002,2
+CUST-00321,Cedar Peak Retail 321,Retail,Central,EMP-0021,Enterprise,27730.74,2025-06-05,2028-06-04,Active,76,1461,True,United Kingdom,GB,435265.46640000003,2
+CUST-00322,Bluehaven Healthcare 322,Healthcare,Central,EMP-0022,Starter,33862.6,2026-10-19,2028-10-18,Active,50,39,False,Germany,DE,167195.9985,0
+CUST-00323,Silverline Technology 323,Technology,East,EMP-0010,Enterprise,126785.57,2024-10-16,2027-10-16,At Risk,28,590,False,Singapore,SG,79564.36,5
+CUST-00324,Northstar Education 324,Education,East,EMP-0069,Enterprise,77133.09,2026-09-30,2029-09-29,Active,45,341,True,Australia,AU,406134.58259999997,0
+CUST-00325,Maple Ridge Retail 325,Retail,South,EMP-0040,Starter,61269.07,2024-09-16,2027-09-16,Active,30,957,True,India,IN,439047.2505,4
+CUST-00326,BrightPath Retail 326,Retail,West,EMP-0074,Enterprise,136721.66,2025-06-17,2027-06-17,Active,60,478,True,United States,US,185492.232,3
+CUST-00327,Summit Grove Education 327,Education,South,EMP-0025,Starter,114569.9,2026-05-28,2029-05-27,Active,79,940,True,United Kingdom,GB,437248.017,1
+CUST-00328,Harborstone Manufacturing 328,Manufacturing,Central,EMP-0041,Growth,86343.35,2024-11-06,2025-11-06,Active,91,264,False,Germany,DE,81224.80099999999,7
+CUST-00329,Cedar Peak Financial Services 329,Financial Services,North,EMP-0064,Starter,41475.16,2023-11-19,2024-11-18,At Risk,70,508,False,Singapore,SG,3369.4424999999997,7
+CUST-00330,Bluehaven Manufacturing 330,Manufacturing,West,EMP-0034,Starter,135764.52,2024-04-10,2026-04-10,Active,73,478,True,Australia,AU,224159.05699999997,3
+CUST-00331,Silverline Healthcare 331,Healthcare,East,EMP-0077,Enterprise,77761.1,2023-05-05,2024-05-04,Active,63,1086,True,India,IN,261235.548,2
+CUST-00332,Northstar Logistics 332,Logistics,West,EMP-0079,Enterprise,101295.87,2023-07-04,2024-07-03,Active,85,1350,True,United States,US,118797.74000000002,1
+CUST-00333,Maple Ridge Technology 333,Technology,West,EMP-0048,Enterprise,67795.68,2026-10-22,2028-10-21,Active,39,765,False,United Kingdom,GB,210858.8144,4
+CUST-00334,BrightPath Education 334,Education,Central,EMP-0042,Growth,172059.21,2025-07-31,2028-07-30,Active,94,391,True,Germany,DE,397922.80000000005,3
+CUST-00335,Summit Grove Technology 335,Technology,West,EMP-0023,Starter,123841.81,2023-07-18,2026-07-17,Active,80,758,True,Singapore,SG,0.0,3
+CUST-00336,Harborstone Education 336,Education,Central,EMP-0059,Starter,30267.73,2024-01-22,2027-01-21,Churned,11,1346,False,Australia,AU,105306.67199999999,4
+CUST-00337,Cedar Peak Technology 337,Technology,East,EMP-0037,Starter,135231.16,2024-07-02,2025-07-02,Active,96,41,False,India,IN,489381.06500000006,3
+CUST-00338,Bluehaven Healthcare 338,Healthcare,East,EMP-0050,Enterprise,45469.7,2023-12-22,2026-12-21,Active,52,1225,True,United States,US,147508.1775,2
+CUST-00339,Silverline Financial Services 339,Financial Services,North,EMP-0041,Enterprise,35957.74,2023-12-24,2026-12-23,Churned,30,615,True,United Kingdom,GB,448151.2485,0
+CUST-00340,Northstar Healthcare 340,Healthcare,South,EMP-0008,Growth,85801.9,2026-06-11,2027-06-11,Active,91,308,True,Germany,DE,71703.027,7
+CUST-00341,Maple Ridge Manufacturing 341,Manufacturing,South,EMP-0026,Growth,174655.36,2023-07-11,2026-07-10,Churned,24,1292,False,Singapore,SG,0.0,6
+CUST-00342,BrightPath Technology 342,Technology,South,EMP-0036,Enterprise,179064.41,2025-08-11,2027-08-11,Active,35,1196,True,Australia,AU,80012.4895,6
+CUST-00343,Summit Grove Healthcare 343,Healthcare,Central,EMP-0010,Starter,67064.12,2023-08-02,2024-08-01,At Risk,62,498,True,India,IN,211482.9004,7
+CUST-00344,Harborstone Retail 344,Retail,South,EMP-0034,Enterprise,80679.89,2023-03-13,2025-03-12,Active,53,1199,True,United States,US,205427.7595,4
+CUST-00345,Cedar Peak Education 345,Education,Central,EMP-0047,Growth,75535.65,2023-02-08,2026-02-07,Active,60,1477,False,United Kingdom,GB,40171.072499999995,2
+CUST-00346,Bluehaven Healthcare 346,Healthcare,South,EMP-0026,Growth,50656.11,2024-11-17,2025-11-17,At Risk,91,592,True,Germany,DE,217299.7808,7
+CUST-00347,Silverline Education 347,Education,East,EMP-0038,Growth,75052.44,2024-03-21,2026-03-21,Active,66,75,False,Singapore,SG,118264.6317,7
+CUST-00348,Northstar Technology 348,Technology,East,EMP-0024,Starter,95023.48,2026-06-30,2029-06-29,Active,83,1213,True,Australia,AU,366914.993,1
+CUST-00349,Maple Ridge Technology 349,Technology,East,EMP-0004,Starter,124899.17,2024-10-31,2026-10-31,Active,78,700,True,India,IN,383158.2169,3
+CUST-00350,BrightPath Healthcare 350,Healthcare,South,EMP-0061,Enterprise,145366.35,2024-11-21,2027-11-21,Active,66,846,True,United States,US,271704.5092,1
+CUST-00351,Summit Grove Retail 351,Retail,South,EMP-0076,Growth,14864.11,2024-10-31,2026-10-31,At Risk,97,431,True,United Kingdom,GB,443204.05079999997,7
+CUST-00352,Harborstone Technology 352,Technology,Central,EMP-0017,Starter,138241.41,2025-11-14,2028-11-13,Churned,40,288,True,Germany,DE,77779.6635,5
+CUST-00353,Cedar Peak Retail 353,Retail,North,EMP-0048,Starter,112882.5,2025-08-01,2026-08-01,Active,44,234,True,Singapore,SG,606102.637,5
+CUST-00354,Bluehaven Education 354,Education,North,EMP-0068,Starter,88125.23,2025-05-18,2027-05-18,Active,72,222,True,Australia,AU,127676.15050000002,7
+CUST-00355,Silverline Education 355,Education,East,EMP-0032,Growth,10887.52,2026-04-08,2029-04-07,Active,94,121,True,India,IN,212787.58049999998,7
+CUST-00356,Northstar Financial Services 356,Financial Services,Central,EMP-0057,Starter,59775.56,2024-06-25,2026-06-25,At Risk,81,983,False,United States,US,172401.32,2
+CUST-00357,Maple Ridge Retail 357,Retail,South,EMP-0031,Starter,15159.46,2026-06-30,2027-06-30,Active,45,729,False,United Kingdom,GB,302581.5524,4
+CUST-00358,BrightPath Retail 358,Retail,Central,EMP-0046,Growth,152367.87,2024-09-03,2025-09-03,Active,56,101,True,Germany,DE,60932.58200000001,3
+CUST-00359,Summit Grove Logistics 359,Logistics,Central,EMP-0027,Enterprise,39317.4,2025-12-11,2026-12-11,Active,80,677,False,Singapore,SG,184297.8152,7
+CUST-00360,Harborstone Retail 360,Retail,West,EMP-0064,Enterprise,141726.82,2026-07-28,2027-07-28,Active,43,803,True,Australia,AU,416035.7505,6
+CUST-00361,Cedar Peak Technology 361,Technology,North,EMP-0035,Enterprise,33437.6,2025-04-14,2026-04-14,Active,46,499,True,India,IN,25011.45,0
+CUST-00362,Bluehaven Logistics 362,Logistics,West,EMP-0002,Starter,106937.33,2024-08-28,2026-08-28,Churned,22,975,True,United States,US,55937.046200000004,6
+CUST-00363,Silverline Retail 363,Retail,South,EMP-0011,Growth,136465.19,2026-08-27,2027-08-27,Active,80,1339,True,United Kingdom,GB,453752.7885,1
+CUST-00364,Northstar Education 364,Education,West,EMP-0060,Starter,86356.93,2024-11-03,2027-11-03,At Risk,34,133,True,Germany,DE,214921.0904,0
+CUST-00365,Maple Ridge Retail 365,Retail,South,EMP-0017,Starter,163684.61,2024-04-25,2025-04-25,Churned,45,1002,False,Singapore,SG,206401.36479999998,6
+CUST-00366,BrightPath Education 366,Education,West,EMP-0052,Growth,98376.97,2024-11-19,2026-11-19,Active,30,265,True,Australia,AU,309109.6444,5
+CUST-00367,Summit Grove Manufacturing 367,Manufacturing,Central,EMP-0074,Growth,160059.27,2023-06-15,2025-06-14,At Risk,44,772,True,India,IN,22161.9528,6
+CUST-00368,Harborstone Technology 368,Technology,South,EMP-0029,Enterprise,93920.58,2023-05-17,2025-05-16,Churned,19,898,False,United States,US,147467.008,4
+CUST-00369,Cedar Peak Retail 369,Retail,North,EMP-0028,Enterprise,40626.04,2025-10-07,2027-10-07,Active,22,154,True,United Kingdom,GB,542926.2274,0
+CUST-00370,Bluehaven Technology 370,Technology,North,EMP-0010,Enterprise,72992.66,2023-07-22,2024-07-21,Active,22,1090,True,Germany,DE,65352.884999999995,4
+CUST-00371,Silverline Financial Services 371,Financial Services,Central,EMP-0045,Starter,139789.12,2025-06-11,2027-06-11,Active,35,535,False,Singapore,SG,116088.1123,5
+CUST-00372,Northstar Logistics 372,Logistics,Central,EMP-0035,Starter,136551.6,2023-09-25,2024-09-24,At Risk,69,246,True,Australia,AU,274121.76999999996,3
+CUST-00373,Maple Ridge Logistics 373,Logistics,East,EMP-0034,Enterprise,120767.2,2023-03-09,2025-03-08,Active,46,959,False,India,IN,355820.63399999996,6
+CUST-00374,BrightPath Manufacturing 374,Manufacturing,West,EMP-0047,Starter,91254.57,2025-11-14,2027-11-14,Active,59,1433,False,United States,US,349128.7904,1
+CUST-00375,Summit Grove Retail 375,Retail,East,EMP-0030,Starter,87078.08,2025-07-24,2026-07-24,Active,69,92,True,United Kingdom,GB,236487.42359999998,7
+CUST-00376,Harborstone Healthcare 376,Healthcare,North,EMP-0047,Enterprise,151191.72,2025-07-01,2027-07-01,Active,54,851,True,Germany,DE,345009.08900000004,6
+CUST-00377,Cedar Peak Technology 377,Technology,South,EMP-0068,Growth,131611.84,2024-10-20,2025-10-20,Active,77,1352,False,Singapore,SG,0.0,1
+CUST-00378,Bluehaven Logistics 378,Logistics,East,EMP-0059,Starter,117712.69,2023-01-15,2026-01-14,Active,82,1492,True,Australia,AU,22954.736,1
+CUST-00379,Silverline Manufacturing 379,Manufacturing,East,EMP-0038,Growth,110901.68,2024-09-11,2027-09-11,Active,83,446,False,India,IN,426799.10959999997,3
+CUST-00380,Northstar Financial Services 380,Financial Services,North,EMP-0015,Starter,17023.89,2024-07-21,2026-07-21,Active,79,611,True,United States,US,375655.24,7
+CUST-00381,Maple Ridge Financial Services 381,Financial Services,East,EMP-0029,Growth,59485.69,2024-03-22,2025-03-22,Active,87,959,False,United Kingdom,GB,54573.74,2
+CUST-00382,BrightPath Healthcare 382,Healthcare,East,EMP-0049,Growth,167510.77,2025-12-07,2027-12-07,Active,90,973,True,Germany,DE,212458.294,1
+CUST-00383,Summit Grove Manufacturing 383,Manufacturing,South,EMP-0012,Enterprise,106972.44,2024-10-07,2025-10-07,Active,65,994,True,Singapore,SG,22737.98,1
+CUST-00384,Harborstone Healthcare 384,Healthcare,North,EMP-0075,Enterprise,136082.79,2024-12-26,2025-12-26,Active,58,178,False,Australia,AU,362391.511,3
+CUST-00385,Cedar Peak Financial Services 385,Financial Services,North,EMP-0061,Starter,67043.55,2025-10-23,2028-10-22,Active,47,393,True,India,IN,155160.5096,0
+CUST-00386,Bluehaven Retail 386,Retail,West,EMP-0023,Growth,67140.94,2026-04-09,2029-04-08,At Risk,46,1392,False,United States,US,135293.31,4
+CUST-00387,Silverline Technology 387,Technology,North,EMP-0020,Growth,53496.44,2026-07-23,2029-07-22,Active,15,1045,False,United Kingdom,GB,197309.172,4
+CUST-00388,Northstar Manufacturing 388,Manufacturing,Central,EMP-0051,Starter,58141.0,2023-06-04,2024-06-03,Active,34,1101,True,Germany,DE,317069.883,4
+CUST-00389,Maple Ridge Logistics 389,Logistics,East,EMP-0011,Growth,92619.29,2026-06-22,2027-06-22,Active,74,1435,True,Singapore,SG,130092.4808,1
+CUST-00390,BrightPath Education 390,Education,East,EMP-0051,Starter,178372.34,2025-06-12,2027-06-12,Active,97,276,False,Australia,AU,148345.25,3
+CUST-00391,Summit Grove Education 391,Education,Central,EMP-0035,Enterprise,114601.69,2024-04-01,2026-04-01,Active,65,1418,True,India,IN,180341.206,1
+CUST-00392,Harborstone Logistics 392,Logistics,North,EMP-0058,Growth,153252.87,2026-10-24,2027-10-24,Active,43,1072,True,United States,US,249485.21240000002,6
+CUST-00393,Cedar Peak Logistics 393,Logistics,North,EMP-0050,Starter,142396.84,2023-12-18,2026-12-17,Active,40,489,False,United Kingdom,GB,297142.104,5
+CUST-00394,Bluehaven Manufacturing 394,Manufacturing,Central,EMP-0062,Enterprise,175748.49,2025-01-22,2026-01-22,At Risk,82,944,True,Germany,DE,31979.696,1
+CUST-00395,Silverline Manufacturing 395,Manufacturing,West,EMP-0069,Growth,137899.25,2023-09-13,2026-09-12,Churned,0,486,False,Singapore,SG,361543.0639,5
+CUST-00396,Northstar Education 396,Education,West,EMP-0019,Enterprise,101545.74,2024-10-19,2026-10-19,Active,70,1493,True,Australia,AU,74364.61600000001,1
+CUST-00397,Maple Ridge Healthcare 397,Healthcare,East,EMP-0032,Growth,106912.38,2024-10-19,2027-10-19,Active,23,1007,True,India,IN,52471.5939,6
+CUST-00398,BrightPath Financial Services 398,Financial Services,East,EMP-0023,Enterprise,14248.71,2025-05-15,2027-05-15,Active,73,67,False,United States,US,246017.62790000002,7
+CUST-00399,Summit Grove Technology 399,Technology,South,EMP-0050,Enterprise,8862.08,2023-04-07,2025-04-06,Active,23,580,True,United Kingdom,GB,280796.39,0
+CUST-00400,Harborstone Manufacturing 400,Manufacturing,South,EMP-0069,Enterprise,48249.63,2023-09-28,2024-09-27,Active,94,215,False,Germany,DE,295764.4813,7
+CUST-00401,Cedar Peak Technology 401,Technology,North,EMP-0020,Starter,18487.43,2023-06-21,2026-06-20,Churned,38,1297,True,Singapore,SG,70846.4115,4
+CUST-00402,Bluehaven Education 402,Education,South,EMP-0027,Growth,110596.95,2024-04-16,2026-04-16,Active,86,237,False,Australia,AU,212128.43680000002,3
+CUST-00403,Silverline Manufacturing 403,Manufacturing,Central,EMP-0056,Starter,54946.05,2025-12-22,2027-12-22,Active,17,417,True,India,IN,2199.2784,0
+CUST-00404,Northstar Logistics 404,Logistics,North,EMP-0076,Starter,76012.73,2023-10-10,2024-10-09,At Risk,79,148,True,United States,US,18209.774999999998,7
+CUST-00405,Maple Ridge Technology 405,Technology,South,EMP-0008,Enterprise,53193.8,2024-02-15,2025-02-14,At Risk,64,3,False,United Kingdom,GB,261972.71159999998,7
+CUST-00406,BrightPath Logistics 406,Logistics,East,EMP-0015,Growth,106275.15,2023-02-16,2024-02-16,Churned,45,81,True,Germany,DE,7146.396,5
+CUST-00407,Summit Grove Healthcare 407,Healthcare,Central,EMP-0034,Starter,69352.09,2023-10-09,2025-10-08,Active,76,149,False,Singapore,SG,166544.108,7
+CUST-00408,Harborstone Healthcare 408,Healthcare,South,EMP-0071,Starter,16831.86,2024-03-23,2025-03-23,At Risk,57,1405,True,Australia,AU,244693.038,2
+CUST-00409,Cedar Peak Education 409,Education,East,EMP-0074,Enterprise,118181.02,2023-04-15,2025-04-14,Active,48,483,True,India,IN,277847.9628,5
+CUST-00410,Bluehaven Retail 410,Retail,West,EMP-0048,Growth,174386.6,2025-03-27,2028-03-26,Active,73,1342,True,United States,US,204882.84900000002,1
+CUST-00411,Silverline Financial Services 411,Financial Services,South,EMP-0068,Growth,106640.53,2023-07-28,2024-07-27,Active,15,1409,True,United Kingdom,GB,52604.159999999996,6
+CUST-00412,Northstar Retail 412,Retail,West,EMP-0052,Growth,147438.57,2025-09-03,2027-09-03,Churned,7,1327,False,Germany,DE,307439.4715,6
+CUST-00413,Maple Ridge Healthcare 413,Healthcare,North,EMP-0005,Starter,179200.95,2025-11-14,2027-11-14,Active,95,894,False,Singapore,SG,485116.7017,1
+CUST-00414,BrightPath Logistics 414,Logistics,West,EMP-0018,Enterprise,43675.09,2024-10-12,2025-10-12,Active,72,1009,True,Australia,AU,469649.59069999994,2
+CUST-00415,Summit Grove Logistics 415,Logistics,South,EMP-0038,Starter,114600.85,2023-06-06,2024-06-05,Active,44,1434,True,India,IN,80696.909,6
+CUST-00416,Harborstone Manufacturing 416,Manufacturing,East,EMP-0033,Starter,103993.2,2023-03-26,2026-03-25,Active,70,1322,True,United States,US,126506.192,1
+CUST-00417,Cedar Peak Healthcare 417,Healthcare,North,EMP-0045,Growth,160784.46,2026-01-02,2028-01-02,Active,25,580,True,United Kingdom,GB,425343.3744,5
+CUST-00418,Bluehaven Financial Services 418,Financial Services,East,EMP-0057,Starter,60515.72,2024-07-02,2026-07-02,Active,70,864,True,Germany,DE,103691.8955,2
+CUST-00419,Silverline Manufacturing 419,Manufacturing,Central,EMP-0063,Enterprise,79008.37,2023-05-27,2024-05-26,Active,35,962,True,Singapore,SG,22725.75,4
+CUST-00420,Northstar Retail 420,Retail,North,EMP-0021,Enterprise,83252.46,2024-11-05,2027-11-05,Active,59,269,True,Australia,AU,160586.63920000003,7
+CUST-00421,Maple Ridge Technology 421,Technology,Central,EMP-0031,Enterprise,146027.7,2026-04-26,2028-04-25,Active,98,854,True,India,IN,160994.34960000002,1
+CUST-00422,BrightPath Financial Services 422,Financial Services,Central,EMP-0050,Starter,174242.18,2024-05-21,2026-05-21,At Risk,33,280,True,United States,US,363479.266,5
+CUST-00423,Summit Grove Logistics 423,Logistics,North,EMP-0006,Starter,146310.8,2023-04-22,2024-04-21,Active,93,435,True,United Kingdom,GB,190098.5644,3
+CUST-00424,Harborstone Education 424,Education,East,EMP-0031,Growth,129365.23,2025-10-27,2028-10-26,Active,57,897,False,Germany,DE,179247.2912,6
+CUST-00425,Cedar Peak Financial Services 425,Financial Services,South,EMP-0071,Enterprise,65669.78,2023-01-24,2026-01-23,At Risk,70,407,True,Singapore,SG,117605.376,7
+CUST-00426,Bluehaven Healthcare 426,Healthcare,East,EMP-0064,Growth,174756.63,2024-05-20,2026-05-20,Active,57,540,True,Australia,AU,352821.58499999996,3
+CUST-00427,Silverline Financial Services 427,Financial Services,North,EMP-0004,Growth,23452.58,2023-07-06,2026-07-05,Active,87,926,False,India,IN,84780.93800000001,2
+CUST-00428,Northstar Technology 428,Technology,East,EMP-0056,Starter,31050.44,2024-01-16,2027-01-15,Active,39,1039,False,United States,US,203001.114,4
+CUST-00429,Maple Ridge Financial Services 429,Financial Services,North,EMP-0005,Starter,14381.01,2025-03-28,2028-03-27,At Risk,50,1111,True,United Kingdom,GB,97452.8632,2
+CUST-00430,BrightPath Logistics 430,Logistics,Central,EMP-0025,Enterprise,68253.61,2023-03-30,2025-03-29,Active,40,67,False,Germany,DE,72962.38500000001,0
+CUST-00431,Summit Grove Retail 431,Retail,South,EMP-0038,Enterprise,73425.77,2026-01-20,2029-01-19,At Risk,40,1288,True,Singapore,SG,179248.59949999998,4
+CUST-00432,Harborstone Retail 432,Retail,West,EMP-0014,Starter,73365.65,2025-02-21,2028-02-21,Active,73,885,True,Australia,AU,244405.33490000002,2
+CUST-00433,Cedar Peak Technology 433,Technology,Central,EMP-0039,Growth,161733.05,2025-06-05,2027-06-05,Churned,27,826,True,India,IN,14719.9632,6
+CUST-00434,Bluehaven Healthcare 434,Healthcare,Central,EMP-0034,Starter,77290.24,2025-01-15,2026-01-15,Churned,2,387,True,United States,US,242986.658,0
+CUST-00435,Silverline Financial Services 435,Financial Services,South,EMP-0014,Enterprise,162811.34,2023-02-27,2025-02-26,Active,90,967,True,United Kingdom,GB,44755.1664,1
+CUST-00436,Northstar Manufacturing 436,Manufacturing,East,EMP-0052,Growth,43043.16,2026-04-20,2028-04-19,At Risk,84,938,False,Germany,DE,315466.467,2
+CUST-00437,Maple Ridge Education 437,Education,East,EMP-0055,Starter,158623.52,2026-06-30,2027-06-30,Active,96,1136,True,Singapore,SG,64707.541,1
+CUST-00438,BrightPath Education 438,Education,East,EMP-0028,Enterprise,69617.55,2024-06-24,2025-06-24,Active,77,309,True,Australia,AU,199166.0785,7
+CUST-00439,Summit Grove Retail 439,Retail,North,EMP-0045,Starter,33549.28,2023-09-28,2026-09-27,Active,15,696,False,India,IN,402621.674,4
+CUST-00440,Harborstone Retail 440,Retail,North,EMP-0041,Enterprise,18780.48,2026-02-11,2028-02-11,Active,53,5,True,United States,US,146836.14,0
+CUST-00441,Cedar Peak Financial Services 441,Financial Services,East,EMP-0076,Starter,22441.56,2023-02-19,2025-02-18,At Risk,53,735,True,United Kingdom,GB,2915.7209999999995,2
+CUST-00442,Bluehaven Financial Services 442,Financial Services,South,EMP-0002,Starter,146054.99,2025-09-15,2027-09-15,At Risk,21,1456,True,Germany,DE,40005.0,6
+CUST-00443,Silverline Technology 443,Technology,East,EMP-0045,Starter,55545.33,2023-09-27,2026-09-26,Active,78,328,False,Singapore,SG,225867.52360000001,7
+CUST-00444,Northstar Education 444,Education,West,EMP-0061,Growth,123095.63,2026-02-05,2028-02-05,Active,42,1411,True,Australia,AU,109986.07749999998,6
+CUST-00445,Maple Ridge Technology 445,Technology,West,EMP-0028,Starter,27203.81,2023-07-16,2025-07-15,At Risk,80,238,True,India,IN,280322.59329999995,7
+CUST-00446,BrightPath Retail 446,Retail,South,EMP-0032,Starter,75590.76,2025-02-18,2028-02-18,Active,84,482,False,United States,US,497080.3556,7
+CUST-00447,Summit Grove Education 447,Education,East,EMP-0069,Growth,147686.15,2024-12-23,2026-12-23,Active,24,345,True,United Kingdom,GB,12728.3472,5
+CUST-00448,Harborstone Technology 448,Technology,South,EMP-0015,Starter,143226.79,2025-06-30,2027-06-30,Active,76,595,True,Germany,DE,381221.56840000005,3
+CUST-00449,Cedar Peak Manufacturing 449,Manufacturing,North,EMP-0076,Starter,163569.48,2023-07-22,2026-07-21,Active,62,333,True,Singapore,SG,291579.6248,3
+CUST-00450,Bluehaven Healthcare 450,Healthcare,North,EMP-0021,Starter,102025.17,2023-11-09,2024-11-08,At Risk,92,1483,True,Australia,AU,317549.79,1
+CUST-00451,Silverline Technology 451,Technology,East,EMP-0002,Enterprise,49090.17,2026-07-15,2027-07-15,Active,32,375,True,India,IN,79207.2864,0
+CUST-00452,Northstar Manufacturing 452,Manufacturing,North,EMP-0030,Enterprise,11061.86,2026-10-28,2027-10-28,Active,83,1442,True,United States,US,284135.5215,2
+CUST-00453,Maple Ridge Financial Services 453,Financial Services,North,EMP-0079,Enterprise,75373.11,2026-01-31,2028-01-31,At Risk,22,659,True,United Kingdom,GB,233096.6823,4
+CUST-00454,BrightPath Healthcare 454,Healthcare,South,EMP-0065,Growth,131147.11,2025-11-27,2027-11-27,Active,62,1077,True,Germany,DE,328927.1497,1
+CUST-00455,Summit Grove Financial Services 455,Financial Services,North,EMP-0063,Growth,10584.8,2023-04-04,2025-04-03,Active,25,102,True,Singapore,SG,0.0,0
+CUST-00456,Harborstone Manufacturing 456,Manufacturing,North,EMP-0022,Growth,176439.61,2026-09-12,2027-09-12,At Risk,17,956,True,Australia,AU,196726.7292,6
+CUST-00457,Cedar Peak Technology 457,Technology,West,EMP-0049,Growth,25699.78,2025-04-19,2028-04-18,Active,83,557,False,India,IN,417844.0475,7
+CUST-00458,Bluehaven Manufacturing 458,Manufacturing,South,EMP-0039,Enterprise,165944.49,2023-12-26,2026-12-25,Churned,38,535,True,United States,US,288518.804,5
+CUST-00459,Silverline Technology 459,Technology,Central,EMP-0001,Growth,172083.8,2023-05-09,2025-05-08,Active,93,448,True,United Kingdom,GB,100920.96299999999,3
+CUST-00460,Northstar Financial Services 460,Financial Services,Central,EMP-0046,Starter,110838.5,2025-07-13,2028-07-12,At Risk,41,1012,False,Germany,DE,209816.3736,6
+CUST-00461,Maple Ridge Education 461,Education,South,EMP-0024,Enterprise,146594.09,2024-05-17,2026-05-17,At Risk,47,492,True,Singapore,SG,298104.3615,5
+CUST-00462,BrightPath Retail 462,Retail,West,EMP-0074,Growth,29163.43,2026-02-10,2029-02-09,Active,20,133,True,Australia,AU,142716.81,0
+CUST-00463,Summit Grove Manufacturing 463,Manufacturing,South,EMP-0001,Enterprise,75930.01,2024-10-22,2026-10-22,At Risk,37,98,True,India,IN,192964.9633,0
+CUST-00464,Harborstone Logistics 464,Logistics,West,EMP-0062,Growth,84929.69,2025-02-12,2027-02-12,Active,18,934,True,United States,US,398034.28300000005,4
+CUST-00465,Cedar Peak Education 465,Education,North,EMP-0015,Enterprise,46297.73,2025-03-31,2026-03-31,Active,44,1039,True,United Kingdom,GB,341993.31720000005,4
+CUST-00466,Bluehaven Retail 466,Retail,West,EMP-0036,Enterprise,32244.42,2026-09-18,2029-09-17,Active,56,819,True,Germany,DE,260548.49440000003,2
+CUST-00467,Silverline Financial Services 467,Financial Services,East,EMP-0005,Growth,67921.5,2023-01-15,2026-01-14,Churned,7,107,True,Singapore,SG,4300.0124,0
+CUST-00468,Northstar Manufacturing 468,Manufacturing,South,EMP-0052,Starter,164616.73,2026-05-29,2027-05-29,Active,69,272,True,Australia,AU,116164.7704,3
+CUST-00469,Maple Ridge Technology 469,Technology,Central,EMP-0045,Enterprise,79165.0,2023-03-22,2024-03-21,Active,58,1350,True,India,IN,129651.117,2
+CUST-00470,BrightPath Financial Services 470,Financial Services,West,EMP-0058,Enterprise,130090.28,2025-03-01,2026-03-01,Active,79,1474,True,United States,US,52864.9795,1
+CUST-00471,Summit Grove Education 471,Education,Central,EMP-0005,Starter,50402.75,2025-08-22,2027-08-22,Active,93,455,True,United Kingdom,GB,58598.256,7
+CUST-00472,Harborstone Technology 472,Technology,Central,EMP-0042,Growth,93928.78,2024-02-23,2025-02-22,Active,75,89,True,Germany,DE,468821.67360000004,7
+CUST-00473,Cedar Peak Healthcare 473,Healthcare,West,EMP-0004,Starter,140821.39,2026-09-29,2028-09-28,Active,39,560,True,Singapore,SG,544703.1396,5
+CUST-00474,Bluehaven Manufacturing 474,Manufacturing,North,EMP-0014,Growth,63014.81,2025-07-06,2026-07-06,Active,29,252,False,Australia,AU,245961.7796,0
+CUST-00475,Silverline Technology 475,Technology,East,EMP-0028,Enterprise,21461.42,2024-09-24,2025-09-24,Active,20,1335,True,India,IN,69788.9038,4
+CUST-00476,Northstar Technology 476,Technology,North,EMP-0007,Enterprise,27574.54,2024-08-28,2025-08-28,At Risk,64,95,True,United States,US,133225.2282,7
+CUST-00477,Maple Ridge Financial Services 477,Financial Services,North,EMP-0023,Growth,51988.38,2024-08-31,2026-08-31,Active,55,752,True,United Kingdom,GB,451539.184,2
+CUST-00478,BrightPath Healthcare 478,Healthcare,Central,EMP-0048,Starter,45870.14,2026-07-25,2027-07-25,Active,28,508,True,Germany,DE,199432.976,0
+CUST-00479,Summit Grove Logistics 479,Logistics,Central,EMP-0046,Enterprise,67458.04,2025-05-30,2028-05-29,Active,85,812,True,Singapore,SG,142930.5216,2
+CUST-00480,Harborstone Manufacturing 480,Manufacturing,North,EMP-0053,Enterprise,142183.36,2023-03-24,2026-03-23,Active,53,1285,True,Australia,AU,243919.2464,6
+CUST-00481,Cedar Peak Education 481,Education,East,EMP-0080,Growth,74861.2,2025-04-21,2028-04-20,Active,78,1044,True,India,IN,351570.4744,2
+CUST-00482,Bluehaven Retail 482,Retail,Central,EMP-0078,Enterprise,159693.19,2025-09-24,2027-09-24,Active,51,1078,True,United States,US,79072.404,6
+CUST-00483,Silverline Education 483,Education,South,EMP-0070,Enterprise,134810.97,2024-01-10,2025-01-09,At Risk,88,1076,False,United Kingdom,GB,186041.56040000002,1
+CUST-00484,Northstar Manufacturing 484,Manufacturing,North,EMP-0045,Growth,74320.56,2023-07-15,2024-07-14,Active,98,543,False,Germany,DE,205416.489,7
+CUST-00485,Maple Ridge Retail 485,Retail,West,EMP-0071,Enterprise,148399.42,2024-03-16,2025-03-16,Active,75,1159,False,Singapore,SG,206111.60400000002,1
+CUST-00486,BrightPath Manufacturing 486,Manufacturing,East,EMP-0037,Starter,173787.87,2025-09-03,2028-09-02,Active,19,51,True,Australia,AU,473577.2642,5
+CUST-00487,Summit Grove Financial Services 487,Financial Services,Central,EMP-0039,Starter,149211.98,2024-08-29,2025-08-29,Active,32,38,True,India,IN,469410.532,5
+CUST-00488,Harborstone Manufacturing 488,Manufacturing,South,EMP-0014,Enterprise,123633.76,2025-03-20,2028-03-19,Churned,35,414,True,United States,US,572771.551,5
+CUST-00489,Cedar Peak Financial Services 489,Financial Services,South,EMP-0072,Starter,28142.08,2026-09-26,2028-09-25,At Risk,83,556,True,United Kingdom,GB,139183.0868,7
+CUST-00490,Bluehaven Healthcare 490,Healthcare,East,EMP-0080,Starter,169537.75,2025-03-09,2026-03-09,Active,87,566,True,Germany,DE,0.0,3
+CUST-00491,Silverline Technology 491,Technology,South,EMP-0005,Starter,23144.24,2024-04-25,2026-04-25,Active,66,1374,False,Singapore,SG,83852.724,2
+CUST-00492,Northstar Education 492,Education,North,EMP-0048,Starter,13858.33,2026-03-13,2027-03-13,At Risk,59,1027,True,Australia,AU,5811.6,2
+CUST-00493,Maple Ridge Manufacturing 493,Manufacturing,West,EMP-0050,Enterprise,167798.8,2024-07-20,2026-07-20,At Risk,77,1175,False,India,IN,180439.353,1
+CUST-00494,BrightPath Retail 494,Retail,West,EMP-0021,Enterprise,144179.27,2024-07-14,2026-07-14,At Risk,79,1297,True,United States,US,166742.732,1
+CUST-00495,Summit Grove Technology 495,Technology,West,EMP-0014,Growth,128406.14,2026-09-04,2028-09-03,Active,33,590,True,United Kingdom,GB,364827.7848,5
+CUST-00496,Harborstone Education 496,Education,Central,EMP-0006,Enterprise,132457.62,2025-04-30,2026-04-30,Active,46,1332,True,Germany,DE,304001.3299,6
+CUST-00497,Cedar Peak Logistics 497,Logistics,Central,EMP-0016,Growth,52920.99,2025-11-17,2026-11-17,Active,46,321,True,Singapore,SG,141411.07200000001,0
+CUST-00498,Bluehaven Technology 498,Technology,Central,EMP-0070,Enterprise,174112.97,2025-10-09,2028-10-08,Churned,18,276,True,Australia,AU,177931.514,5
+CUST-00499,Silverline Technology 499,Technology,East,EMP-0055,Growth,27396.67,2026-09-06,2027-09-06,Active,75,1172,False,India,IN,62920.394,2
+CUST-00500,Northstar Financial Services 500,Financial Services,West,EMP-0072,Enterprise,49665.52,2025-04-09,2027-04-09,Active,87,1170,True,United States,US,198682.494,2

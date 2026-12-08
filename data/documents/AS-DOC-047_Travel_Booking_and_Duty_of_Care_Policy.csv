@@ -1,0 +1,41 @@
+record_id,category,process_area,record_date,owner_team,status,risk_level,evidence_reference,notes
+AS047-0001,Business Operations,Travel Booking and Duty of Care Policy,2026-01-08,Support,Under Review,Medium,EV-047-0001,Evidence attached and checked
+AS047-0002,Business Operations,Travel Booking and Duty of Care Policy,2026-01-15,Finance,In Progress,Low,EV-047-0002,Evidence attached and checked
+AS047-0003,Business Operations,Travel Booking and Duty of Care Policy,2026-01-22,Support,In Progress,Low,EV-047-0003,Validated against source record
+AS047-0004,Business Operations,Travel Booking and Duty of Care Policy,2026-01-29,Customer Success,Complete,Low,EV-047-0004,Exception documented for review
+AS047-0005,Business Operations,Travel Booking and Duty of Care Policy,2026-02-05,People Operations,Complete,High,EV-047-0005,Validated against source record
+AS047-0006,Business Operations,Travel Booking and Duty of Care Policy,2026-02-12,Operations,Open,Medium,EV-047-0006,Validated against source record
+AS047-0007,Business Operations,Travel Booking and Duty of Care Policy,2026-02-19,Finance,In Progress,High,EV-047-0007,Awaiting manager review
+AS047-0008,Business Operations,Travel Booking and Duty of Care Policy,2026-02-26,Operations,Under Review,High,EV-047-0008,Awaiting manager review
+AS047-0009,Business Operations,Travel Booking and Duty of Care Policy,2026-03-05,Finance,Under Review,Medium,EV-047-0009,Awaiting manager review
+AS047-0010,Business Operations,Travel Booking and Duty of Care Policy,2026-03-12,People Operations,Under Review,High,EV-047-0010,Exception documented for review
+AS047-0011,Business Operations,Travel Booking and Duty of Care Policy,2026-03-19,Support,In Progress,High,EV-047-0011,Action assigned with due date
+AS047-0012,Business Operations,Travel Booking and Duty of Care Policy,2026-03-26,Sales,In Progress,Low,EV-047-0012,Exception documented for review
+AS047-0013,Business Operations,Travel Booking and Duty of Care Policy,2026-04-02,Operations,Under Review,High,EV-047-0013,Action assigned with due date
+AS047-0014,Business Operations,Travel Booking and Duty of Care Policy,2026-04-09,Operations,Under Review,Medium,EV-047-0014,Awaiting manager review
+AS047-0015,Business Operations,Travel Booking and Duty of Care Policy,2026-04-16,Support,Open,Low,EV-047-0015,Awaiting manager review
+AS047-0016,Business Operations,Travel Booking and Duty of Care Policy,2026-04-23,Sales,In Progress,Low,EV-047-0016,Validated against source record
+AS047-0017,Business Operations,Travel Booking and Duty of Care Policy,2026-04-30,Operations,Open,Low,EV-047-0017,Action assigned with due date
+AS047-0018,Business Operations,Travel Booking and Duty of Care Policy,2026-05-07,People Operations,Under Review,Medium,EV-047-0018,Validated against source record
+AS047-0019,Business Operations,Travel Booking and Duty of Care Policy,2026-05-14,Finance,Complete,Medium,EV-047-0019,Evidence attached and checked
+AS047-0020,Business Operations,Travel Booking and Duty of Care Policy,2026-05-21,Sales,Complete,Medium,EV-047-0020,Awaiting manager review
+AS047-0021,Business Operations,Travel Booking and Duty of Care Policy,2026-05-28,Security,Under Review,Low,EV-047-0021,Awaiting manager review
+AS047-0022,Business Operations,Travel Booking and Duty of Care Policy,2026-06-04,Customer Success,Complete,Medium,EV-047-0022,Exception documented for review
+AS047-0023,Business Operations,Travel Booking and Duty of Care Policy,2026-06-11,Support,Complete,High,EV-047-0023,Exception documented for review
+AS047-0024,Business Operations,Travel Booking and Duty of Care Policy,2026-06-18,Security,In Progress,Low,EV-047-0024,Action assigned with due date
+AS047-0025,Business Operations,Travel Booking and Duty of Care Policy,2026-06-25,Finance,Complete,Low,EV-047-0025,Exception documented for review
+AS047-0026,Business Operations,Travel Booking and Duty of Care Policy,2026-07-02,Sales,Complete,Low,EV-047-0026,Exception documented for review
+AS047-0027,Business Operations,Travel Booking and Duty of Care Policy,2026-07-09,People Operations,In Progress,Medium,EV-047-0027,Evidence attached and checked
+AS047-0028,Business Operations,Travel Booking and Duty of Care Policy,2026-07-16,Operations,In Progress,Medium,EV-047-0028,Awaiting manager review
+AS047-0029,Business Operations,Travel Booking and Duty of Care Policy,2026-07-23,Operations,Open,High,EV-047-0029,Validated against source record
+AS047-0030,Business Operations,Travel Booking and Duty of Care Policy,2026-07-30,People Operations,Under Review,Low,EV-047-0030,Evidence attached and checked
+AS047-0031,Business Operations,Travel Booking and Duty of Care Policy,2026-08-06,People Operations,Under Review,Low,EV-047-0031,Awaiting manager review
+AS047-0032,Business Operations,Travel Booking and Duty of Care Policy,2026-08-13,People Operations,Complete,High,EV-047-0032,Action assigned with due date
+AS047-0033,Business Operations,Travel Booking and Duty of Care Policy,2026-08-20,Operations,Under Review,Low,EV-047-0033,Action assigned with due date
+AS047-0034,Business Operations,Travel Booking and Duty of Care Policy,2026-08-27,Operations,Open,High,EV-047-0034,Evidence attached and checked
+AS047-0035,Business Operations,Travel Booking and Duty of Care Policy,2026-09-03,Operations,Complete,High,EV-047-0035,Awaiting manager review
+AS047-0036,Business Operations,Travel Booking and Duty of Care Policy,2026-09-10,People Operations,In Progress,Medium,EV-047-0036,Action assigned with due date
+AS047-0037,Business Operations,Travel Booking and Duty of Care Policy,2026-09-17,Customer Success,In Progress,Low,EV-047-0037,Action assigned with due date
+AS047-0038,Business Operations,Travel Booking and Duty of Care Policy,2026-09-24,Finance,In Progress,Medium,EV-047-0038,Action assigned with due date
+AS047-0039,Business Operations,Travel Booking and Duty of Care Policy,2026-10-01,Security,In Progress,High,EV-047-0039,Awaiting manager review
+AS047-0040,Business Operations,Travel Booking and Duty of Care Policy,2026-10-08,Customer Success,Complete,Medium,EV-047-0040,Evidence attached and checked

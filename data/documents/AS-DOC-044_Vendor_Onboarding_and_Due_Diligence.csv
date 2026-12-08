@@ -1,0 +1,41 @@
+record_id,category,process_area,record_date,owner_team,status,risk_level,evidence_reference,notes
+AS044-0001,Business Operations,Vendor Onboarding and Due Diligence,2026-01-08,Customer Success,In Progress,Medium,EV-044-0001,Evidence attached and checked
+AS044-0002,Business Operations,Vendor Onboarding and Due Diligence,2026-01-15,Finance,Under Review,Medium,EV-044-0002,Exception documented for review
+AS044-0003,Business Operations,Vendor Onboarding and Due Diligence,2026-01-22,People Operations,In Progress,High,EV-044-0003,Evidence attached and checked
+AS044-0004,Business Operations,Vendor Onboarding and Due Diligence,2026-01-29,Support,Under Review,High,EV-044-0004,Awaiting manager review
+AS044-0005,Business Operations,Vendor Onboarding and Due Diligence,2026-02-05,Operations,Open,Medium,EV-044-0005,Validated against source record
+AS044-0006,Business Operations,Vendor Onboarding and Due Diligence,2026-02-12,Operations,In Progress,High,EV-044-0006,Action assigned with due date
+AS044-0007,Business Operations,Vendor Onboarding and Due Diligence,2026-02-19,Operations,Under Review,Low,EV-044-0007,Action assigned with due date
+AS044-0008,Business Operations,Vendor Onboarding and Due Diligence,2026-02-26,Customer Success,Under Review,Medium,EV-044-0008,Awaiting manager review
+AS044-0009,Business Operations,Vendor Onboarding and Due Diligence,2026-03-05,Support,Complete,Low,EV-044-0009,Validated against source record
+AS044-0010,Business Operations,Vendor Onboarding and Due Diligence,2026-03-12,Customer Success,Under Review,Low,EV-044-0010,Awaiting manager review
+AS044-0011,Business Operations,Vendor Onboarding and Due Diligence,2026-03-19,Operations,Under Review,High,EV-044-0011,Exception documented for review
+AS044-0012,Business Operations,Vendor Onboarding and Due Diligence,2026-03-26,Security,Under Review,High,EV-044-0012,Evidence attached and checked
+AS044-0013,Business Operations,Vendor Onboarding and Due Diligence,2026-04-02,Operations,In Progress,High,EV-044-0013,Evidence attached and checked
+AS044-0014,Business Operations,Vendor Onboarding and Due Diligence,2026-04-09,Operations,Complete,Medium,EV-044-0014,Exception documented for review
+AS044-0015,Business Operations,Vendor Onboarding and Due Diligence,2026-04-16,Customer Success,In Progress,High,EV-044-0015,Awaiting manager review
+AS044-0016,Business Operations,Vendor Onboarding and Due Diligence,2026-04-23,Finance,In Progress,High,EV-044-0016,Validated against source record
+AS044-0017,Business Operations,Vendor Onboarding and Due Diligence,2026-04-30,Sales,In Progress,High,EV-044-0017,Validated against source record
+AS044-0018,Business Operations,Vendor Onboarding and Due Diligence,2026-05-07,Support,Complete,Medium,EV-044-0018,Exception documented for review
+AS044-0019,Business Operations,Vendor Onboarding and Due Diligence,2026-05-14,Security,Under Review,High,EV-044-0019,Evidence attached and checked
+AS044-0020,Business Operations,Vendor Onboarding and Due Diligence,2026-05-21,Sales,Open,Low,EV-044-0020,Action assigned with due date
+AS044-0021,Business Operations,Vendor Onboarding and Due Diligence,2026-05-28,Operations,Under Review,Medium,EV-044-0021,Validated against source record
+AS044-0022,Business Operations,Vendor Onboarding and Due Diligence,2026-06-04,Operations,Under Review,High,EV-044-0022,Validated against source record
+AS044-0023,Business Operations,Vendor Onboarding and Due Diligence,2026-06-11,People Operations,Open,Low,EV-044-0023,Awaiting manager review
+AS044-0024,Business Operations,Vendor Onboarding and Due Diligence,2026-06-18,Security,Complete,Low,EV-044-0024,Awaiting manager review
+AS044-0025,Business Operations,Vendor Onboarding and Due Diligence,2026-06-25,Customer Success,Complete,Low,EV-044-0025,Action assigned with due date
+AS044-0026,Business Operations,Vendor Onboarding and Due Diligence,2026-07-02,Finance,Under Review,Low,EV-044-0026,Action assigned with due date
+AS044-0027,Business Operations,Vendor Onboarding and Due Diligence,2026-07-09,People Operations,Complete,Low,EV-044-0027,Awaiting manager review
+AS044-0028,Business Operations,Vendor Onboarding and Due Diligence,2026-07-16,Sales,Under Review,High,EV-044-0028,Evidence attached and checked
+AS044-0029,Business Operations,Vendor Onboarding and Due Diligence,2026-07-23,Operations,Open,Medium,EV-044-0029,Exception documented for review
+AS044-0030,Business Operations,Vendor Onboarding and Due Diligence,2026-07-30,People Operations,Under Review,High,EV-044-0030,Action assigned with due date
+AS044-0031,Business Operations,Vendor Onboarding and Due Diligence,2026-08-06,Security,Complete,High,EV-044-0031,Exception documented for review
+AS044-0032,Business Operations,Vendor Onboarding and Due Diligence,2026-08-13,Operations,Complete,High,EV-044-0032,Action assigned with due date
+AS044-0033,Business Operations,Vendor Onboarding and Due Diligence,2026-08-20,Finance,In Progress,High,EV-044-0033,Exception documented for review
+AS044-0034,Business Operations,Vendor Onboarding and Due Diligence,2026-08-27,Support,Under Review,Medium,EV-044-0034,Evidence attached and checked
+AS044-0035,Business Operations,Vendor Onboarding and Due Diligence,2026-09-03,People Operations,Open,Medium,EV-044-0035,Evidence attached and checked
+AS044-0036,Business Operations,Vendor Onboarding and Due Diligence,2026-09-10,Sales,Under Review,Medium,EV-044-0036,Evidence attached and checked
+AS044-0037,Business Operations,Vendor Onboarding and Due Diligence,2026-09-17,Sales,Open,High,EV-044-0037,Awaiting manager review
+AS044-0038,Business Operations,Vendor Onboarding and Due Diligence,2026-09-24,Operations,In Progress,Low,EV-044-0038,Evidence attached and checked
+AS044-0039,Business Operations,Vendor Onboarding and Due Diligence,2026-10-01,People Operations,Open,High,EV-044-0039,Validated against source record
+AS044-0040,Business Operations,Vendor Onboarding and Due Diligence,2026-10-08,Customer Success,Complete,High,EV-044-0040,Action assigned with due date

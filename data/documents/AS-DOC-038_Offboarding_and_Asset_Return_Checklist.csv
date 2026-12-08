@@ -1,0 +1,41 @@
+record_id,category,process_area,record_date,owner_team,status,risk_level,evidence_reference,notes
+AS038-0001,Employees & HR,Offboarding and Asset Return Checklist,2026-01-08,Customer Success,Open,High,EV-038-0001,Validated against source record
+AS038-0002,Employees & HR,Offboarding and Asset Return Checklist,2026-01-15,Operations,Complete,Medium,EV-038-0002,Validated against source record
+AS038-0003,Employees & HR,Offboarding and Asset Return Checklist,2026-01-22,Support,Complete,Medium,EV-038-0003,Evidence attached and checked
+AS038-0004,Employees & HR,Offboarding and Asset Return Checklist,2026-01-29,Security,In Progress,Low,EV-038-0004,Action assigned with due date
+AS038-0005,Employees & HR,Offboarding and Asset Return Checklist,2026-02-05,Finance,Under Review,Medium,EV-038-0005,Action assigned with due date
+AS038-0006,Employees & HR,Offboarding and Asset Return Checklist,2026-02-12,Finance,Under Review,Medium,EV-038-0006,Action assigned with due date
+AS038-0007,Employees & HR,Offboarding and Asset Return Checklist,2026-02-19,Support,Open,Medium,EV-038-0007,Awaiting manager review
+AS038-0008,Employees & HR,Offboarding and Asset Return Checklist,2026-02-26,People Operations,In Progress,Medium,EV-038-0008,Exception documented for review
+AS038-0009,Employees & HR,Offboarding and Asset Return Checklist,2026-03-05,Finance,In Progress,Low,EV-038-0009,Validated against source record
+AS038-0010,Employees & HR,Offboarding and Asset Return Checklist,2026-03-12,Operations,Complete,Low,EV-038-0010,Awaiting manager review
+AS038-0011,Employees & HR,Offboarding and Asset Return Checklist,2026-03-19,Operations,Complete,Medium,EV-038-0011,Action assigned with due date
+AS038-0012,Employees & HR,Offboarding and Asset Return Checklist,2026-03-26,Finance,Under Review,Low,EV-038-0012,Validated against source record
+AS038-0013,Employees & HR,Offboarding and Asset Return Checklist,2026-04-02,Security,Complete,High,EV-038-0013,Exception documented for review
+AS038-0014,Employees & HR,Offboarding and Asset Return Checklist,2026-04-09,Finance,Open,Low,EV-038-0014,Action assigned with due date
+AS038-0015,Employees & HR,Offboarding and Asset Return Checklist,2026-04-16,Operations,Under Review,High,EV-038-0015,Awaiting manager review
+AS038-0016,Employees & HR,Offboarding and Asset Return Checklist,2026-04-23,Operations,Under Review,High,EV-038-0016,Action assigned with due date
+AS038-0017,Employees & HR,Offboarding and Asset Return Checklist,2026-04-30,Security,Open,Medium,EV-038-0017,Validated against source record
+AS038-0018,Employees & HR,Offboarding and Asset Return Checklist,2026-05-07,Operations,Under Review,Low,EV-038-0018,Exception documented for review
+AS038-0019,Employees & HR,Offboarding and Asset Return Checklist,2026-05-14,Operations,Complete,Low,EV-038-0019,Awaiting manager review
+AS038-0020,Employees & HR,Offboarding and Asset Return Checklist,2026-05-21,Operations,Complete,Low,EV-038-0020,Awaiting manager review
+AS038-0021,Employees & HR,Offboarding and Asset Return Checklist,2026-05-28,People Operations,In Progress,High,EV-038-0021,Awaiting manager review
+AS038-0022,Employees & HR,Offboarding and Asset Return Checklist,2026-06-04,Support,Under Review,Low,EV-038-0022,Exception documented for review
+AS038-0023,Employees & HR,Offboarding and Asset Return Checklist,2026-06-11,Customer Success,Under Review,High,EV-038-0023,Awaiting manager review
+AS038-0024,Employees & HR,Offboarding and Asset Return Checklist,2026-06-18,Customer Success,In Progress,High,EV-038-0024,Evidence attached and checked
+AS038-0025,Employees & HR,Offboarding and Asset Return Checklist,2026-06-25,Sales,Complete,High,EV-038-0025,Action assigned with due date
+AS038-0026,Employees & HR,Offboarding and Asset Return Checklist,2026-07-02,Security,Open,High,EV-038-0026,Evidence attached and checked
+AS038-0027,Employees & HR,Offboarding and Asset Return Checklist,2026-07-09,Support,Under Review,Low,EV-038-0027,Exception documented for review
+AS038-0028,Employees & HR,Offboarding and Asset Return Checklist,2026-07-16,Support,Under Review,Low,EV-038-0028,Exception documented for review
+AS038-0029,Employees & HR,Offboarding and Asset Return Checklist,2026-07-23,People Operations,Under Review,Medium,EV-038-0029,Action assigned with due date
+AS038-0030,Employees & HR,Offboarding and Asset Return Checklist,2026-07-30,People Operations,Under Review,Low,EV-038-0030,Action assigned with due date
+AS038-0031,Employees & HR,Offboarding and Asset Return Checklist,2026-08-06,Support,Complete,Low,EV-038-0031,Action assigned with due date
+AS038-0032,Employees & HR,Offboarding and Asset Return Checklist,2026-08-13,Finance,In Progress,Low,EV-038-0032,Evidence attached and checked
+AS038-0033,Employees & HR,Offboarding and Asset Return Checklist,2026-08-20,Finance,Under Review,Low,EV-038-0033,Exception documented for review
+AS038-0034,Employees & HR,Offboarding and Asset Return Checklist,2026-08-27,Security,Under Review,Medium,EV-038-0034,Evidence attached and checked
+AS038-0035,Employees & HR,Offboarding and Asset Return Checklist,2026-09-03,Customer Success,Complete,High,EV-038-0035,Action assigned with due date
+AS038-0036,Employees & HR,Offboarding and Asset Return Checklist,2026-09-10,Sales,Under Review,Medium,EV-038-0036,Evidence attached and checked
+AS038-0037,Employees & HR,Offboarding and Asset Return Checklist,2026-09-17,Operations,In Progress,Medium,EV-038-0037,Evidence attached and checked
+AS038-0038,Employees & HR,Offboarding and Asset Return Checklist,2026-09-24,Customer Success,Open,Medium,EV-038-0038,Action assigned with due date
+AS038-0039,Employees & HR,Offboarding and Asset Return Checklist,2026-10-01,Security,In Progress,Low,EV-038-0039,Evidence attached and checked
+AS038-0040,Employees & HR,Offboarding and Asset Return Checklist,2026-10-08,Customer Success,Under Review,Low,EV-038-0040,Awaiting manager review

@@ -1,0 +1,41 @@
+record_id,category,process_area,record_date,owner_team,status,risk_level,evidence_reference,notes
+AS046-0001,Business Operations,Expense Reimbursement Standard,2026-01-08,Sales,Complete,Low,EV-046-0001,Awaiting manager review
+AS046-0002,Business Operations,Expense Reimbursement Standard,2026-01-15,Finance,Under Review,Medium,EV-046-0002,Evidence attached and checked
+AS046-0003,Business Operations,Expense Reimbursement Standard,2026-01-22,Sales,Under Review,Medium,EV-046-0003,Validated against source record
+AS046-0004,Business Operations,Expense Reimbursement Standard,2026-01-29,Security,Open,Medium,EV-046-0004,Validated against source record
+AS046-0005,Business Operations,Expense Reimbursement Standard,2026-02-05,Customer Success,Complete,Low,EV-046-0005,Exception documented for review
+AS046-0006,Business Operations,Expense Reimbursement Standard,2026-02-12,Finance,Open,High,EV-046-0006,Exception documented for review
+AS046-0007,Business Operations,Expense Reimbursement Standard,2026-02-19,Sales,Complete,Medium,EV-046-0007,Exception documented for review
+AS046-0008,Business Operations,Expense Reimbursement Standard,2026-02-26,Support,Under Review,High,EV-046-0008,Action assigned with due date
+AS046-0009,Business Operations,Expense Reimbursement Standard,2026-03-05,People Operations,In Progress,High,EV-046-0009,Awaiting manager review
+AS046-0010,Business Operations,Expense Reimbursement Standard,2026-03-12,Operations,Open,Low,EV-046-0010,Exception documented for review
+AS046-0011,Business Operations,Expense Reimbursement Standard,2026-03-19,Sales,Complete,Medium,EV-046-0011,Awaiting manager review
+AS046-0012,Business Operations,Expense Reimbursement Standard,2026-03-26,Customer Success,Under Review,Medium,EV-046-0012,Evidence attached and checked
+AS046-0013,Business Operations,Expense Reimbursement Standard,2026-04-02,Sales,Complete,High,EV-046-0013,Validated against source record
+AS046-0014,Business Operations,Expense Reimbursement Standard,2026-04-09,Support,Open,Medium,EV-046-0014,Exception documented for review
+AS046-0015,Business Operations,Expense Reimbursement Standard,2026-04-16,Support,Complete,Medium,EV-046-0015,Evidence attached and checked
+AS046-0016,Business Operations,Expense Reimbursement Standard,2026-04-23,Finance,Under Review,Low,EV-046-0016,Action assigned with due date
+AS046-0017,Business Operations,Expense Reimbursement Standard,2026-04-30,Customer Success,Open,Medium,EV-046-0017,Validated against source record
+AS046-0018,Business Operations,Expense Reimbursement Standard,2026-05-07,Customer Success,Under Review,Medium,EV-046-0018,Evidence attached and checked
+AS046-0019,Business Operations,Expense Reimbursement Standard,2026-05-14,Finance,In Progress,Medium,EV-046-0019,Exception documented for review
+AS046-0020,Business Operations,Expense Reimbursement Standard,2026-05-21,Customer Success,In Progress,Medium,EV-046-0020,Exception documented for review
+AS046-0021,Business Operations,Expense Reimbursement Standard,2026-05-28,Finance,Under Review,Medium,EV-046-0021,Exception documented for review
+AS046-0022,Business Operations,Expense Reimbursement Standard,2026-06-04,Sales,Complete,Medium,EV-046-0022,Awaiting manager review
+AS046-0023,Business Operations,Expense Reimbursement Standard,2026-06-11,People Operations,In Progress,Low,EV-046-0023,Awaiting manager review
+AS046-0024,Business Operations,Expense Reimbursement Standard,2026-06-18,Security,Open,Medium,EV-046-0024,Action assigned with due date
+AS046-0025,Business Operations,Expense Reimbursement Standard,2026-06-25,Operations,Complete,Medium,EV-046-0025,Awaiting manager review
+AS046-0026,Business Operations,Expense Reimbursement Standard,2026-07-02,People Operations,Complete,Medium,EV-046-0026,Action assigned with due date
+AS046-0027,Business Operations,Expense Reimbursement Standard,2026-07-09,Customer Success,In Progress,High,EV-046-0027,Action assigned with due date
+AS046-0028,Business Operations,Expense Reimbursement Standard,2026-07-16,Security,Open,Low,EV-046-0028,Evidence attached and checked
+AS046-0029,Business Operations,Expense Reimbursement Standard,2026-07-23,Customer Success,In Progress,Medium,EV-046-0029,Validated against source record
+AS046-0030,Business Operations,Expense Reimbursement Standard,2026-07-30,People Operations,Open,Medium,EV-046-0030,Validated against source record
+AS046-0031,Business Operations,Expense Reimbursement Standard,2026-08-06,People Operations,Open,Medium,EV-046-0031,Evidence attached and checked
+AS046-0032,Business Operations,Expense Reimbursement Standard,2026-08-13,Finance,Complete,Medium,EV-046-0032,Validated against source record
+AS046-0033,Business Operations,Expense Reimbursement Standard,2026-08-20,Finance,Complete,Low,EV-046-0033,Exception documented for review
+AS046-0034,Business Operations,Expense Reimbursement Standard,2026-08-27,Sales,Open,High,EV-046-0034,Validated against source record
+AS046-0035,Business Operations,Expense Reimbursement Standard,2026-09-03,People Operations,Under Review,High,EV-046-0035,Awaiting manager review
+AS046-0036,Business Operations,Expense Reimbursement Standard,2026-09-10,Security,Open,Low,EV-046-0036,Exception documented for review
+AS046-0037,Business Operations,Expense Reimbursement Standard,2026-09-17,People Operations,Open,High,EV-046-0037,Validated against source record
+AS046-0038,Business Operations,Expense Reimbursement Standard,2026-09-24,People Operations,In Progress,Low,EV-046-0038,Validated against source record
+AS046-0039,Business Operations,Expense Reimbursement Standard,2026-10-01,Operations,Under Review,Low,EV-046-0039,Exception documented for review
+AS046-0040,Business Operations,Expense Reimbursement Standard,2026-10-08,Support,Under Review,Medium,EV-046-0040,Action assigned with due date
